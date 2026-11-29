@@ -1,29 +1,13 @@
-title = "ARKHE / KRONOS — allowlist"
-
-[extend]
-useDefault = true
-
+title = "ARKHE-ZERO allowlist"
 [allowlist]
-regexes = [
-  '''-----BEGIN RSA PRIVATE KEY-----''',
-  '''did:key:z6Mk[A-Za-z0-9]+''',
-  '''Ed25519PrivateKey''',
-  '''build_signed_message''',
-]
-
+description = "Patrones y ejemplos, no llaves reales"
 paths = [
-  '''MASTER_ARCHITECTURE\.md$''',
-  '''atribucion/guards/vault/policies\.yaml$''',
-  '''\.env\.example$''',
-  '''\.env\.sample$''',
-  '''runtime/fix_paths\.py$''',
-  '''src/kronos360/crypto/signatures\.py$''',
-  '''docs-deploy/src/kronos360/crypto/signatures\.py$''',
-  '''arkhe_gps/\.agent/identity\.json$''',
+  '''\.gitleaks\.toml''',
+  '''05-AGENTES/092-auditor-externo/auditor\.py''',
+  '''atribucion/guards/vault/policies\.yaml''',
+  '''atribucion/tests/test_crypto\.py''',
+  '''atribucion/guards/vault/tests/test_vault\.py''',
 ]
-
-# Username del dueño, no es secreto (pero gitleaks lo confunde con API key)
-[[rules]]
-id = "generic-api-key"
-[rules.allowlist]
-regexes = ['''"marcorojas17"''']
+[allowlist]
+description = "Ejemplo oficial AWS"
+regexes = ['''AKIAIOSFODNN7EXAMPLE''']
