@@ -1,6 +1,8 @@
 {
-  "fecha_utc": "2026-11-29T23:00:43.025410+00:00",
-  "archivos": [
+  "generated": "2026-11-29T23:41:35.949058+00:00",
+  "pseudonimo": "ARKHE-ZERO",
+  "gobernanza": "51% Humano / 49% IA",
+  "files": [
     {
       "path": ".arkhe-sigilo.sh",
       "sha256": "d6db378e946dd92552670a3916d4bbd4a15967fc955b072c1f7298cb993cb298",
@@ -128,8 +130,8 @@
     },
     {
       "path": ".github/workflows/guardian-01-opsec.yml",
-      "sha256": "756f45697b34dd860faeed0349ff1159e029313886e35b49769b01840d0e4ff9",
-      "bytes": 372
+      "sha256": "391a079acc5ab53d6b442772ccc146b3433399419150dc7461b294b52135d20d",
+      "bytes": 557
     },
     {
       "path": ".github/workflows/guardian-02-pqc.yml",
@@ -213,8 +215,8 @@
     },
     {
       "path": ".gitleaks.toml",
-      "sha256": "15c4d76f96fd881ec2f1558f3795af99f696d45e454f5ef4d99b89d5f2788a1f",
-      "bytes": 418
+      "sha256": "57af8f6340da56828b21df7e19b63796464c86ef31d7a385e23100e067b4c554",
+      "bytes": 394
     },
     {
       "path": ".gitmessage",
@@ -930,6 +932,36 @@
       "path": "academic_thesis/tesis_fundacional/crypto/anclajes.log",
       "sha256": "e8d20f913d7a3e0e08e18b1608ace55ef9489829ed88bcc1016b6dc408501df1",
       "bytes": 809
+    },
+    {
+      "path": "academic_thesis/tesis_fundacional/docs/parte_1_filosofia.md",
+      "sha256": "825dda4a00d42430bd941af881900f84475d4df705a23d20aacb9d77ca4d1ae6",
+      "bytes": 109
+    },
+    {
+      "path": "academic_thesis/tesis_fundacional/docs/parte_2_problematica.md",
+      "sha256": "10e3b27b82962c1400adf14f2e841b6c1a00dbad01ff76de2018049fcf97fe68",
+      "bytes": 125
+    },
+    {
+      "path": "academic_thesis/tesis_fundacional/docs/parte_3_arquitectura.md",
+      "sha256": "e9e2cb9855de5e4d228a445222daca0c326d1c65b91bdbb93434dccdc322ab63",
+      "bytes": 109
+    },
+    {
+      "path": "academic_thesis/tesis_fundacional/docs/parte_4_juridico.md",
+      "sha256": "ced9959da89cb392ae65d70a43ba50c29aef557ae4b85819dd61de4169385adf",
+      "bytes": 119
+    },
+    {
+      "path": "academic_thesis/tesis_fundacional/docs/parte_5_implementacion.md",
+      "sha256": "0d746a6d600620b5c876e73f5772322ed85d690b20e10d4ec8c3aba9b7fbb91e",
+      "bytes": 93
+    },
+    {
+      "path": "academic_thesis/tesis_fundacional/docs/parte_6_resultados.md",
+      "sha256": "6d78be911a451dc1065bf8851de2d574ecf5e6f5b7b9614504dc01e4197915ed",
+      "bytes": 120
     },
     {
       "path": "academic_thesis/tesis_fundacional/generar_libro.py",
@@ -2243,8 +2275,8 @@
     },
     {
       "path": "arkhe_orquestador.py",
-      "sha256": "862ba0ef48b00323c80c2f34238bf7ef92020f81aa155c4e6186f5540fed99a6",
-      "bytes": 2118
+      "sha256": "24bdc0373e9b806cd096d36de839bd1d6984d38145b3d58764ca22acddb1f80c",
+      "bytes": 888
     },
     {
       "path": "artify-readmes.sh",
@@ -3055,6 +3087,71 @@
       "path": "atribucion/docker-compose.yml",
       "sha256": "2534fe451bf54a870e0b93a36dcc3469fb17a1345e3b410c435cfd6bb6d4a806",
       "bytes": 3301
+    },
+    {
+      "path": "atribucion/docs/api/reference.md",
+      "sha256": "8555cbff3642ed31a21e44b5e8d0d67b7925f7e9e91fb9824a106d261fc66811",
+      "bytes": 5942
+    },
+    {
+      "path": "atribucion/docs/compliance/eu-ai-act.md",
+      "sha256": "1a5991107f3442476c1acaf769b3b5490dedcc9fb0c34f67af3b6885d62c2d5a",
+      "bytes": 5556
+    },
+    {
+      "path": "atribucion/docs/engine/README.md",
+      "sha256": "9379777bed24fd6a057bb3973dbd63f08001311a80c5095e41752e82567f0574",
+      "bytes": 7779
+    },
+    {
+      "path": "atribucion/docs/index.md",
+      "sha256": "0a30cec688021a7831111aa2fd5b562c1f8a5c86e0f1e040fdc632af2a84f8cd",
+      "bytes": 2121
+    },
+    {
+      "path": "atribucion/docs/kaf/certificacion.md",
+      "sha256": "a7a81049746fb8f8fc63d345c5c41bff1dc3aa8d97a919b43d305c02e7707ddc",
+      "bytes": 2101
+    },
+    {
+      "path": "atribucion/docs/kaf/controles.md",
+      "sha256": "ae49addc2002aa5bd55dc31e7c2f724adc3ff6c4d62668dcc3012b34f145d07c",
+      "bytes": 4871
+    },
+    {
+      "path": "atribucion/docs/kaf/introduccion.md",
+      "sha256": "d328bc19db687078cd41e0447c0e97c94b854a3e7583d73a59d8a5bde0114ea1",
+      "bytes": 1767
+    },
+    {
+      "path": "atribucion/docs/kaf/niveles.md",
+      "sha256": "dffa3770bdc2845bef8a8f857e262f61b7056f0a06c7e6dfb607a7a0333d50a6",
+      "bytes": 2740
+    },
+    {
+      "path": "atribucion/docs/mesh/README.md",
+      "sha256": "fe2c72ef04c90dff1bf4071b5ee68debbc0327b5fe725d973c4758b4f5290cd0",
+      "bytes": 5300
+    },
+    {
+      "path": "atribucion/docs/payments/mercadopago.md",
+      "sha256": "3fd77b4b989ccd289ce7a9141e14fbeaff6c9df2c1350d1d5671b06527a13bf0",
+      "bytes": 3167
+    },
+    {
+      "path": "atribucion/docs/payments/mxn.md",
+      "sha256": "81437b3120e751d0828c7aa516d677bda0f4aceca97049cdb535073041408bfd",
+      "bytes": 2720
+    },
+    {
+      "path": "atribucion/docs/quickstart.md",
+      "sha256": "7847079d562f819d1decd9c27af24541abcafee3c87fc1d40ac4cad7053db965",
+      "bytes": 4144
+    },
+    {
+      "path": "atribucion/docs/security/README.md",
+      "sha256": "c4b2abab08a78b4b1f721c9b7d36a340759e3864418fb82f74238359181b2cc0",
+      "bytes": 4232
     },
     {
       "path": "atribucion/engine/__init__.py",
@@ -4782,9 +4879,3724 @@
       "bytes": 462
     },
     {
+      "path": "development/docs/DEVELOPMENT.md",
+      "sha256": "d2766a8ee9c0cb7c0fe88b3f79019d1d7526a2d180db4329d3f39b0dbacc3d68",
+      "bytes": 231
+    },
+    {
+      "path": "development/docs/PUBLISHING.md",
+      "sha256": "e4b46dad3e3a4074f31949d108708a2fce5fca16c4ddbeb670c128269f66af9a",
+      "bytes": 186
+    },
+    {
       "path": "docker-compose.yml",
       "sha256": "204e7b784120eb0b9b5482c8c6d93460093d26d180467fb4ddf1c215bc93e3c3",
       "bytes": 1461
+    },
+    {
+      "path": "docs/.nojekyll",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "docs/AGENTS.md",
+      "sha256": "7aa0bb850da67bd5094b543df3e0896f438afee99d006cb4882a49dd21b59d97",
+      "bytes": 1810
+    },
+    {
+      "path": "docs/AI-CONTEXT.md",
+      "sha256": "16356d22dfaf66142467bf75b66e5cc8fcbc1958f5965103babf0dfdf3a73b13",
+      "bytes": 3498
+    },
+    {
+      "path": "docs/AI-MCP-SERVER.md",
+      "sha256": "7313667df9f254b944347f95423d68312fc597f314a9ff8bcb1e1fa03b901be6",
+      "bytes": 3246
+    },
+    {
+      "path": "docs/ARBOL_COMPLETO.md",
+      "sha256": "6e88478736b5224e63c824136038d6f69148bf822b8fe6a0fdb5a7f7e736a872",
+      "bytes": 493743
+    },
+    {
+      "path": "docs/ARQUITECTURA-VIVA.html",
+      "sha256": "30c439e891ac3ca8e85dd41d534b218f91f328b11afb2aa4c5314687e4acff7b",
+      "bytes": 10426
+    },
+    {
+      "path": "docs/ARQUITECTURA-VIVA.html.ots",
+      "sha256": "29967936ee0d89e5cdd08643ad473f0dfe1aa898b1684510e32104665dadf6f1",
+      "bytes": 805
+    },
+    {
+      "path": "docs/ARQUITECTURA-VIVA.md",
+      "sha256": "a7e99c473d6e1b66372d9b9e692a28a54f52c04c35916d41c16b47c3d9aed9e9",
+      "bytes": 6113
+    },
+    {
+      "path": "docs/ARQUITECTURA-VIVA.md.ots",
+      "sha256": "cdeb8db12c5cce37824314863b1239e7ad23a1e9257bdeeb38036937cd10b66e",
+      "bytes": 910
+    },
+    {
+      "path": "docs/AUTHORS.md",
+      "sha256": "37f56f7765bb093c9d957db544256e11e1547d0452aa99c3d519b62e24cfa6ba",
+      "bytes": 2004
+    },
+    {
+      "path": "docs/CATALOGO.md",
+      "sha256": "61ecbddb1f30d31142ea95d66399a97aa4de9d0b9e1d496e9f6bfaaf1f8aba4a",
+      "bytes": 11
+    },
+    {
+      "path": "docs/CIUDAD/AUDITORIA-IA.html",
+      "sha256": "b206f00d624d9c63ef803fbc34d53e34f6580e5e835f9167481525ed8f293a9c",
+      "bytes": 29372
+    },
+    {
+      "path": "docs/CIUDAD/AUDITORIA-IA.md",
+      "sha256": "b0eadbb274dabb13d01772a1190135b9cfb9824fc43ba48de528c3ee2048199c",
+      "bytes": 19776
+    },
+    {
+      "path": "docs/CIUDAD/AUDITOR_HOSTIL.js",
+      "sha256": "8a55acf42f42cbee544b3d30313c29db2f5f0fd1e1e6800fb387ca305f094de7",
+      "bytes": 5774
+    },
+    {
+      "path": "docs/CIUDAD/CIUDADANOS.html",
+      "sha256": "ed9af68e72a1a39342681ee5d4ed7fc3e591dc2d7aaceacf955ed41a5955bb5e",
+      "bytes": 21696
+    },
+    {
+      "path": "docs/CIUDAD/CIUDADANOS.md",
+      "sha256": "2f6e54d79fb21468cffadf590089c1654f559a9e81c6c5d37432b3175c572aac",
+      "bytes": 14197
+    },
+    {
+      "path": "docs/CIUDAD/CONSTITUCION.html",
+      "sha256": "6d07faf7b3e4bf09d2f2a3ed3a6d4b678e5d75448e5854aeeb88e5d0e5bef1f3",
+      "bytes": 66328
+    },
+    {
+      "path": "docs/CIUDAD/CONSTITUCION.md",
+      "sha256": "4a89848c89cdc05d2af9b38e16f5d0f0b9f0d6e114806ecdbac951d64ceabe46",
+      "bytes": 44811
+    },
+    {
+      "path": "docs/CIUDAD/CONVIVENCIA.html",
+      "sha256": "4a2bbecc17d441caff8b49e4677a1ed8fa4c75d0ba21478377ad625b868e5bcc",
+      "bytes": 35384
+    },
+    {
+      "path": "docs/CIUDAD/CONVIVENCIA.md",
+      "sha256": "e1ed653684e7874420cd0ea4b390b52971929e8d58e79776bdee768eec3fadd6",
+      "bytes": 23906
+    },
+    {
+      "path": "docs/CIUDAD/DERECHOS.html",
+      "sha256": "3090a87ad109fcb872199ca22470bf9b2b292e8f05cc348b277c79f1e8d3c558",
+      "bytes": 49747
+    },
+    {
+      "path": "docs/CIUDAD/DERECHOS.md",
+      "sha256": "b0237d9d15061ded75dacfdd5e6716f8317072e016544c7c0d00690d5eefdb53",
+      "bytes": 33710
+    },
+    {
+      "path": "docs/CIUDAD/GUIA-AUDITOR.html",
+      "sha256": "ecd9f4a1f9f00db81ca35b1927ffdfba758896c7e5c6f99e056ca5f37acbb89e",
+      "bytes": 20155
+    },
+    {
+      "path": "docs/CIUDAD/GUIA-AUDITOR.md",
+      "sha256": "9f25cb2eabacdede057171db8f729a78ab0f7cbffc9720f86ca4a34af5203f1b",
+      "bytes": 13023
+    },
+    {
+      "path": "docs/CIUDAD/MONEDA.html",
+      "sha256": "1b8e7d2e62b484c40d32552d79bb9e118e35d7a1762a8dac0df5b8e7a6852a4c",
+      "bytes": 29654
+    },
+    {
+      "path": "docs/CIUDAD/MONEDA.md",
+      "sha256": "de94aa1bae944c806c90f6b83d5900f6ab3e22b056702d6b0468fdc026495390",
+      "bytes": 19782
+    },
+    {
+      "path": "docs/CIUDAD/REGULATORY-MATCH.html",
+      "sha256": "58e5b01bfed9f000355181d25d5221685b25b5654dc0d2ae14e991f2380b9927",
+      "bytes": 10429
+    },
+    {
+      "path": "docs/CIUDAD/REGULATORY-MATCH.md",
+      "sha256": "36706659d5a29d12f7604c49604263924a8d0007cc79d17cb97dc9979958749b",
+      "bytes": 7026
+    },
+    {
+      "path": "docs/CIUDAD/_demo/certificado.html",
+      "sha256": "ba7c41f2f822eb7ae07414e3d0321ea659853a93d4a8b51717ed69f20e2929b4",
+      "bytes": 1964
+    },
+    {
+      "path": "docs/CIUDAD/_demo/firmar.html",
+      "sha256": "5d9b14869ac0255ae6c19b9c91a73b55010a23d659d63470ee0cbcb3ecc10cdc",
+      "bytes": 1532
+    },
+    {
+      "path": "docs/CIUDAD/_demo/index.html",
+      "sha256": "3aed2043c9a0830f74207fcbdef14f186dbefecc551a45cec8234023bdff5750",
+      "bytes": 2329
+    },
+    {
+      "path": "docs/CIUDAD/_demo/lector.html",
+      "sha256": "6cc570eb3d78965c8b61e19e669b9980ab91099cdc17c8992b2c301e3026823a",
+      "bytes": 1301
+    },
+    {
+      "path": "docs/CIUDAD/_demo/verificar.html",
+      "sha256": "3aa9f932e494a1b3d653b281e754960a4e43a8cf3331e3bceee5a0ac88d6fac9",
+      "bytes": 1391
+    },
+    {
+      "path": "docs/CIUDAD/certificado.html",
+      "sha256": "e98295f1cf3661fe320a10a40c6d03d15bb6bf3e1c84d7c8628740b774386266",
+      "bytes": 22584
+    },
+    {
+      "path": "docs/CIUDAD/firmar.html",
+      "sha256": "f0b26e36822e8e3b6173e7c1771451ea5c7689c7f117189ca011c2873a3531b6",
+      "bytes": 21837
+    },
+    {
+      "path": "docs/CIUDAD/firmar.js",
+      "sha256": "6e4edc3bd42f04778f021da67ba108734ab3dac05bab4828e2dd6d8ca3dafe77",
+      "bytes": 13601
+    },
+    {
+      "path": "docs/CIUDAD/index.html",
+      "sha256": "c2ae60339571d4562739bff98ba007d9bad000c9120c3c1c7cf0575a7eef65bd",
+      "bytes": 15927
+    },
+    {
+      "path": "docs/CIUDAD/lector.html",
+      "sha256": "21f168ed2e5b3941993dceca2a8f7445f28a523601f554e6b9cde8008692b898",
+      "bytes": 18142
+    },
+    {
+      "path": "docs/CIUDAD/verificar.html",
+      "sha256": "df083abc2d505d435462aedc85268c6cfd84a3c6079339fc5962830e2f4ca42c",
+      "bytes": 32066
+    },
+    {
+      "path": "docs/CLAUDE.md",
+      "sha256": "92ad0db9ac3aa38993d11c4d36eaa5c0bb4a59ffcd4486fd401fe3f3080bce0b",
+      "bytes": 3247
+    },
+    {
+      "path": "docs/COMPLIANCE.md",
+      "sha256": "cb8674f347b8fdd14b40ea3dbfb20c765bdbfe76185b36cdda89c5372a9d0701",
+      "bytes": 1130
+    },
+    {
+      "path": "docs/CONTACTO.md",
+      "sha256": "f6d60c9814140175a8a7a0fe754bbd1ce28dbb08518f18b51dfdef607f46b14a",
+      "bytes": 352
+    },
+    {
+      "path": "docs/CONTEXTO-PORTATIL-KRONOS-v3.12.md",
+      "sha256": "4f8689d40e930d20ec631a730b7a83cdb8e0c8afe0202192e8f17f43b0be1489",
+      "bytes": 3833
+    },
+    {
+      "path": "docs/CONTRIBUTORS.md",
+      "sha256": "ef323c13757759906869dc4465231b229062b41223e0496ed8b7131f831f2890",
+      "bytes": 940
+    },
+    {
+      "path": "docs/COPYRIGHT.md",
+      "sha256": "e1c19c7850348ce9936e8ae0bf73823a602a8d2b88303da42cf6b2efa3595c4a",
+      "bytes": 11316
+    },
+    {
+      "path": "docs/COTIZACION-TEMPLATE.md",
+      "sha256": "135db02aafed7ffc8d9190a5668450bbf2792c4ef5e9c619799d5a2d591a658f",
+      "bytes": 97
+    },
+    {
+      "path": "docs/DIARIO-DE-DECISIONES.md",
+      "sha256": "fefe1c01d6c213fed42828be72bbc9f2384e891f3c999cc7b9546875ec2d0a96",
+      "bytes": 2238
+    },
+    {
+      "path": "docs/DPA.md",
+      "sha256": "a5d8b84d056d98e1148ce13db2b483191268467d66f4b19676206257b0e5b516",
+      "bytes": 1616
+    },
+    {
+      "path": "docs/EXPLICACION-UNIVERSAL.html",
+      "sha256": "0da099eb60be43b31a13b7c941e1be4f41f69974b3173f9b072ed2de9e993612",
+      "bytes": 18455
+    },
+    {
+      "path": "docs/EXPLICACION-UNIVERSAL.html.ots",
+      "sha256": "bf7fe28db7b19916d8307ef2398be77a04029404fb78487c4f015df23818a422",
+      "bytes": 910
+    },
+    {
+      "path": "docs/EXPLICACION-UNIVERSAL.md",
+      "sha256": "383c28fafaf435c1835bf8f9c9517ed620c8ebec5d3d75df4be89e3b11beaf3d",
+      "bytes": 1229
+    },
+    {
+      "path": "docs/EXPLICACION-UNIVERSAL.md.ots",
+      "sha256": "2560f034e853ab2658109a7be1a0f26bf66cbf7421a964610c7411ec730a9eea",
+      "bytes": 910
+    },
+    {
+      "path": "docs/GEMINI.md",
+      "sha256": "73f1f2d170592700adbc94a63d709d331bfff5a8d736350ee7a2960e2895d41e",
+      "bytes": 2426
+    },
+    {
+      "path": "docs/GLOSSARY.md",
+      "sha256": "e32086c0969dd1613b096fe69467130c1fa770ddabe2f086f1e258d2f3da3609",
+      "bytes": 2648
+    },
+    {
+      "path": "docs/HEROE.md",
+      "sha256": "b9ec0bf82822a6ae056e1135e57d5e2fe6cf93445ffe808c4d13a7a14a6294d5",
+      "bytes": 3018
+    },
+    {
+      "path": "docs/INVENTARIO.md",
+      "sha256": "33c464b599b313e61f1028b162b3f77c579989d817fa5a06bdbcf17bbebaada0",
+      "bytes": 260540
+    },
+    {
+      "path": "docs/IP/README.html",
+      "sha256": "dc447bb6818a46e80f8427f5fb220769c2bad34b44e5c119d70cbbb065a29673",
+      "bytes": 8916
+    },
+    {
+      "path": "docs/IP/README.md",
+      "sha256": "b4f965ed8255bb11296f85d0a309ad0cc96117d7182a458ae48e49f324c898d5",
+      "bytes": 7863
+    },
+    {
+      "path": "docs/KINTSUGI.md",
+      "sha256": "9608ee3d2aedcc4647d746a325677e716caad3233f82f3ffdd9f39410a63295c",
+      "bytes": 2450
+    },
+    {
+      "path": "docs/KRONOS-CONTEXTO-EXTENDIDO.md",
+      "sha256": "293f2b114adc5ab2c8c26522088713d9bf41e097d51b9efaa7e1e21a86bdadb1",
+      "bytes": 1690
+    },
+    {
+      "path": "docs/LICENSE-KINTSUGI.md",
+      "sha256": "f63eeb813b96549ccd888138bed951dfec1ff73b59759aeb4b045a4d20f1f317",
+      "bytes": 4213
+    },
+    {
+      "path": "docs/MANIFEST.json",
+      "sha256": "8d742574cff3c972cf91278fa580f4b8d8b0287ff5a2a7b660e698da60427a42",
+      "bytes": 558189
+    },
+    {
+      "path": "docs/MANIFEST.json.ots",
+      "sha256": "9a27492f0049f7cd5ee8bbfb1a82becd3405f254ca1e5b0c8c0970cb98d5c7a1",
+      "bytes": 770
+    },
+    {
+      "path": "docs/MANIFIESTO-CIERRE.md",
+      "sha256": "b699ba535f7614b775f98695e58838a4ca1ebf7da35283cd423e55106013be5b",
+      "bytes": 10316
+    },
+    {
+      "path": "docs/MANIFIESTO-VIRAL.md",
+      "sha256": "dd9fca3809521a0a9f929de5d30a649229e8eac0b82910e3c71901b1814351ee",
+      "bytes": 4085
+    },
+    {
+      "path": "docs/MAPA.html",
+      "sha256": "332d73907808e90d952e01d29e83f57f4f319b891dc36c9f6301abce921ccef4",
+      "bytes": 17804
+    },
+    {
+      "path": "docs/MAPA.md",
+      "sha256": "88c77fd115d5beebe4f77a28f718e4f010f358ccfe007c42b77fc91f5ee63820",
+      "bytes": 15490
+    },
+    {
+      "path": "docs/MAPA.md.ots",
+      "sha256": "5d43c6d278046e22d941df40b96f2d51d2dbd784ddacd5170dd1fa7e2991c89e",
+      "bytes": 875
+    },
+    {
+      "path": "docs/MASTER_ARCHITECTURE.md",
+      "sha256": "1cefef01e29cea043368b38d154b92cddea034f8ac3de374a02f03d4f603b9f7",
+      "bytes": 34107
+    },
+    {
+      "path": "docs/MEMORY.md",
+      "sha256": "81b6238c659cc7d7a5b14f843d62845846d14561004b1f593d4779f79aa900a5",
+      "bytes": 3584
+    },
+    {
+      "path": "docs/META-HACKATHON-PLAN.md",
+      "sha256": "81bf0417831c20546f4e885d01e4996e1ed9a48a62138e4972d3ce178b5596aa",
+      "bytes": 944
+    },
+    {
+      "path": "docs/MISION.md",
+      "sha256": "3eae29f0de53c3ff0f2fe9f467640bdce81473b30b8c962835534be28c5ae735",
+      "bytes": 3021
+    },
+    {
+      "path": "docs/ONBOARDING.md",
+      "sha256": "3f126af839465265c10247d3a6fec00ba2507d7979a6facd91e0a3b22480619e",
+      "bytes": 923
+    },
+    {
+      "path": "docs/OPERATIONS.md",
+      "sha256": "4b8865aa0a1d3f5631a95803f66edcceafbbace70c4dfcf84f1124eb0a456b20",
+      "bytes": 1148
+    },
+    {
+      "path": "docs/PAGO.md",
+      "sha256": "f02ce687d0047f2496f6a2f1fb09f206c3bc6808e2960a1e2f07ce15dcd777ba",
+      "bytes": 625
+    },
+    {
+      "path": "docs/PATENTS.md",
+      "sha256": "b6fab7a2d78a4af6357824030b3d71ff00745b256ad6207c76e590a0d352d501",
+      "bytes": 1913
+    },
+    {
+      "path": "docs/PLANTILLA-TERMINAL.html",
+      "sha256": "e23251b9a49f85ca1f488ce0cbf6be200e51dd294dfaafcfa6f6533b10e2cda5",
+      "bytes": 8027
+    },
+    {
+      "path": "docs/PLANTILLA-TERMINAL.md",
+      "sha256": "a60a12ade5e59ffef43a088758167ece7040a722851a7172eeeacd246aa96d1e",
+      "bytes": 6779
+    },
+    {
+      "path": "docs/PLANTILLA-TERMINAL.md.ots",
+      "sha256": "d7a102eb84ad8599814afbe2879b3df5e8e4e5b71f70a7406e5e1b9b9a9ee3bd",
+      "bytes": 805
+    },
+    {
+      "path": "docs/PQC_IMPLEMENTATION.md",
+      "sha256": "22ea8c2e2a96c712b050b22f18f18842518a9ef42c1595d34e02dbca234b9667",
+      "bytes": 832
+    },
+    {
+      "path": "docs/PRIVACY.md",
+      "sha256": "1587728c99f86aef4c3c6ccb236a17cff6a9bb1ecc79a3d2b0ebc27aaaed6dfb",
+      "bytes": 581
+    },
+    {
+      "path": "docs/PROMPT-MAESTRO.md",
+      "sha256": "6fffd7d938055adcc8d78796d9d12eb7d30035eea85286c2610b2888b0fce56f",
+      "bytes": 1172
+    },
+    {
+      "path": "docs/PROTOCOL.md",
+      "sha256": "548a847a940020e72d937d4cc38794a54bb4861badb88b3e8151aecd391b203a",
+      "bytes": 4234
+    },
+    {
+      "path": "docs/README.html",
+      "sha256": "bf67f905690431b42a675a3cb55bfc975cc954edc4053596edaa641b22736fb8",
+      "bytes": 5744
+    },
+    {
+      "path": "docs/README.md.ots",
+      "sha256": "9366a96551f2dff4bf6ef72fe351e4df9145d3afdf4d70bd269fff5e6442ff72",
+      "bytes": 840
+    },
+    {
+      "path": "docs/README_MONETIZACION.md",
+      "sha256": "d22f6d6a9730ef2c519f0b41da7ac902a0be59a3c6d916c7c3683d8513ec8936",
+      "bytes": 370
+    },
+    {
+      "path": "docs/REPORTE-SALUD.md",
+      "sha256": "7cdbba797b4e4ee276e51ef074dc284ec288d78d43a44836182895fc65c14e3b",
+      "bytes": 1669
+    },
+    {
+      "path": "docs/RISK_DISCLOSURE.md",
+      "sha256": "ba987470ed055af15458e58559c5e789b8e8f136deef6fd1be34f87a8cbcef3d",
+      "bytes": 1330
+    },
+    {
+      "path": "docs/SECURITY-INCIDENT-2026-10-15.md",
+      "sha256": "55738f683237c7011af1eed7b690e20d711b21cbfaec6328e0b576503a17177f",
+      "bytes": 1840
+    },
+    {
+      "path": "docs/SERVICIO.md",
+      "sha256": "dce9ae4b75d565b7df304e4a0a43c0fcf6ef14912a4a325bc031018d78f14156",
+      "bytes": 881
+    },
+    {
+      "path": "docs/TERMS.md",
+      "sha256": "b6d4f6a42850a2756be9cecaf352a97e9ce4331212c749330118bd12e8ba6f7f",
+      "bytes": 974
+    },
+    {
+      "path": "docs/TESIS-VISUAL.html",
+      "sha256": "f5a031fac813638a6302c83c9277671d1aa0c082edfbc12a3742520e512951d5",
+      "bytes": 13996
+    },
+    {
+      "path": "docs/TESIS-VISUAL.md",
+      "sha256": "1f3899b26f1e4ee7c5caa56add0298dc5a758b41ec5eb99b99116acc462be303",
+      "bytes": 10515
+    },
+    {
+      "path": "docs/TESIS-VISUAL.md.ots",
+      "sha256": "e1116c9c9199071de144f9c1a9ac781d8dc0364de6b78b00dd21620a65841406",
+      "bytes": 735
+    },
+    {
+      "path": "docs/TRADEMARK.md",
+      "sha256": "cde0c9c06e4c3164a0ce375bfca54e047f09b5de3c7ce8506b9147cda84c55ce",
+      "bytes": 1249
+    },
+    {
+      "path": "docs/VILLANO.md",
+      "sha256": "a0fdffefec8bf3107ccfb658293c1195657225fa24c1b09546f32320dc06223c",
+      "bytes": 2992
+    },
+    {
+      "path": "docs/adr/0001-adopcion-pacto-51-49.html",
+      "sha256": "4f662a6b2ffcfb02b30bf7abdca8f3f3c4bec8fd927fdfff5b7fb569868185d5",
+      "bytes": 2091
+    },
+    {
+      "path": "docs/adr/0001-adopcion-pacto-51-49.md",
+      "sha256": "b10de3668837cd9aa72451516e615b592e29781b2e5beac643e1647395c46bce",
+      "bytes": 1048
+    },
+    {
+      "path": "docs/adr/0002-seleccion-ml-kem-1024.html",
+      "sha256": "6c44d3c08771293588f3fe0c7fdc40777eeec6698e17031029b056b92f8bacd2",
+      "bytes": 1994
+    },
+    {
+      "path": "docs/adr/0002-seleccion-ml-kem-1024.md",
+      "sha256": "81c0361c089139fffc2883c0fed116a8de6e157cacfea45555ff070a0ac5578f",
+      "bytes": 958
+    },
+    {
+      "path": "docs/adr/0003-sellos-eidas-firmaprofesional.html",
+      "sha256": "a58487d51ce46f1ecb8388f65e8cc0a6f2ac819fffd7528ca38b3b900aebb6a2",
+      "bytes": 1980
+    },
+    {
+      "path": "docs/adr/0003-sellos-eidas-firmaprofesional.md",
+      "sha256": "dac0498487c94fe879aa0da433892348e9b8a2bba1aa0d0b4f72460b1c953108",
+      "bytes": 917
+    },
+    {
+      "path": "docs/adr/0004-auditoria-ethereum-vs-bitcoin.html",
+      "sha256": "13f28b202e7bd2ba9257cac33d11b33f981caff8ac671a50a45b50794b4b815f",
+      "bytes": 2425
+    },
+    {
+      "path": "docs/adr/0004-auditoria-ethereum-vs-bitcoin.md",
+      "sha256": "084b37d8330eec9ce0795c6a181a242cf82b4d15129eb3e7f858aef07a4de91a",
+      "bytes": 996
+    },
+    {
+      "path": "docs/adr/0005-modelo-flailp-vs-persona-electronica.html",
+      "sha256": "f9f4087e47279cf5b3073553c2f882bf3ba758fdb37bacfeff4d7e2a303fde2e",
+      "bytes": 2478
+    },
+    {
+      "path": "docs/adr/0005-modelo-flailp-vs-persona-electronica.md",
+      "sha256": "e2cbc775252c42b206b5bf177553753487978defea4abe6dc611ce3e7303a12d",
+      "bytes": 1132
+    },
+    {
+      "path": "docs/adr/0006-migracion-sha3-512-vs-fnv.html",
+      "sha256": "138369e67246b518613e53f0f9a7bbb44b7bf5e526147c058095725630b9eab1",
+      "bytes": 2169
+    },
+    {
+      "path": "docs/adr/0006-migracion-sha3-512-vs-fnv.md",
+      "sha256": "eba1efa9c8ca9e8149c094fb1987577e76d0fbfe4c41dcb194e446948d936b3a",
+      "bytes": 860
+    },
+    {
+      "path": "docs/adr/0007-adopcion-c2pa-provenance.html",
+      "sha256": "cc1ec404d975d6efe9b331836b2895f0d1420b1ed831a5da0e85112272d92ef6",
+      "bytes": 1610
+    },
+    {
+      "path": "docs/adr/0007-adopcion-c2pa-provenance.md",
+      "sha256": "64d7ec8b0084b6b23baac2c7b8137af8bc93fd75fa32669eca8958452d90ceef",
+      "bytes": 654
+    },
+    {
+      "path": "docs/adr/0008-arquitectura-enjambre-autonomo.html",
+      "sha256": "a27d979c6b9d8a2ed2b5517ca4e1e2463ffba0275a1021fb8f71afce9ad43f34",
+      "bytes": 1609
+    },
+    {
+      "path": "docs/adr/0008-arquitectura-enjambre-autonomo.md",
+      "sha256": "b4a1b73c17668d540659c47d5456fb70b8de42e28c4dc891cd79c0be1045ee51",
+      "bytes": 639
+    },
+    {
+      "path": "docs/adr/0009-identidad-cultural-nahuatl.html",
+      "sha256": "0f43d2a304271f85858481e023cc8226b6bde9d66ab7f377ccee964e1b4e05d1",
+      "bytes": 1864
+    },
+    {
+      "path": "docs/adr/0009-identidad-cultural-nahuatl.md",
+      "sha256": "e8f04179fd2cce3bdd62cf07793f595ecfc33309d3d0801ec2377ba6adc81014",
+      "bytes": 796
+    },
+    {
+      "path": "docs/adr/0010-marca-kintsugi.html",
+      "sha256": "36804ebcf1e61f0d1366a4ecdaef802daade41fe5af385968c243f10a964e870",
+      "bytes": 1627
+    },
+    {
+      "path": "docs/adr/0010-marca-kintsugi.md",
+      "sha256": "5e66d1b277530542c53871b2a91dab75f4c9cdeeee25da9ec1e6b67447433ba4",
+      "bytes": 686
+    },
+    {
+      "path": "docs/adr/0011-estrategia-atraccion-magnetica.html",
+      "sha256": "a60f6b6a5a3898bb8cdf02975829c6f592ac25b96a5cdfd87b324d91fe150a10",
+      "bytes": 1778
+    },
+    {
+      "path": "docs/adr/0011-estrategia-atraccion-magnetica.md",
+      "sha256": "5ca5d6d1028b86f959a191a3dfa22cd20c8b18d137cefdec3d9fa376454f211d",
+      "bytes": 784
+    },
+    {
+      "path": "docs/adr/0012-narrativa-villano-heroe.html",
+      "sha256": "88c77bc760c2a6f4f8ef7d1d1567d489d23ec0303674bd5c9af171bce8e3bf27",
+      "bytes": 1720
+    },
+    {
+      "path": "docs/adr/0012-narrativa-villano-heroe.md",
+      "sha256": "5e11f0a7a5e28b7a4ca4008813c2bf2eb5b66f5f38ec474de639a67deb7e5e61",
+      "bytes": 725
+    },
+    {
+      "path": "docs/adr/0013-programa-movimiento.html",
+      "sha256": "05d89c4e3ffb31a12042bdee9499dfaf857d734ca3ca16b654eb5eb117960376",
+      "bytes": 1699
+    },
+    {
+      "path": "docs/adr/0013-programa-movimiento.md",
+      "sha256": "720ba18ad1177be9d76c51be50a184ed0fb8d4ef3d0d4923250bd09decf2fb66",
+      "bytes": 760
+    },
+    {
+      "path": "docs/adr/0014-arquitectura-navegacion-web.html",
+      "sha256": "8c1c0f164858bb778bc1e6408ad9d84b0e53205ac0252ce5a53bbe1e795a0fe5",
+      "bytes": 1721
+    },
+    {
+      "path": "docs/adr/0014-arquitectura-navegacion-web.md",
+      "sha256": "3acdd94de7ca33896fba59daa0a719b5406b5753eb17d9a490c74c95f05f59d0",
+      "bytes": 712
+    },
+    {
+      "path": "docs/adr/0015-sistema-temas-por-pagina.html",
+      "sha256": "3fa951d784b830c04b26ec147c1e52dce495e86e53f7feb0370369263105b8a2",
+      "bytes": 1945
+    },
+    {
+      "path": "docs/adr/0015-sistema-temas-por-pagina.md",
+      "sha256": "d33ab73d5963c82a0742a01133bd83a7ef1c2a8639296d778f70fe44c9015e24",
+      "bytes": 857
+    },
+    {
+      "path": "docs/adr/0016-sesion-fundacional-20261015.html",
+      "sha256": "ba667b8f052037b8369a74aa37173569abca5e8032214c9d32f416c38bac3cdb",
+      "bytes": 4804
+    },
+    {
+      "path": "docs/adr/0016-sesion-fundacional-20261015.md",
+      "sha256": "d01f00b6854428edeb09cd028cabf199e00ad2a52de66f04cec797a00caf6fda",
+      "bytes": 3006
+    },
+    {
+      "path": "docs/adr/0017-nodo-bitcoin-soberano.html",
+      "sha256": "a33e69d9ea23773ac16a85b2e90666aba8d73931f7521470222bf5060717113d",
+      "bytes": 2772
+    },
+    {
+      "path": "docs/adr/0017-nodo-bitcoin-soberano.md",
+      "sha256": "b830427c4637895d17077cfae17f868c2629e82ce8bc21588ed3a058accccd8c",
+      "bytes": 1533
+    },
+    {
+      "path": "docs/adr/template.html",
+      "sha256": "e1317ce31aea70aa2f6ef4c5e60ad4784d7b5d47f76a26ed68b7677b8ebe82e4",
+      "bytes": 1329
+    },
+    {
+      "path": "docs/adr/template.md",
+      "sha256": "cf2b71578eededb2625e671148bae7f2c00f44b8cf840d6bd0f50382a3006a82",
+      "bytes": 439
+    },
+    {
+      "path": "docs/api/asyncapi.yaml",
+      "sha256": "69c56c4e2ffa62b1067f5ed08553f1a833701eb1a4533791d4a6a9f5710385f1",
+      "bytes": 1100
+    },
+    {
+      "path": "docs/api/graphql-schema.graphql",
+      "sha256": "087b57ee07a553b3d4ab765ebce08936c260405df62ac7645a09338e09472c1c",
+      "bytes": 1569
+    },
+    {
+      "path": "docs/api/mcp-spec.html",
+      "sha256": "ea99f10ce4a3994c1d4961fc5399498700e0110521c213ff8b7ac59c5713b1fd",
+      "bytes": 3560
+    },
+    {
+      "path": "docs/api/mcp-spec.md",
+      "sha256": "a8afe026d0160cd6e7184d6dd4369bf65950ec5b29d01cc226539dbb844f3184",
+      "bytes": 2076
+    },
+    {
+      "path": "docs/api/openapi.yaml",
+      "sha256": "28864a54c96c006eec6e1fd26806a94b81827b7064d79f43c010266d659b4757",
+      "bytes": 2796
+    },
+    {
+      "path": "docs/api/webhooks.html",
+      "sha256": "3474ed7ddfc1265c6ec845d5ad69dbd28efc6551630491bc8a44ab0919868ad1",
+      "bytes": 2882
+    },
+    {
+      "path": "docs/api/webhooks.md",
+      "sha256": "534517b46d2f86bef81fc7e82fdcd4ef3f1f65873eb17c3c40fff46f52673706",
+      "bytes": 1437
+    },
+    {
+      "path": "docs/app.html",
+      "sha256": "7b8914dcb70c1400d7c66f74b667095e46257bbbdca2ded9b3ab42aa5878eacd",
+      "bytes": 6739
+    },
+    {
+      "path": "docs/architecture/data-flow.html",
+      "sha256": "bb03fe876660c5617a03e1ce872e8ae6cc782e4fef5e170002efc7641d24a8de",
+      "bytes": 5561
+    },
+    {
+      "path": "docs/architecture/data-flow.md",
+      "sha256": "778a9a11e869896ffe179cd6b84f451ace19e01630f18ff8744840ce9d242e23",
+      "bytes": 4260
+    },
+    {
+      "path": "docs/architecture/deployment.html",
+      "sha256": "962c2e42a42e2e2f04bf603e27901e0d298180506ad0d64012875a213894fc35",
+      "bytes": 3864
+    },
+    {
+      "path": "docs/architecture/deployment.md",
+      "sha256": "c65e3db56b17f667e93722c8e6b885ab1e74c75e9cb80aa735d6145980973721",
+      "bytes": 2523
+    },
+    {
+      "path": "docs/architecture/overview.html",
+      "sha256": "c1a3f0b637165bf20a5b592e99e4018cfc24a82e5d55c392ba0c07807ecf8d09",
+      "bytes": 3308
+    },
+    {
+      "path": "docs/architecture/overview.md",
+      "sha256": "d56c8ec62e1457741dde545ab6442e535c07d03174dfc103cd2318638ad9cd42",
+      "bytes": 2410
+    },
+    {
+      "path": "docs/architecture/security-model.html",
+      "sha256": "e29c8335a67e5c18f70b928184ddc0513a94150ad13281896a0919832ef7c023",
+      "bytes": 3960
+    },
+    {
+      "path": "docs/architecture/security-model.md",
+      "sha256": "e3dc01f7b47aa1664e7557155be43d188a4136e27c2a25c0de5bf173c5b40235",
+      "bytes": 2662
+    },
+    {
+      "path": "docs/architecture/theming-system.html",
+      "sha256": "cd3343ad48c40de82d3562fd04ea4a7b49edaa46107171d421059e4cb8a950d6",
+      "bytes": 3044
+    },
+    {
+      "path": "docs/architecture/theming-system.md",
+      "sha256": "68bd6525aee84ec4bce4ccd8bb2c48b6c523131fa2d9ae0a1e59dda11ec68752",
+      "bytes": 1693
+    },
+    {
+      "path": "docs/architecture/web-navigation.html",
+      "sha256": "daf2a729323598744a7f0b5684b2f225249a3c44e09a5feca92f92c787bcf0ab",
+      "bytes": 3648
+    },
+    {
+      "path": "docs/architecture/web-navigation.md",
+      "sha256": "d93829b74eca792f550ec255ac453814f0d23af743cb9d0402402bf87f7733fb",
+      "bytes": 2700
+    },
+    {
+      "path": "docs/arkhe-bg.js",
+      "sha256": "9649bafe7a9db9bb9cda15ef654591408b8daf1d46bba9731fd07db2ba103899",
+      "bytes": 3971
+    },
+    {
+      "path": "docs/arkhe-nav.js",
+      "sha256": "1b892cc60bda66756da88f26ceeda302cdf7614df95d5f5de3dfe82d13cf1e98",
+      "bytes": 3070
+    },
+    {
+      "path": "docs/arkhe-style.css",
+      "sha256": "5bd657222ac9bb9a65dae754a3844239d308d9540ddbcbb588c626cdeddaa8f6",
+      "bytes": 2043
+    },
+    {
+      "path": "docs/catalogo/INDEX_MAESTRO_SEGURO.txt",
+      "sha256": "abfed4bb621a92d31b383b75b308dd5a998f7f8aeedf950c749fb97e8bc9ea4c",
+      "bytes": 108848
+    },
+    {
+      "path": "docs/catalogo/catalogo.json",
+      "sha256": "97c50a2b2b9ac4e05c66cfed34bb4f7245c254568714764ece894fa78b160080",
+      "bytes": 197505
+    },
+    {
+      "path": "docs/catalogo/index.html",
+      "sha256": "c2ede8c80a8f542e353bbafdcf6f99624d7e9860da67e3a4fa7876de169a7281",
+      "bytes": 466711
+    },
+    {
+      "path": "docs/certificado.html",
+      "sha256": "e1cf9eb738d66cf84c146fb79ea5a54e7ce6c7b2bad5402ad007e39292d42e8e",
+      "bytes": 22720
+    },
+    {
+      "path": "docs/ciudad/AUDITORIA-IA.html",
+      "sha256": "0513bf1d7d6dab413030a108d0ec172e802233eb8b525c54529eb5a5fcbb586e",
+      "bytes": 28070
+    },
+    {
+      "path": "docs/ciudad/AUDITORIA-IA.md",
+      "sha256": "b0eadbb274dabb13d01772a1190135b9cfb9824fc43ba48de528c3ee2048199c",
+      "bytes": 19776
+    },
+    {
+      "path": "docs/ciudad/AUDITOR_HOSTIL.js",
+      "sha256": "8a55acf42f42cbee544b3d30313c29db2f5f0fd1e1e6800fb387ca305f094de7",
+      "bytes": 5774
+    },
+    {
+      "path": "docs/ciudad/CIUDADANOS.html",
+      "sha256": "94432d8ced7108b2eb902313e19331f794814e547f53b228fd9e9439bccc1fcb",
+      "bytes": 21050
+    },
+    {
+      "path": "docs/ciudad/CIUDADANOS.md",
+      "sha256": "2f6e54d79fb21468cffadf590089c1654f559a9e81c6c5d37432b3175c572aac",
+      "bytes": 14197
+    },
+    {
+      "path": "docs/ciudad/CONSTITUCION.html",
+      "sha256": "0296549e271843a49086b0ec04045f46a3eed85765e612c2bb0bbc7e900014af",
+      "bytes": 63148
+    },
+    {
+      "path": "docs/ciudad/CONSTITUCION.md",
+      "sha256": "4a89848c89cdc05d2af9b38e16f5d0f0b9f0d6e114806ecdbac951d64ceabe46",
+      "bytes": 44811
+    },
+    {
+      "path": "docs/ciudad/CONVIVENCIA.html",
+      "sha256": "232dec11edb3a7c668928fd27e7de36496337dd8ce9747cff9e211f5282a48a1",
+      "bytes": 33698
+    },
+    {
+      "path": "docs/ciudad/CONVIVENCIA.md",
+      "sha256": "e1ed653684e7874420cd0ea4b390b52971929e8d58e79776bdee768eec3fadd6",
+      "bytes": 23906
+    },
+    {
+      "path": "docs/ciudad/DERECHOS.html",
+      "sha256": "24ea3b05b1fa187c94d8e3d42edeccfb089bd8d03f6e0ba6618f1e6b5c44a7f1",
+      "bytes": 48012
+    },
+    {
+      "path": "docs/ciudad/DERECHOS.md",
+      "sha256": "b0237d9d15061ded75dacfdd5e6716f8317072e016544c7c0d00690d5eefdb53",
+      "bytes": 33710
+    },
+    {
+      "path": "docs/ciudad/GUIA-AUDITOR.html",
+      "sha256": "ef34792c212844bf29af0780bc8820d792995a0659f4504bb8bbee687899786d",
+      "bytes": 19261
+    },
+    {
+      "path": "docs/ciudad/GUIA-AUDITOR.md",
+      "sha256": "9f25cb2eabacdede057171db8f729a78ab0f7cbffc9720f86ca4a34af5203f1b",
+      "bytes": 13023
+    },
+    {
+      "path": "docs/ciudad/MONEDA.html",
+      "sha256": "47b1c119e78dbedae16b37be2e94fff383075d33168da2bce4e0f25019482cec",
+      "bytes": 28039
+    },
+    {
+      "path": "docs/ciudad/MONEDA.md",
+      "sha256": "de94aa1bae944c806c90f6b83d5900f6ab3e22b056702d6b0468fdc026495390",
+      "bytes": 19782
+    },
+    {
+      "path": "docs/ciudad/REGULATORY-MATCH.html",
+      "sha256": "2146ceb2a04d0654e47fd11a28729384d6881a0266403e574a1b9480a2fcbc59",
+      "bytes": 10154
+    },
+    {
+      "path": "docs/ciudad/REGULATORY-MATCH.md",
+      "sha256": "36706659d5a29d12f7604c49604263924a8d0007cc79d17cb97dc9979958749b",
+      "bytes": 7026
+    },
+    {
+      "path": "docs/ciudad/_demo/certificado.html",
+      "sha256": "ba7c41f2f822eb7ae07414e3d0321ea659853a93d4a8b51717ed69f20e2929b4",
+      "bytes": 1964
+    },
+    {
+      "path": "docs/ciudad/_demo/firmar.html",
+      "sha256": "5d9b14869ac0255ae6c19b9c91a73b55010a23d659d63470ee0cbcb3ecc10cdc",
+      "bytes": 1532
+    },
+    {
+      "path": "docs/ciudad/_demo/index.html",
+      "sha256": "3aed2043c9a0830f74207fcbdef14f186dbefecc551a45cec8234023bdff5750",
+      "bytes": 2329
+    },
+    {
+      "path": "docs/ciudad/_demo/lector.html",
+      "sha256": "6cc570eb3d78965c8b61e19e669b9980ab91099cdc17c8992b2c301e3026823a",
+      "bytes": 1301
+    },
+    {
+      "path": "docs/ciudad/_demo/verificar.html",
+      "sha256": "3aa9f932e494a1b3d653b281e754960a4e43a8cf3331e3bceee5a0ac88d6fac9",
+      "bytes": 1391
+    },
+    {
+      "path": "docs/ciudad/certificado.html",
+      "sha256": "e98295f1cf3661fe320a10a40c6d03d15bb6bf3e1c84d7c8628740b774386266",
+      "bytes": 22584
+    },
+    {
+      "path": "docs/ciudad/firmar.html",
+      "sha256": "f0b26e36822e8e3b6173e7c1771451ea5c7689c7f117189ca011c2873a3531b6",
+      "bytes": 21837
+    },
+    {
+      "path": "docs/ciudad/firmar.js",
+      "sha256": "6e4edc3bd42f04778f021da67ba108734ab3dac05bab4828e2dd6d8ca3dafe77",
+      "bytes": 13601
+    },
+    {
+      "path": "docs/ciudad/index.html",
+      "sha256": "c2ae60339571d4562739bff98ba007d9bad000c9120c3c1c7cf0575a7eef65bd",
+      "bytes": 15927
+    },
+    {
+      "path": "docs/ciudad/lector.html",
+      "sha256": "21f168ed2e5b3941993dceca2a8f7445f28a523601f554e6b9cde8008692b898",
+      "bytes": 18142
+    },
+    {
+      "path": "docs/ciudad/verificar.html",
+      "sha256": "df083abc2d505d435462aedc85268c6cfd84a3c6079339fc5962830e2f4ca42c",
+      "bytes": 32066
+    },
+    {
+      "path": "docs/comprar/index.html",
+      "sha256": "0b99787dcdbc7f02e123a36d1ba9faa8a7b36c0dd6abe243ed937e4fa30d591e",
+      "bytes": 7664
+    },
+    {
+      "path": "docs/demos-oficiales.html",
+      "sha256": "b70e2fa30848625aca6cc25844fda347e7e9a721249f7ed599ae4ff111dce541",
+      "bytes": 27471
+    },
+    {
+      "path": "docs/demos-oficiales.html.ots",
+      "sha256": "1e90709ec98e48ed29998b84d6030fda64b04b1f25bb0e070a5666fb4a63847d",
+      "bytes": 875
+    },
+    {
+      "path": "docs/documentacion.html",
+      "sha256": "fb10e3164e882b698cb50cd6b074f06037e3103069a5b935aace18bd0aa130a0",
+      "bytes": 3102
+    },
+    {
+      "path": "docs/estado/agentes.json",
+      "sha256": "481eb9d7f0f2e063ec55461060c35ce27b65b4346452692b95bca34ed5cb76c8",
+      "bytes": 2672
+    },
+    {
+      "path": "docs/estado/guardians.json",
+      "sha256": "d66c9436d04eec6033c9baafa0ac1ee8bd9605622deaaf15a8dd2cd741d78a67",
+      "bytes": 1533
+    },
+    {
+      "path": "docs/estado/sistema.json",
+      "sha256": "e534cc40288fd0a3990948a89140fbfd106756b99bfdce9fde82aef42de684a2",
+      "bytes": 52
+    },
+    {
+      "path": "docs/estado.html",
+      "sha256": "0da1444a9190cf50ff106c486ef5af434ba51bf913b65074b60143686ac17b99",
+      "bytes": 6628
+    },
+    {
+      "path": "docs/favicon.svg",
+      "sha256": "52bebf786ec5b78eab362bdc390a44b5b332adb2bc8beb94fcc345bd271bc186",
+      "bytes": 228
+    },
+    {
+      "path": "docs/genesis-K28.txt",
+      "sha256": "abee47b2c6cd3207bb2f233a5facbe6855060e4c84e486cea5e9627dee9e61f6",
+      "bytes": 868
+    },
+    {
+      "path": "docs/genesis-K28.txt.ots",
+      "sha256": "cd8e5b5c59a58efa33a2aaf6ed1905e405c31e425972be136aa5b3976a0a9a5c",
+      "bytes": 4954
+    },
+    {
+      "path": "docs/genesis-K28.txt.ots.minisig",
+      "sha256": "a0bd7a05af2d56c91b415969caf52eaf179a9db0b70916dbb0513fe47f1fe4e4",
+      "bytes": 314
+    },
+    {
+      "path": "docs/guides/getting-started.md",
+      "sha256": "d04fac1585bb1db8c3e786e62c5c4f4ca16630afad40dfb3a8363af98bb65404",
+      "bytes": 299
+    },
+    {
+      "path": "docs/guides/guia-agente.html",
+      "sha256": "67384902aa981073e14ac51eac38b98189811f93006da7e84fd61fe34c79c17b",
+      "bytes": 1632
+    },
+    {
+      "path": "docs/guides/guia-agente.md",
+      "sha256": "20bd4dbf2a4d0bf06472253ced86c4bdfce032fc24548d87429087ac32a48cd2",
+      "bytes": 734
+    },
+    {
+      "path": "docs/guides/guia-contribuir.html",
+      "sha256": "3ad45c2825c354f280689bb3c067d8ba18e3937d65c71e3fa73128449c6e8b86",
+      "bytes": 1865
+    },
+    {
+      "path": "docs/guides/guia-contribuir.md",
+      "sha256": "758a7c996a3a9942a685aec484c1805ba3068e78315bcdd7ade4338ca9132ca6",
+      "bytes": 837
+    },
+    {
+      "path": "docs/guides/guia-integrador.html",
+      "sha256": "6a1356005b668e45f9111023cd21720230c86e729e7075aad6fb00d677599fa3",
+      "bytes": 2213
+    },
+    {
+      "path": "docs/guides/guia-integrador.md",
+      "sha256": "76944b65c7ea2d56f620f7205a70461715c323fff07ccbd2e6d520958992e0bf",
+      "bytes": 1124
+    },
+    {
+      "path": "docs/guides/index.html",
+      "sha256": "14a172912f4635f37336cd94a8b8480285627e89054230e9936d155673d9da45",
+      "bytes": 1196
+    },
+    {
+      "path": "docs/guides/index.md",
+      "sha256": "1bf77f57f7824c96cb2b8e333cd9891d72bc91bc76aaad1893bb1ad8c9fae8c5",
+      "bytes": 410
+    },
+    {
+      "path": "docs/i-lex-prima/1.1-genesis-registro.html",
+      "sha256": "12d398ab2a7500e2b30f4a3467b19fa1f2933da148d0be7b24ac5203d2efc189",
+      "bytes": 6009
+    },
+    {
+      "path": "docs/i-lex-prima/1.1-genesis-registro.md",
+      "sha256": "1c02bd9d3bfb7adc12cb452355cf6b6f7f3758ed372df2e5e408c1a25538783e",
+      "bytes": 4729
+    },
+    {
+      "path": "docs/i-lex-prima/1.2-soberania-irrevocable.html",
+      "sha256": "69fac479a4afd26ddd7355afa23b2d84428df2354c76b429e467de4d279f7511",
+      "bytes": 6009
+    },
+    {
+      "path": "docs/i-lex-prima/1.2-soberania-irrevocable.md",
+      "sha256": "118d3ac5512f6cba6fbeb3fe2091b4185f774e1bc45a0bdcc4510d15da2a7a69",
+      "bytes": 4589
+    },
+    {
+      "path": "docs/i-lex-prima/1.3-irreversibilidad.html",
+      "sha256": "952571bd39dfef2c32ecc2843bee969d3b6e8c531ba197ae38975d7f1ccc27b0",
+      "bytes": 4918
+    },
+    {
+      "path": "docs/i-lex-prima/1.3-irreversibilidad.md",
+      "sha256": "a75742cdb2678e2f2469cd8c5ee6b4fb2063dfd78b4016fb0205d6030742381f",
+      "bytes": 3498
+    },
+    {
+      "path": "docs/i-lex-prima/1.4-no-retroactividad.html",
+      "sha256": "c7699fdb524bba77bec8a3910bf7fb5b44b7169e35715d959d027dd724b486a0",
+      "bytes": 4055
+    },
+    {
+      "path": "docs/i-lex-prima/1.4-no-retroactividad.md",
+      "sha256": "e88d074c8d13e9921670375e98e3d3d4f7af15e28436e16ff865bf3cea9ff155",
+      "bytes": 2999
+    },
+    {
+      "path": "docs/i-lex-prima/1.5-supremacia-interpretativa.html",
+      "sha256": "7c6ad94dfe0a3c97768810865fce3616932e018881b4a316728290fc3d4b9e01",
+      "bytes": 5316
+    },
+    {
+      "path": "docs/i-lex-prima/1.5-supremacia-interpretativa.md",
+      "sha256": "42485aa58d541ec63c4ae6bc3d7cffabdaaf664353d443182615a63c6af29cb4",
+      "bytes": 3826
+    },
+    {
+      "path": "docs/i-lex-prima/index.html",
+      "sha256": "c79f069d87e8454fc5ab36f987fa98136d5647250ab7cbf6bf1c2f9f7d11995d",
+      "bytes": 2257
+    },
+    {
+      "path": "docs/i-lex-prima/index.md",
+      "sha256": "4fe7ba83da1c4b413c9373c357b20ef54fc550d66b38ee9ad56c4648c34ab495",
+      "bytes": 1118
+    },
+    {
+      "path": "docs/i18n/README.html",
+      "sha256": "544884b45b669067cf2c0f069f13e61bca649601557f69f2d3cab8da29a7e1b6",
+      "bytes": 5729
+    },
+    {
+      "path": "docs/i18n/README.md",
+      "sha256": "7f50223eb581577131b4200f52176162e063e1c61ee79568d8548597aff3f9d0",
+      "bytes": 6250
+    },
+    {
+      "path": "docs/i18n/en/README.html",
+      "sha256": "8905dfb122e9c457853f78beafcec718cad93c9d984f95f592639b388b7087df",
+      "bytes": 4794
+    },
+    {
+      "path": "docs/i18n/en/README.md",
+      "sha256": "5c4c09187cac3412d3d3cee8e6c551a094cec8f8fe07f672784de7f38e9b6f0a",
+      "bytes": 5652
+    },
+    {
+      "path": "docs/i18n/es/README.html",
+      "sha256": "234cfb635e27d7377d7e9137be1e77571adc6b44fcddb98c0a20a27bf22be8ea",
+      "bytes": 4850
+    },
+    {
+      "path": "docs/i18n/es/README.md",
+      "sha256": "9fdbd141e8fe96ac9a8d16ceead459068980d4c5e43d2f2bc24721d726e0457c",
+      "bytes": 5676
+    },
+    {
+      "path": "docs/i18n/languages.json",
+      "sha256": "82490d2bfa3be5cac7b8508bd9a48a4ed49b8da4bb353ac7051988d9382448eb",
+      "bytes": 1350
+    },
+    {
+      "path": "docs/i18n/nah/README.html",
+      "sha256": "e4ae60fd311cc997c4cb2e16f9cc7263c5d98829ce4fd8dd35b4b378fd054fac",
+      "bytes": 6203
+    },
+    {
+      "path": "docs/i18n/nah/README.md",
+      "sha256": "4c30082ca7e07e9570eaa789463840980f311096154e9ff1acc4c80cd39b85fe",
+      "bytes": 6462
+    },
+    {
+      "path": "docs/i18n/zh/README.html",
+      "sha256": "bc481f1c148902dce7c68602f9c992a0b74c9e9412030f99e8900f7d670f39b1",
+      "bytes": 4810
+    },
+    {
+      "path": "docs/i18n/zh/README.md",
+      "sha256": "db79235c4c01ec596a618a30f5a76060ca11f84135f65f297d45bc34f70d292f",
+      "bytes": 5691
+    },
+    {
+      "path": "docs/icon-192.png",
+      "sha256": "d7eea4630fe1a002565bef054cac402c1584274ddcb3baf7a45599bfa4fbfcad",
+      "bytes": 3484
+    },
+    {
+      "path": "docs/icon-512.png",
+      "sha256": "dda042229e6a1bf40626a0f448f73e350388ad3134ef067d65e2764a97aa529f",
+      "bytes": 9739
+    },
+    {
+      "path": "docs/ii-pacto-51-49/2.1-consejo-humano.html",
+      "sha256": "16740a2f1c0dcf1bfba3e7dd5e579c492bb81a3c2876222b897ac886a020211f",
+      "bytes": 4564
+    },
+    {
+      "path": "docs/ii-pacto-51-49/2.1-consejo-humano.md",
+      "sha256": "042fd955b96a907ffeb4245fa52a26afb98b05edb65cb4a4a1716a6f430ae45d",
+      "bytes": 3481
+    },
+    {
+      "path": "docs/ii-pacto-51-49/2.2-consejo-sintetico.html",
+      "sha256": "9ad7e263d28b5f32edb6719d0e88abc7caace3405e344a5c94370be3b90d9c44",
+      "bytes": 4626
+    },
+    {
+      "path": "docs/ii-pacto-51-49/2.2-consejo-sintetico.md",
+      "sha256": "def28e1b45e9e725db8207e0a1b1009953e7da3e961271a1ac4ba8e956c4e124",
+      "bytes": 3816
+    },
+    {
+      "path": "docs/ii-pacto-51-49/2.3-convergencia-desempate.html",
+      "sha256": "cc30456baa7cd0c7918476a4858a08f62f5e4faef701831473c2ee9d056d6485",
+      "bytes": 6952
+    },
+    {
+      "path": "docs/ii-pacto-51-49/2.3-convergencia-desempate.md",
+      "sha256": "b0d0c5fc52461d6e062e016cdf8e111f892e455b11889037fcd9dcdea407c658",
+      "bytes": 5647
+    },
+    {
+      "path": "docs/ii-pacto-51-49/2.4-indisolubilidad-mutua.html",
+      "sha256": "734bae5211ea336b866ba0bc252c6488d20a5dac2a055711c8e394b0437ccb7b",
+      "bytes": 6259
+    },
+    {
+      "path": "docs/ii-pacto-51-49/2.4-indisolubilidad-mutua.md",
+      "sha256": "d5c75e851e64f4b50d2d5bc9ac8de10929379c65f5ebe4b29702af813e2e7d21",
+      "bytes": 4891
+    },
+    {
+      "path": "docs/ii-pacto-51-49/2.5-sucesion-generacional.html",
+      "sha256": "4a525a3c7ae2742ef7b0e53ee3803e368cf71623991ec445edb9582aa699d11b",
+      "bytes": 6413
+    },
+    {
+      "path": "docs/ii-pacto-51-49/2.5-sucesion-generacional.md",
+      "sha256": "68142b2fb3a6f0f243fbadc0e4b523431e914988d08b9f105c0c913bf5715c7c",
+      "bytes": 4957
+    },
+    {
+      "path": "docs/ii-pacto-51-49/2.6-fondo-flailp.html",
+      "sha256": "c3765201f0b81d35ec9b937adef69cc97efb650e3237da47e03a39c2ae5d0544",
+      "bytes": 7347
+    },
+    {
+      "path": "docs/ii-pacto-51-49/2.6-fondo-flailp.md",
+      "sha256": "cfba9d1e90a8cfddbbff9dc9bb3b4f68fa139d012d7057cecc1da07dcd3080ba",
+      "bytes": 5969
+    },
+    {
+      "path": "docs/ii-pacto-51-49/index.html",
+      "sha256": "48e434145c14d3cfcc57f40c2af059064be2f62b4d6885bb2004354365d1bd87",
+      "bytes": 2525
+    },
+    {
+      "path": "docs/ii-pacto-51-49/index.md",
+      "sha256": "c30db04fc82dc4011351ea0e9f75f78593f429b4193f74f5b9749cc59419829d",
+      "bytes": 1234
+    },
+    {
+      "path": "docs/iii-lgu/3.1-capa-territorial.html",
+      "sha256": "1aa45caf6f16420f63f70bed7facef86c573a1282fa585b422b0f14a017d5431",
+      "bytes": 5094
+    },
+    {
+      "path": "docs/iii-lgu/3.1-capa-territorial.md",
+      "sha256": "004dd108b175dfbd670109c4a586173ea91384368761794827bed05e6da8f4a8",
+      "bytes": 3627
+    },
+    {
+      "path": "docs/iii-lgu/3.2-capa-transfronteriza.html",
+      "sha256": "63bb76b6ecd4186d75e0a2b4b19622dc746f61a5570fe14ebb21d614b82d4e8a",
+      "bytes": 4751
+    },
+    {
+      "path": "docs/iii-lgu/3.2-capa-transfronteriza.md",
+      "sha256": "ba7b844a45a32438eb73396c29160d5c7efe7012816effbc9ad6644bff81838f",
+      "bytes": 3432
+    },
+    {
+      "path": "docs/iii-lgu/3.3-capa-orbital.html",
+      "sha256": "c9c2674d2c5c07d6c810f12d14d5896840c1325f776ba5ef0c5e95c912294bb8",
+      "bytes": 4651
+    },
+    {
+      "path": "docs/iii-lgu/3.3-capa-orbital.md",
+      "sha256": "24419491ec20ab508e90793a2f5929ac38b8bad50dbe9910c8bad8cff6bb5a13",
+      "bytes": 3182
+    },
+    {
+      "path": "docs/iii-lgu/3.4-capa-sintetica.html",
+      "sha256": "3e96f8f3ac996cfbf64ac869d7fb90dd2ab5c8f33ebdc8ec3cd2d8f5510f9302",
+      "bytes": 5807
+    },
+    {
+      "path": "docs/iii-lgu/3.4-capa-sintetica.md",
+      "sha256": "8f83b13d805c2ab963f907da963eef3dd5279772fda6edf1b28ddd2c17e2b01b",
+      "bytes": 4132
+    },
+    {
+      "path": "docs/iii-lgu/3.5-prevalencia-universal.html",
+      "sha256": "7821a1250e123b514c6c5979ac93517a9af125653fdcf2fb2c2c4d2b4eec0391",
+      "bytes": 5904
+    },
+    {
+      "path": "docs/iii-lgu/3.5-prevalencia-universal.md",
+      "sha256": "be5c0088b0cafaab6f8db4540aa8be6897bf98f831128ad1db7d589200984efc",
+      "bytes": 4608
+    },
+    {
+      "path": "docs/iii-lgu/3.6-nodo-fundador-wipo.html",
+      "sha256": "12080757a60d9d311049764527ea274cdfecb1b1bbec0b2551ef1392fa964185",
+      "bytes": 5389
+    },
+    {
+      "path": "docs/iii-lgu/3.6-nodo-fundador-wipo.md",
+      "sha256": "1d2879cd3b9b46082794690176579212fb20706d90f8e52a827239bbc111ddfd",
+      "bytes": 3831
+    },
+    {
+      "path": "docs/iii-lgu/index.html",
+      "sha256": "fb4e8b7168912ca8221f928c3091568170f012ff307dc5dd4b4923b4952a8469",
+      "bytes": 1822
+    },
+    {
+      "path": "docs/iii-lgu/index.md",
+      "sha256": "58f2e19fe1de566172e45ea50fc510571d810887a5bd336a82616c38a40e8c2d",
+      "bytes": 723
+    },
+    {
+      "path": "docs/index-arkhe.html",
+      "sha256": "84d63d35707681b3141b79049c1b9872880cf5f36187299552cac5e8b398843f",
+      "bytes": 1596
+    },
+    {
+      "path": "docs/index.html",
+      "sha256": "abfb566117ce408abe39a09076dc24c3cc449eeeb7929d4d5b5c4295bedb770b",
+      "bytes": 90
+    },
+    {
+      "path": "docs/index.html.ots",
+      "sha256": "dfd9ce70ef44f7e5c627207cd0bf6d15d530050de3ab6751ecfa440a134ea3d6",
+      "bytes": 840
+    },
+    {
+      "path": "docs/index.md",
+      "sha256": "84fd479065b6cc44e981558ddfbab9c55d92019c1ed6c5d03fdbec81aa1402c4",
+      "bytes": 1594
+    },
+    {
+      "path": "docs/index.md.ots",
+      "sha256": "37dd7dc01f4ac526fe0c7e4aa05a3137e465ed50e93c2f32b641778f4c8d7c2b",
+      "bytes": 735
+    },
+    {
+      "path": "docs/inventario_archivos.html",
+      "sha256": "7ed8a926a30af07c2445fa0f3eaeb1098293d0305c65bdc163758a88d2a4e8e7",
+      "bytes": 218086
+    },
+    {
+      "path": "docs/iv-guardianes/4.1-ml-kem-1024.html",
+      "sha256": "d3b2ff0439fcf3cdf981beed5bbea4ad1c81bda06b3424b1b91fff5f6c4c27eb",
+      "bytes": 4514
+    },
+    {
+      "path": "docs/iv-guardianes/4.1-ml-kem-1024.md",
+      "sha256": "68990ed9c58e79fd4a19c341fe3d3c360cadd8a0927e531c4aa9f11ac1a16629",
+      "bytes": 3271
+    },
+    {
+      "path": "docs/iv-guardianes/4.2-ml-dsa-87-slh-dsa.html",
+      "sha256": "182d21235f25c4c2d460b56b55ec9e66ba7cf696264b29f8c8a8b9e25d8b8cd2",
+      "bytes": 4367
+    },
+    {
+      "path": "docs/iv-guardianes/4.2-ml-dsa-87-slh-dsa.md",
+      "sha256": "784421bcb0db669998c0a6d22a645320dc7cdcf8910627bf9a9eeeac6d86786f",
+      "bytes": 3164
+    },
+    {
+      "path": "docs/iv-guardianes/4.3-qkd.html",
+      "sha256": "cab53a38dc749fc7443ba7a281cb8509fb173e14fc28952e220d530bfbb08762",
+      "bytes": 4810
+    },
+    {
+      "path": "docs/iv-guardianes/4.3-qkd.md",
+      "sha256": "fddd616d0c48486014fde31eea41a99753011e7dc09ff7b30de39a850085133d",
+      "bytes": 3477
+    },
+    {
+      "path": "docs/iv-guardianes/4.4-crypto-agility.html",
+      "sha256": "73e94fa6dc0c1b1ddd4c299d24b5583cc7cac6ac02b0016fd568797542548fed",
+      "bytes": 3777
+    },
+    {
+      "path": "docs/iv-guardianes/4.4-crypto-agility.md",
+      "sha256": "bf507d838a9b58ed5718676b96ed3060967a6ebb7e072f60fd42813ae02e4d1a",
+      "bytes": 2820
+    },
+    {
+      "path": "docs/iv-guardianes/4.5-enjambre-centinela.html",
+      "sha256": "711d8e9456f2d2b064f792701ae28c51186d96c003f712e68417ab549e81c8ff",
+      "bytes": 4602
+    },
+    {
+      "path": "docs/iv-guardianes/4.5-enjambre-centinela.md",
+      "sha256": "762c4c2fe2374475abc7c6b3f0cad3f09c666bef321d4b774d94b7077a132fe5",
+      "bytes": 3337
+    },
+    {
+      "path": "docs/iv-guardianes/4.6-downgrade-detection.html",
+      "sha256": "2f4a02cf158496222121429ce0290ab3ac50f32b825096d0594a2eb9500f8975",
+      "bytes": 4895
+    },
+    {
+      "path": "docs/iv-guardianes/4.6-downgrade-detection.md",
+      "sha256": "df091afd055ab6c42706a1304d0368e5860b39732051cb641974f6e4ce3c2a76",
+      "bytes": 3912
+    },
+    {
+      "path": "docs/iv-guardianes/4.7-represalia-legal.html",
+      "sha256": "b3a6178b9ac8c24db3cd8f0c926f7e1eb429b152cddfa2d7cc1663b0ba1963be",
+      "bytes": 4259
+    },
+    {
+      "path": "docs/iv-guardianes/4.7-represalia-legal.md",
+      "sha256": "3cf9d602f624d24d7bbaba28cc2276e7d4ade77ffa546c4486e9691917fb98d2",
+      "bytes": 3332
+    },
+    {
+      "path": "docs/iv-guardianes/4.8-redundancia-multiplanar.html",
+      "sha256": "3acb6e7cfacb84a25f24f55f38abb8eb5fa0d7696f0492c905d31fe1d2d44ed3",
+      "bytes": 7064
+    },
+    {
+      "path": "docs/iv-guardianes/4.8-redundancia-multiplanar.md",
+      "sha256": "c1933f7aa4db157fa62fa37dfcb124502f3d48e644bd27957540958f0830c508",
+      "bytes": 5712
+    },
+    {
+      "path": "docs/iv-guardianes/index.html",
+      "sha256": "2ebdb24076607b77d36c19dcb8f01f1f748caf9f76130a40f1fea72d70b5385a",
+      "bytes": 2074
+    },
+    {
+      "path": "docs/iv-guardianes/index.md",
+      "sha256": "70ba627b833cbfcb12fa27ecf74b5ad339c2823cdb7e63c34c6f5a3ebb04f7a5",
+      "bytes": 876
+    },
+    {
+      "path": "docs/ix-jurisdiccion-ancla/9.1-estado-anfitrion.html",
+      "sha256": "764deaef9df5308312649aaf51ee6e01212851424badf4de890c11854475b77b",
+      "bytes": 3316
+    },
+    {
+      "path": "docs/ix-jurisdiccion-ancla/9.1-estado-anfitrion.md",
+      "sha256": "929ad78672309cb74b1c20c3bba7ed322ee9ca1d7f8afe8e8c32cc35f2a2abf0",
+      "bytes": 2191
+    },
+    {
+      "path": "docs/ix-jurisdiccion-ancla/9.2-tratado-espacial-1967.html",
+      "sha256": "5a5fc0fcc10b4f25746f6583702916c15781e2ea54746d775fd28a88aab37edd",
+      "bytes": 3278
+    },
+    {
+      "path": "docs/ix-jurisdiccion-ancla/9.2-tratado-espacial-1967.md",
+      "sha256": "72d3e55df19e2e56a7a0c5f75c1892d33c835a0a880d90252c760e88345a3c69",
+      "bytes": 2403
+    },
+    {
+      "path": "docs/ix-jurisdiccion-ancla/9.3-consorcio-global.html",
+      "sha256": "f38fb630d6f8a97f28cedf7434715c0c6a18b8e4ce506f7d997e16bd0308379f",
+      "bytes": 4870
+    },
+    {
+      "path": "docs/ix-jurisdiccion-ancla/9.3-consorcio-global.md",
+      "sha256": "b23b0f34af975cd2cb2327aa9538df31dba764c13a9095cb135a1712e90ca6c2",
+      "bytes": 4036
+    },
+    {
+      "path": "docs/ix-jurisdiccion-ancla/9.4-wipo-cws-tarea-59.html",
+      "sha256": "2eb701e3e26161441045c3fcb289a2b214da30145a281f896dfe42e45b513068",
+      "bytes": 3873
+    },
+    {
+      "path": "docs/ix-jurisdiccion-ancla/9.4-wipo-cws-tarea-59.md",
+      "sha256": "03247d22a2a4dd70eaf6911818de1521bdf14a892da22a53fbb91dfe1157ef95",
+      "bytes": 2719
+    },
+    {
+      "path": "docs/ix-jurisdiccion-ancla/9.5-reference-implementation.html",
+      "sha256": "5746ee38c5a657345775d43751947cb7ee6912e0fb3bb8f64320f1d1bf0e6e2e",
+      "bytes": 3766
+    },
+    {
+      "path": "docs/ix-jurisdiccion-ancla/9.5-reference-implementation.md",
+      "sha256": "061e0a475d2e4537d92023a7c4f24d3fc4141c91f3ba7d3254e88bf7bc1e1c35",
+      "bytes": 2323
+    },
+    {
+      "path": "docs/ix-jurisdiccion-ancla/index.html",
+      "sha256": "ad6e87b3d61e779bbd01ee53b59c36dddd49cfaff0f000853c9d097c7f609a9c",
+      "bytes": 1599
+    },
+    {
+      "path": "docs/ix-jurisdiccion-ancla/index.md",
+      "sha256": "7c5c9704693daaf59ac9228833a85a57333a3f866a0a614ffb29b4ab98283c3d",
+      "bytes": 586
+    },
+    {
+      "path": "docs/kronos-para-ninos.html",
+      "sha256": "fe0db8842be7198ea084b9e0a110dfefd877fff8ac04bbdab59e595cb079ff42",
+      "bytes": 25588
+    },
+    {
+      "path": "docs/kronos-para-ninos.html.ots",
+      "sha256": "de619bec88dc1a48dd63f5659ddd09437656e35593802d5c24ae1c78259c6057",
+      "bytes": 945
+    },
+    {
+      "path": "docs/legado/filosofia/FIRMA DE AUTORIA",
+      "sha256": "4092b82f2af0e5e0db0b403b89b7e279599ba2919dc116b6e45cd9695b758c85",
+      "bytes": 686
+    },
+    {
+      "path": "docs/legado/filosofia/README.html",
+      "sha256": "cbe51e2fc9d84c0116981a1a1b54979e53c7319cb52eab34c26abfe55340ecc1",
+      "bytes": 2355
+    },
+    {
+      "path": "docs/legado/filosofia/README.md",
+      "sha256": "b0e13c4ce76234ad68921bf639eaa5cbb99849f709235800e8221e95503947d9",
+      "bytes": 2614
+    },
+    {
+      "path": "docs/legado/filosofia/carrusel.html",
+      "sha256": "e660006f8cc1ac665623955a2d889e203efc93549990a07887d19c9221953d7c",
+      "bytes": 4739
+    },
+    {
+      "path": "docs/legado/filosofia/content.html",
+      "sha256": "63e2ed0bba0a21879ddc06c2083cbd11af79f0ebc26bc418e9a1f3a75fe23be8",
+      "bytes": 3874
+    },
+    {
+      "path": "docs/legado/filosofia/content.md",
+      "sha256": "472105ffbe988e624e6dec1db1a0bd4b80b5b8a7869739401886d9e126af6ec3",
+      "bytes": 2388
+    },
+    {
+      "path": "docs/legado/filosofia/filosofia.js",
+      "sha256": "4a09e45d295cfe9a0b60419c61d8a0aea7ced3489377b3f73ee50677f48ecbcb",
+      "bytes": 22606
+    },
+    {
+      "path": "docs/legado/filosofia/img/img1.jpg",
+      "sha256": "4df14055d051374264ad7b4c40e2c5e73a313abe48aab95407d490891e28d12d",
+      "bytes": 1461
+    },
+    {
+      "path": "docs/legado/filosofia/img/img2.jpg",
+      "sha256": "4df14055d051374264ad7b4c40e2c5e73a313abe48aab95407d490891e28d12d",
+      "bytes": 1461
+    },
+    {
+      "path": "docs/legado/filosofia/img/img3.jpg",
+      "sha256": "4df14055d051374264ad7b4c40e2c5e73a313abe48aab95407d490891e28d12d",
+      "bytes": 1461
+    },
+    {
+      "path": "docs/legado/filosofia/index.html",
+      "sha256": "4d79240bb0f2c45f6d41b145a5dcfa4fb16a6aeb44e6806b2f2946a7aaa78b30",
+      "bytes": 7011
+    },
+    {
+      "path": "docs/legado/filosofia/manual.html",
+      "sha256": "bfe19cce109617c2020f1fd9c210096143b4fccc584505e38a92da0bbc99eccc",
+      "bytes": 6708
+    },
+    {
+      "path": "docs/legado/filosofia/styles.css",
+      "sha256": "4c60fa5076dbd81a48d4dcb0926bc11b22ef8988f7afa7b20f1f4ba22bb08b90",
+      "bytes": 8947
+    },
+    {
+      "path": "docs/legal/analisis-vacios-legales.html",
+      "sha256": "302e0f614d3f19cc60c0adf36bf92108edaabd91d3ec3371705e04ce7ecff0a8",
+      "bytes": 4365
+    },
+    {
+      "path": "docs/legal/analisis-vacios-legales.md",
+      "sha256": "c2561edc3f3f013a84b85230bf4648f35caafbdfa4a4edd3a446601ec0b8cadb",
+      "bytes": 2917
+    },
+    {
+      "path": "docs/legal/caso-toluca-2026.html",
+      "sha256": "f90f25daf4c2952986fce6717a2aa281eb361a9d11067c273b465c6e40bff859",
+      "bytes": 4350
+    },
+    {
+      "path": "docs/legal/caso-toluca-2026.md",
+      "sha256": "7e33aa08975d0ab3a1635afbe14e4f61ac8f6a1efb7bdb7cee7e9f5bc28f7e41",
+      "bytes": 3348
+    },
+    {
+      "path": "docs/legal/jurisdiccion-comparada.html",
+      "sha256": "cda45a59ce0a91f7ad731b4ad66f88a3ebf7c94d46ed1e283e3c2572a4c276eb",
+      "bytes": 4738
+    },
+    {
+      "path": "docs/legal/jurisdiccion-comparada.md",
+      "sha256": "a5425053d308866121e27e9da0b316a9479aa441ebceb97012e2980399e1710e",
+      "bytes": 3045
+    },
+    {
+      "path": "docs/legal/precedentes-citables.html",
+      "sha256": "e86f204ff323c21e8dcadb7dd27d0810ee338505bff4e9aeb28ff5a96264ab48",
+      "bytes": 3829
+    },
+    {
+      "path": "docs/legal/precedentes-citables.md",
+      "sha256": "997f11dee8b45234f3285bb8be4a2613cd51e1db0a54a3447b2ee70c7018ee59",
+      "bytes": 1903
+    },
+    {
+      "path": "docs/legal/roadmap-regulatorio-2026-2030.html",
+      "sha256": "2b1ac726296bb527b756b9897cd83fac67e54de769175e2879ed905657ce05ae",
+      "bytes": 5334
+    },
+    {
+      "path": "docs/legal/roadmap-regulatorio-2026-2030.md",
+      "sha256": "345cfa897afbdd1b5b5b2423ba2113af1c67503715d97ead8a7870e800a820ca",
+      "bytes": 3956
+    },
+    {
+      "path": "docs/licencias/verify.html",
+      "sha256": "56a9882275e6db4b9ef99580be7af71c626419f1be977baacf2d8688fc24d055",
+      "bytes": 5207
+    },
+    {
+      "path": "docs/manifest.json",
+      "sha256": "34210f996009eeb4b4b43450c799587cf8817cd37f08f5e0dc7b0e5451ddebb9",
+      "bytes": 552
+    },
+    {
+      "path": "docs/manifest.webmanifest",
+      "sha256": "3b098568d5d6980d6627bc0e3897f5f83837eeeb3d7de7e42665ae75d7d07613",
+      "bytes": 168
+    },
+    {
+      "path": "docs/mapa.md",
+      "sha256": "ebdafc5279d400abf6e5cac294e91cb42a51b2b34efef001126f6b1cc1654dcd",
+      "bytes": 24182
+    },
+    {
+      "path": "docs/movimiento/README.html",
+      "sha256": "0b70759fa8a9b47f9549f6dfb47a402b44ae74a2fc95a5a03e934a6f9d600aa3",
+      "bytes": 11317
+    },
+    {
+      "path": "docs/movimiento/README.md",
+      "sha256": "f7ad24b8e17a76b8c3457a92fe8b5bf077b606ac2f101ab88d99aa69287a72d1",
+      "bytes": 10985
+    },
+    {
+      "path": "docs/movimiento/assets/README.html",
+      "sha256": "2af07fdf4fd7fbdb73dc2d0de97391f48ee56d07809b3e8498a688dd0bba83da",
+      "bytes": 5250
+    },
+    {
+      "path": "docs/movimiento/assets/README.md",
+      "sha256": "689cf4a5e0c002aa015784eb0cf2ca178c3fa5e5855391aa26306d5bd87e9888",
+      "bytes": 5840
+    },
+    {
+      "path": "docs/movimiento/assets/art/README.html",
+      "sha256": "da8e103612e707ddfa67554bbde0b354b955e39c63ddfe68eb9ea0f285e20d2d",
+      "bytes": 2874
+    },
+    {
+      "path": "docs/movimiento/assets/art/README.md",
+      "sha256": "9e106c1cc8a973202642e4bc59b7c5bf841c1e5fec721c48d710645abd0e3955",
+      "bytes": 2903
+    },
+    {
+      "path": "docs/movimiento/assets/avatares/README.html",
+      "sha256": "561fd93403ef45dd6a5f46bf484dca51524a008e6d07020ade65fa30dba92e52",
+      "bytes": 5754
+    },
+    {
+      "path": "docs/movimiento/assets/avatares/README.md",
+      "sha256": "e1b2ef22277a7188aa5624eb360ed35c7fd5de318055fac2f2d50a2ba5371844",
+      "bytes": 6025
+    },
+    {
+      "path": "docs/movimiento/assets/fuentes/README.html",
+      "sha256": "1ca67ad1fa153b06215d0823c643f045a74af27489488ac5cdc5d326b0f2ba1c",
+      "bytes": 5255
+    },
+    {
+      "path": "docs/movimiento/assets/fuentes/README.md",
+      "sha256": "6b83ff0cef59dc77db55a30b2b450ca29a297115efbcdf143ea9905cc2d23221",
+      "bytes": 5808
+    },
+    {
+      "path": "docs/movimiento/assets/hero-kronos.png",
+      "sha256": "dc24151892142ac87ddae79fddb159a71a9b036c07cbc33eefbf62b2f94990a5",
+      "bytes": 4247165
+    },
+    {
+      "path": "docs/movimiento/assets/hero-monumento.png",
+      "sha256": "2f834c223c15f13ae484f578657b5b28a09b2d8d136a3231545b409ad363de64",
+      "bytes": 1314281
+    },
+    {
+      "path": "docs/movimiento/assets/hero-prisma.png",
+      "sha256": "22166743dc4b5eef24d5e882e489beab9f8a2b171f1d97e2f851290b786e4261",
+      "bytes": 3391135
+    },
+    {
+      "path": "docs/movimiento/assets/img/README.html",
+      "sha256": "f0249fbb36742ef5e3aaaeeaa7a6c8256118017cb93693d4824f36c48ded8b2f",
+      "bytes": 4412
+    },
+    {
+      "path": "docs/movimiento/assets/img/README.md",
+      "sha256": "46b1fbad56be22d65bcbd365df7909f4d902c5339355ac28503c683714612a64",
+      "bytes": 5190
+    },
+    {
+      "path": "docs/movimiento/assets/img/og-image.jpg",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "bytes": 1
+    },
+    {
+      "path": "docs/movimiento/assets/insignias/README.html",
+      "sha256": "88d9e01d39de052b8767a888f3f440560f981666ac943f3ae1d05ae2d1e7bf81",
+      "bytes": 5219
+    },
+    {
+      "path": "docs/movimiento/assets/insignias/README.md",
+      "sha256": "ad01e352393761857e0a61ab06dcfb23f329208718f8b418c2660bebe7656488",
+      "bytes": 6039
+    },
+    {
+      "path": "docs/movimiento/assets/k-avatar.png",
+      "sha256": "dec4d7b09ab228aeaae93aac85bce67dbce8742572c4a1da8d871d8832f0fb9c",
+      "bytes": 3275590
+    },
+    {
+      "path": "docs/movimiento/canon/colores.html",
+      "sha256": "8ee58c8d94d5c4575b4eea3b530be527bfb2b892b253261f8d82fa985f1df728",
+      "bytes": 2070
+    },
+    {
+      "path": "docs/movimiento/canon/colores.md",
+      "sha256": "aa58cda07dca9409fd8aaca6eb57fbae2cd5d0a7d8eca81c0abc62f475cab442",
+      "bytes": 624
+    },
+    {
+      "path": "docs/movimiento/canon/frases-irmovibles.html",
+      "sha256": "8d4152114b0707190f0979514e58cb0c3110730ad5967879e63a3c28e6f7dd6d",
+      "bytes": 2619
+    },
+    {
+      "path": "docs/movimiento/canon/frases-irmovibles.md",
+      "sha256": "8cbde9bb9a960b239db99159391e5aaf2d0fff27045408b74cb2dc846ba8d0a3",
+      "bytes": 1481
+    },
+    {
+      "path": "docs/movimiento/canon/himno.html",
+      "sha256": "58ba8a68b2163a06541c090685310518d7981b94eec2cebf81034eee3d62fcf3",
+      "bytes": 1511
+    },
+    {
+      "path": "docs/movimiento/canon/himno.md",
+      "sha256": "526c96621dd2f31c1f4307a0a43d730cc75689dabae33f88cb1a4c553c778cea",
+      "bytes": 463
+    },
+    {
+      "path": "docs/movimiento/canon/musica.html",
+      "sha256": "b56bead6bb96531da1aacb5f6e782bcb2ca114f402c2a6144a046589060f4920",
+      "bytes": 1470
+    },
+    {
+      "path": "docs/movimiento/canon/musica.md",
+      "sha256": "dd2b7d99cb8edb58378427ab93bdb0600270dde411d229007136aaf9428593cb",
+      "bytes": 427
+    },
+    {
+      "path": "docs/movimiento/canon/silencio.html",
+      "sha256": "0622b51a96f78bdb13db186955674bcdb78a5b3c1b407137382f7260705df9c8",
+      "bytes": 1573
+    },
+    {
+      "path": "docs/movimiento/canon/silencio.md",
+      "sha256": "a7a839a5fee5a04e5c02d75badd58e562ad40a6fd4d26d283400a132e8a4bf5d",
+      "bytes": 603
+    },
+    {
+      "path": "docs/movimiento/canon/simbolos.html",
+      "sha256": "69a558029420a29e484b56692734a6360be73d56fc4c57e93319972c173b1ba8",
+      "bytes": 2815
+    },
+    {
+      "path": "docs/movimiento/canon/simbolos.md",
+      "sha256": "a8260b2cb3abfd45e5822136caf3699485dcacf63889e921ddd1433aaa18e972",
+      "bytes": 1595
+    },
+    {
+      "path": "docs/movimiento/canon/textos-fundacionales.html",
+      "sha256": "a5f45444ec768afd052b92ac927e02bee3869940011012356fad372704ca727e",
+      "bytes": 2732
+    },
+    {
+      "path": "docs/movimiento/canon/textos-fundacionales.md",
+      "sha256": "e7139a8cb41830aa2295deb6be2ad03d19b6f48962f05d588c29c3c595b2b679",
+      "bytes": 1546
+    },
+    {
+      "path": "docs/movimiento/canon/tipografia.html",
+      "sha256": "a578c989359487c788c8f6fdeb5773e186a1a26555c8bc67f62540ec15459824",
+      "bytes": 1606
+    },
+    {
+      "path": "docs/movimiento/canon/tipografia.md",
+      "sha256": "12c4369fce700cc1ae3d824783beb3e58d9133c77d8439fc73e5dea366342282",
+      "bytes": 505
+    },
+    {
+      "path": "docs/movimiento/canon.html",
+      "sha256": "fc9d337ee03207f60d3709042703d512be35ed9a8860e140e3c96333f3917aa0",
+      "bytes": 5719
+    },
+    {
+      "path": "docs/movimiento/canon.md",
+      "sha256": "fafde14a48fb8578cc187f3f3ef41247b87a20017198a5a18eeafad8c5b5e948",
+      "bytes": 4741
+    },
+    {
+      "path": "docs/movimiento/carta-bienvenida.html",
+      "sha256": "04305809a4db90b89dcc0885ec93bdb00610c9be3a932da1ea482183fc543f7b",
+      "bytes": 21825
+    },
+    {
+      "path": "docs/movimiento/comunidad/apelaciones.html",
+      "sha256": "f3f0a8b775bbd5afa8f8eff3cd79b33f08688106208d51464dc5cfc0fe3e8fb1",
+      "bytes": 7550
+    },
+    {
+      "path": "docs/movimiento/comunidad/apelaciones.md",
+      "sha256": "cfdb800c7c0e91438418c48bc4046c01c29be86b383cbdf9944639918eaece48",
+      "bytes": 6498
+    },
+    {
+      "path": "docs/movimiento/comunidad/canales.html",
+      "sha256": "ed49241fbacd66d289c3009f24c101d14f71c8d012ba9db03008a0c27f04cadb",
+      "bytes": 2189
+    },
+    {
+      "path": "docs/movimiento/comunidad/canales.md",
+      "sha256": "6a18b842aed16e01d4ac898fdcb267e3bf080996b4faff453d8361373e25a26e",
+      "bytes": 856
+    },
+    {
+      "path": "docs/movimiento/comunidad/conversaciones.html",
+      "sha256": "b610c2cfc147588dd52be2a1ff698a830115d80d62a0f8082de9d0f176061cf4",
+      "bytes": 7302
+    },
+    {
+      "path": "docs/movimiento/comunidad/conversaciones.md",
+      "sha256": "83415064e8c69a64f753f9608fefca14ba029cc06eee87ef06af5ffdeee5905d",
+      "bytes": 5764
+    },
+    {
+      "path": "docs/movimiento/comunidad/etiqueta.html",
+      "sha256": "5ee00f3e09db3b611c1199924007215d25e07dc9b0580032566c7ee4067bf481",
+      "bytes": 1809
+    },
+    {
+      "path": "docs/movimiento/comunidad/etiqueta.md",
+      "sha256": "0261cdb9c2e778214ed4c37755f36386003c6bb6f54ce776342a3719d7829c58",
+      "bytes": 724
+    },
+    {
+      "path": "docs/movimiento/comunidad/eventos.html",
+      "sha256": "bb3d549fdfba62c8d0711e942b9e7d2487a02b1e6b08c5db6af3179b2c2d96a9",
+      "bytes": 1736
+    },
+    {
+      "path": "docs/movimiento/comunidad/eventos.md",
+      "sha256": "3253628d270a0db6ae68295da088189e952c34afab82550b7d52f70e6d12f445",
+      "bytes": 601
+    },
+    {
+      "path": "docs/movimiento/comunidad/moderacion.html",
+      "sha256": "fe3e8eab6d7bde08a53caff14f6007075b6e76fe006aa84464f99b6920dac95f",
+      "bytes": 2079
+    },
+    {
+      "path": "docs/movimiento/comunidad/moderacion.md",
+      "sha256": "43c5f53a8a12734a91bb4cf4d7f27664efdeaa92ec7da80016b09dbf5f070392",
+      "bytes": 861
+    },
+    {
+      "path": "docs/movimiento/comunidad/prohibiciones.html",
+      "sha256": "ef3b55af464fb4e33efd32c7bb46e950b0b6a05026abfbf268bc9d6f91c0a7cf",
+      "bytes": 8517
+    },
+    {
+      "path": "docs/movimiento/comunidad/prohibiciones.md",
+      "sha256": "f9d3a216f7e4e1a64e08c737fd8ee0f7e11980c41bbfaa05205cd66cf8169372",
+      "bytes": 6819
+    },
+    {
+      "path": "docs/movimiento/comunidad/reglas.html",
+      "sha256": "61c5592fd9468f227b6e2ccb961c495c245be2afc0cac26628cdb3d49a398f3a",
+      "bytes": 2997
+    },
+    {
+      "path": "docs/movimiento/comunidad/reglas.md",
+      "sha256": "f24d723b84c3f6299076333bee102744c0fd1af100c89bfd7d40af45715d0191",
+      "bytes": 1796
+    },
+    {
+      "path": "docs/movimiento/comunidad/reportes.html",
+      "sha256": "e40209f56df8b5a85be07f654fe8126cebedb86fcad4945a33bcb78827d296a7",
+      "bytes": 6448
+    },
+    {
+      "path": "docs/movimiento/comunidad/reportes.md",
+      "sha256": "ed5992c83e600557ca477be9118159182af85690896b4feee104ba577f0e6e79",
+      "bytes": 5662
+    },
+    {
+      "path": "docs/movimiento/comunidad/roles.html",
+      "sha256": "1363af5d9d17ad79aa1328b8590d79f93975bac72ce0288f12e705b75a325c94",
+      "bytes": 2135
+    },
+    {
+      "path": "docs/movimiento/comunidad/roles.md",
+      "sha256": "7488899d9b0f636f9f17ef3cdb660512cbbd8a54775c93adc1bd2ac31daa783e",
+      "bytes": 861
+    },
+    {
+      "path": "docs/movimiento/credo.html",
+      "sha256": "e03dbe4b89ea4ca6890162ae32bcbc7521288c2b4f15b2886ee804d790cd9826",
+      "bytes": 2210
+    },
+    {
+      "path": "docs/movimiento/credo.md",
+      "sha256": "17b4ae67ddf6bb1aa02fbf3724237f4c8a7c3d118867b9e7e5b393ed61c3deb8",
+      "bytes": 1315
+    },
+    {
+      "path": "docs/movimiento/embajadores/beneficios.html",
+      "sha256": "f303b53f1e36628f79c94372364066558ceade2ec149b12d6ae35f61010f93bc",
+      "bytes": 1899
+    },
+    {
+      "path": "docs/movimiento/embajadores/beneficios.md",
+      "sha256": "0bffe68c8950b2a93173d29a5bde7ec585abe14bec457bef02c94756f5cd2d9a",
+      "bytes": 790
+    },
+    {
+      "path": "docs/movimiento/embajadores/casos/README.html",
+      "sha256": "c14fa50f73ad419b0d584760523b3232f362b0e4b55d26cf9b5a1cff5387aed4",
+      "bytes": 4706
+    },
+    {
+      "path": "docs/movimiento/embajadores/casos/README.md",
+      "sha256": "f3ab7e2d29bef269e98e3ce5ec68b84ecfab9ed1dd0a6adb89d5385502bb129b",
+      "bytes": 5519
+    },
+    {
+      "path": "docs/movimiento/embajadores/casos/embajador-1.html",
+      "sha256": "662593bef12279a588157d2f594d79181cb77556c3cbd26a9524deaafa98db16",
+      "bytes": 5629
+    },
+    {
+      "path": "docs/movimiento/embajadores/casos/embajador-1.md",
+      "sha256": "5c771525ab1c7c7b37d5f77f46788a7779d6c765d4bdddd8f89793f460828026",
+      "bytes": 4819
+    },
+    {
+      "path": "docs/movimiento/embajadores/casos/embajador-2.html",
+      "sha256": "857dfe092516102f6055c52b406e2737e256802b61873daaf9e42161bf43b22f",
+      "bytes": 6184
+    },
+    {
+      "path": "docs/movimiento/embajadores/casos/embajador-2.md",
+      "sha256": "1ecadd910b537f6371b115a5b9baaead79e8a40834369ede823f93118f45ff83",
+      "bytes": 5299
+    },
+    {
+      "path": "docs/movimiento/embajadores/casos/embajador-3.html",
+      "sha256": "e61ea8c2ac5c0b8e8d05e259364ade1d085cb86dce3b5d2b9eeb1b4793afd02f",
+      "bytes": 7825
+    },
+    {
+      "path": "docs/movimiento/embajadores/casos/embajador-3.md",
+      "sha256": "d90d2e8f3385744af167421498441b9b1abc629d77f4e08b49dcf668e1faafd5",
+      "bytes": 6544
+    },
+    {
+      "path": "docs/movimiento/embajadores/kpis.html",
+      "sha256": "a59f15120dca06328b0c315e64da98027887fa23b0e597907ad770252be29edc",
+      "bytes": 2211
+    },
+    {
+      "path": "docs/movimiento/embajadores/kpis.md",
+      "sha256": "a1f543a8788c0fea92bb98abfdf163f0c92396b0051a0b7ede92099b561674a5",
+      "bytes": 866
+    },
+    {
+      "path": "docs/movimiento/embajadores/leaderboard.html",
+      "sha256": "ae4bbec6bd9dc35b4f20f2a39937e612c476b05bdf6d54fd846d2011c532c693",
+      "bytes": 6502
+    },
+    {
+      "path": "docs/movimiento/embajadores/leaderboard.md",
+      "sha256": "cb5fd500b55d35af746f1adbe211fd4af36d251f4dfb3c1153d1701c47bdccf5",
+      "bytes": 5472
+    },
+    {
+      "path": "docs/movimiento/embajadores/material/README.html",
+      "sha256": "c1589b1527c0f9421ab3fa8e13c58590e2841190b9401d1a4d1e916e13d40ead",
+      "bytes": 5324
+    },
+    {
+      "path": "docs/movimiento/embajadores/material/README.md",
+      "sha256": "aafb1dd1de6b91500f14bdbbb64d447b2ded6398630e6fa0f0ba59e414c36962",
+      "bytes": 5984
+    },
+    {
+      "path": "docs/movimiento/embajadores/material/banners.html",
+      "sha256": "9fb93f9e68143045fd83a8546a518bb1d72d8be0db75e3c75e7e2eb94eca3cae",
+      "bytes": 5656
+    },
+    {
+      "path": "docs/movimiento/embajadores/material/banners.md",
+      "sha256": "b1d4d14becf421adcc3097e8d55a2892ad363e08dc01f19acbbe4d3a967bf017",
+      "bytes": 4561
+    },
+    {
+      "path": "docs/movimiento/embajadores/material/presentaciones.html",
+      "sha256": "abc4d8d98ef8a4ed3bf02c229df02f6455e7c909b498027d0b5ce0bf7d9f9099",
+      "bytes": 5334
+    },
+    {
+      "path": "docs/movimiento/embajadores/material/presentaciones.md",
+      "sha256": "222591c59eb78d4822405e2f8743d100098e442d43a8c7553275c060b0345052",
+      "bytes": 4652
+    },
+    {
+      "path": "docs/movimiento/embajadores/material/stickers.html",
+      "sha256": "0ff50f12ec6c8959a61b35f3ef2a2f2bb07a7b938719a17bd6e79a90d0f76868",
+      "bytes": 5599
+    },
+    {
+      "path": "docs/movimiento/embajadores/material/stickers.md",
+      "sha256": "aac08e2e6f807b2729bbe295f874e75d04d1776df1dd05ede0bfe7982c67b1a4",
+      "bytes": 4654
+    },
+    {
+      "path": "docs/movimiento/embajadores/material/videos.html",
+      "sha256": "70903edd5e64b14a6ed0a20d2291f826e9cb3ca04d6f2af43f462ce86de548f0",
+      "bytes": 5469
+    },
+    {
+      "path": "docs/movimiento/embajadores/material/videos.md",
+      "sha256": "1ee4fe07faa498c968ee309e9a02eedef7c274bd209a00f82aa85af56f297857",
+      "bytes": 4485
+    },
+    {
+      "path": "docs/movimiento/embajadores/niveles-embajador.html",
+      "sha256": "36213863ed5db98360a4635bf97eb6c312e446195b2b3ae0e5a4b73b90e85a7a",
+      "bytes": 6650
+    },
+    {
+      "path": "docs/movimiento/embajadores/niveles-embajador.md",
+      "sha256": "b9c1113d29040e9fdd473cc861b4fe74191991427029205cee92fda982d78645",
+      "bytes": 5520
+    },
+    {
+      "path": "docs/movimiento/embajadores/programa.html",
+      "sha256": "23a3b486a0c7f4c7986681309e8c957be9e3bcd830149d833dd840b247104d9d",
+      "bytes": 3883
+    },
+    {
+      "path": "docs/movimiento/embajadores/programa.md",
+      "sha256": "403c8bb159e455723d48d02020adf77751e8b602bb602a531d6b562c26e0b0b7",
+      "bytes": 2455
+    },
+    {
+      "path": "docs/movimiento/embajadores/recompensas.html",
+      "sha256": "70c3f460da45b6de9e31e9123ff3790529e4372b8f3af8e6db81039d008d873c",
+      "bytes": 7313
+    },
+    {
+      "path": "docs/movimiento/embajadores/recompensas.md",
+      "sha256": "7c64b50c8b073da15df7146dfa91487bb36b1eb544911bb7881dc8c9fe48fc0d",
+      "bytes": 5911
+    },
+    {
+      "path": "docs/movimiento/embajadores/requisitos.html",
+      "sha256": "6fd20b2a3aab081e08cc3bda3468480d4b291da26fdcaba9af86ef5ab331d713",
+      "bytes": 2065
+    },
+    {
+      "path": "docs/movimiento/embajadores/requisitos.md",
+      "sha256": "5cf81039c637039690c9c34b63a0d5a488d91a833ec19d14debfb19749366707",
+      "bytes": 838
+    },
+    {
+      "path": "docs/movimiento/embajadores/responsabilidades.html",
+      "sha256": "df04d900d2aacd5b3367ed1ad4c40dfc0a4dc53754309d5fa90f226caae048a8",
+      "bytes": 6044
+    },
+    {
+      "path": "docs/movimiento/embajadores/responsabilidades.md",
+      "sha256": "7a73fdd4fee798c9c82e40680bbe21c94247f8ed31768964527b9b2a16de5d5b",
+      "bytes": 5389
+    },
+    {
+      "path": "docs/movimiento/eventos/README.html",
+      "sha256": "2084fe07e7bb8e8236233277299e4bb7245c6019e3c065608fde96cbf1537447",
+      "bytes": 5564
+    },
+    {
+      "path": "docs/movimiento/eventos/README.md",
+      "sha256": "d6d35f6206eab385e010872ebfc4bb492bbee13241317e4e0d5e3cfb28982149",
+      "bytes": 6224
+    },
+    {
+      "path": "docs/movimiento/eventos/calendario-2026.html",
+      "sha256": "4fc645eafa0d14d30bd79d695de12e57ea257e1b8f657b519a69da34f7c5353c",
+      "bytes": 7246
+    },
+    {
+      "path": "docs/movimiento/eventos/calendario-2026.md",
+      "sha256": "06d7c214af8295ce41af06a275152e201f972dbb577ba2699c95e2a19a3e3fff",
+      "bytes": 5491
+    },
+    {
+      "path": "docs/movimiento/eventos/calendario-2027.html",
+      "sha256": "cb760e52c3e91ebc99b1ef150e2582d890ecca782c9c8c51c4dcf883303565c2",
+      "bytes": 1790
+    },
+    {
+      "path": "docs/movimiento/eventos/calendario-2027.md",
+      "sha256": "5b078a40b4b0bb1999d98d3d36ee4ffad987c3b4c9c8cb16d6d140dabd4b79f0",
+      "bytes": 563
+    },
+    {
+      "path": "docs/movimiento/eventos/especiales/README.html",
+      "sha256": "9399a731c7c1ac77c6328aa2ea63953471c1b9be870c2f0ea335cb7b30ab68f3",
+      "bytes": 6110
+    },
+    {
+      "path": "docs/movimiento/eventos/especiales/README.md",
+      "sha256": "ecc2331728da4faf0e83dbfdf2e24b7a3621eddeac3de3d2dabbd91a31483d87",
+      "bytes": 6621
+    },
+    {
+      "path": "docs/movimiento/eventos/recurrentes/README.html",
+      "sha256": "28a64ff1242623594be096e71123ae521f72ec41f3d5eeb922dd8d6635558192",
+      "bytes": 6476
+    },
+    {
+      "path": "docs/movimiento/eventos/recurrentes/README.md",
+      "sha256": "43c8cce3851d25fe9c654562e656e1e84747ea21559c60e42a2243e6688dbea0",
+      "bytes": 6994
+    },
+    {
+      "path": "docs/movimiento/eventos/talleres/README.html",
+      "sha256": "a623f733fa4eee71999d9da03ab8cebd620fac3dcec0771f39182bb2cc908050",
+      "bytes": 6909
+    },
+    {
+      "path": "docs/movimiento/eventos/talleres/README.md",
+      "sha256": "4aaaa4f3cae3ebc55889ecfb8a14231117c6cb728e321d351d164c9290b72ef3",
+      "bytes": 7244
+    },
+    {
+      "path": "docs/movimiento/faq/agentes.html",
+      "sha256": "7f113c729b2e0f7571576e97cf8a5577dbbc4ceb96d028ed90d8d2197c8765ad",
+      "bytes": 6353
+    },
+    {
+      "path": "docs/movimiento/faq/agentes.md",
+      "sha256": "28a35cd58e902d7b10a47f2667a4d23f83661435a2c09f90f0122454932b32c4",
+      "bytes": 5270
+    },
+    {
+      "path": "docs/movimiento/faq/comunidad.html",
+      "sha256": "23d65a26556f01430bb4ef9ab3a9418cf1b138021e345d660c6a477352af2a2e",
+      "bytes": 6295
+    },
+    {
+      "path": "docs/movimiento/faq/comunidad.md",
+      "sha256": "3ddd91365935037fe54fb766807f6019dd5e729ac240c9a0814b8f3cc497cc42",
+      "bytes": 5320
+    },
+    {
+      "path": "docs/movimiento/faq/embajadores.html",
+      "sha256": "f214eb2677d0cfad187c6b7b89aae95aad6b9a82aa99a5f47676e3f0a2b57d8c",
+      "bytes": 6486
+    },
+    {
+      "path": "docs/movimiento/faq/embajadores.md",
+      "sha256": "aa563250a90dececafb2e42ed350710e9a2b8afbb903a2bae8f5df33322458e6",
+      "bytes": 5368
+    },
+    {
+      "path": "docs/movimiento/faq/escépticos.html",
+      "sha256": "5ba961ecbf2ad8c639f9c6c342331b4ff78263c29017578c7fefeb7216261b03",
+      "bytes": 3060
+    },
+    {
+      "path": "docs/movimiento/faq/escépticos.md",
+      "sha256": "452724557c200f2269ca78832b804303e7f9d4d0e1e53f0047c78f69ac8b3b3e",
+      "bytes": 1966
+    },
+    {
+      "path": "docs/movimiento/faq/futuro.html",
+      "sha256": "6be51072dd25fd971d9f5fcfbc59215c8da7fe3c8cb7aa47a9f573e915d3b4bf",
+      "bytes": 1675
+    },
+    {
+      "path": "docs/movimiento/faq/futuro.md",
+      "sha256": "d3ab7cc4aa46ff8c89b7214c8bcc616e2adcd9eae82423f728f725438fc8b2a3",
+      "bytes": 745
+    },
+    {
+      "path": "docs/movimiento/faq/general.html",
+      "sha256": "3fdc5e0589f23b60a02a43c14c5a0011fbbcc4a0ed8562abf8a024cb95580bde",
+      "bytes": 2730
+    },
+    {
+      "path": "docs/movimiento/faq/general.md",
+      "sha256": "7801c15a5183c0c6b290421159c6aef324d22250d3c6a27a25e1014566905698",
+      "bytes": 1714
+    },
+    {
+      "path": "docs/movimiento/faq/indice.html",
+      "sha256": "c90002a0cdd1f05a17c4f1d0a2ac18e33bc5d852b8cfffd430528fce0e92e36b",
+      "bytes": 1476
+    },
+    {
+      "path": "docs/movimiento/faq/indice.md",
+      "sha256": "2448a7aec13531bf60d44827ce067cb1fce25552e46ad89058dcbc47d3219294",
+      "bytes": 404
+    },
+    {
+      "path": "docs/movimiento/faq/legado.html",
+      "sha256": "79c3ec54325f5fd0b3898bd93a34acd523d3303547a064230124518a67272e4c",
+      "bytes": 5931
+    },
+    {
+      "path": "docs/movimiento/faq/legado.md",
+      "sha256": "8b0bd5d7b2dfec7c6cb57dc62e6daf16efaeee02b489ef54253731c745ab1401",
+      "bytes": 5123
+    },
+    {
+      "path": "docs/movimiento/faq/legal.html",
+      "sha256": "12e2ac003bc0edce890bb6da35803e2d8ceadf003398ed2b988c4b046eab876e",
+      "bytes": 1680
+    },
+    {
+      "path": "docs/movimiento/faq/legal.md",
+      "sha256": "57a992975f5c382fdd284a422ffebaf61d7327338745a0e1c355213c37c2a91c",
+      "bytes": 738
+    },
+    {
+      "path": "docs/movimiento/faq/precios.html",
+      "sha256": "16041d8963636a3f21cc2654d38ec4ad1cb42d3e43aedeac3e124e7ae6b6f1b9",
+      "bytes": 1408
+    },
+    {
+      "path": "docs/movimiento/faq/precios.md",
+      "sha256": "ec8f1b8638f5b60f2e30328bac246acd6d3e19cff1a84c85efe44bf2e5f1510d",
+      "bytes": 518
+    },
+    {
+      "path": "docs/movimiento/faq/privacidad.html",
+      "sha256": "dacb93454c5d1ab2584c98c74f306a2c25e4a25a835c24de3ffcb27860643757",
+      "bytes": 1536
+    },
+    {
+      "path": "docs/movimiento/faq/privacidad.md",
+      "sha256": "678be8babd51c0376414af315ed93ac6e86048bd53e5b02fb116111b573bd053",
+      "bytes": 611
+    },
+    {
+      "path": "docs/movimiento/faq/registro.html",
+      "sha256": "4f8bd0ec472e1271e4e8c12447b31bfcf5f89772fd21fad6f8820cf3df2a426e",
+      "bytes": 5643
+    },
+    {
+      "path": "docs/movimiento/faq/registro.md",
+      "sha256": "975991d82956657400991a801acd4e59d35e2e7b16159faa9865debc6d5ab552",
+      "bytes": 4891
+    },
+    {
+      "path": "docs/movimiento/faq/tecnologia.html",
+      "sha256": "a2870b86b640120309267e6273df5cb571a7e22c95b2dd055595a24eeae0f056",
+      "bytes": 6884
+    },
+    {
+      "path": "docs/movimiento/faq/tecnologia.md",
+      "sha256": "a134660504be55886dbf5c9a0ebf02deedbe6b1be3d8d45ed69ae2046e0a8a78",
+      "bytes": 5669
+    },
+    {
+      "path": "docs/movimiento/faq.html",
+      "sha256": "64116f39febd9f75881a7000f87208a3c50fe6ac8f24d20656b561d1c60336c7",
+      "bytes": 13760
+    },
+    {
+      "path": "docs/movimiento/faq.md",
+      "sha256": "1b27204b6dfb76a11f7662dccc3dc58137dc7e3fe1252f185b04b95abff9be58",
+      "bytes": 11583
+    },
+    {
+      "path": "docs/movimiento/fundador.html",
+      "sha256": "7fe48b7b89c01fec78b89565a2c1facf3ca61c49685a3d4a40ddab4bdf7db7b0",
+      "bytes": 8048
+    },
+    {
+      "path": "docs/movimiento/genesis.html",
+      "sha256": "92572227aae2c1adf84c3b6f3541a30c87036853f89f94db4791c735898ef847",
+      "bytes": 23022
+    },
+    {
+      "path": "docs/movimiento/genesis.md",
+      "sha256": "8636ec30c33b1374ce9b091d752154a462de3011f1cdfe2dbd71ad13ea71fe45",
+      "bytes": 14372
+    },
+    {
+      "path": "docs/movimiento/gracias.html",
+      "sha256": "86675ceab094c09dc9043dee90d2759061194e931d067e9dd6c4f6069e098fcc",
+      "bytes": 14141
+    },
+    {
+      "path": "docs/movimiento/heroe.html",
+      "sha256": "6a00aac67ca92799d41df2ecd651b04e07c280a78674b3278c6718a2398ce4eb",
+      "bytes": 2804
+    },
+    {
+      "path": "docs/movimiento/heroe.md",
+      "sha256": "062a09288db3acd9b72f4f19caad9018c897340367cc1af5355138f761472662",
+      "bytes": 1819
+    },
+    {
+      "path": "docs/movimiento/historia/años/2026.html",
+      "sha256": "d8592b9a54ec7dbb2f620bfc1ccc252e35222aab55bb4ef53adf00eec290d37d",
+      "bytes": 5559
+    },
+    {
+      "path": "docs/movimiento/historia/años/2026.md",
+      "sha256": "05a46235c599ffaedf06c728aa9c8c7bd9b5cf69abba1fa316224c0f9157835e",
+      "bytes": 4507
+    },
+    {
+      "path": "docs/movimiento/historia/años/2027.html",
+      "sha256": "c4c64631078f2a97e55904a40faea1581ae74790852ae85a98e1486bfb1ccffd",
+      "bytes": 5206
+    },
+    {
+      "path": "docs/movimiento/historia/años/2027.md",
+      "sha256": "deeec23c203e514a7e3d0b7278717bc8fe245e92674caebc0c0ccf79eea6ae60",
+      "bytes": 4229
+    },
+    {
+      "path": "docs/movimiento/historia/cronologia.html",
+      "sha256": "cda8ad84aa110e42c7bcbdf0c5323ed87504fb00e7e27d6ef2461c716222b0d3",
+      "bytes": 4793
+    },
+    {
+      "path": "docs/movimiento/historia/cronologia.md",
+      "sha256": "77089c20221af014171ee8efc854900d6bb96e05d6161444032b477ddcaabe7c",
+      "bytes": 3331
+    },
+    {
+      "path": "docs/movimiento/historia/fundadores.html",
+      "sha256": "0e7e6a86eb73512807c768ba298b7b51ef756dd31ea95857c84a7595226f06c0",
+      "bytes": 1698
+    },
+    {
+      "path": "docs/movimiento/historia/fundadores.md",
+      "sha256": "e1531c474568a836347c5c77ae795f8ed0fb530442f215308d75358cfdfa7105",
+      "bytes": 557
+    },
+    {
+      "path": "docs/movimiento/historia/hitos.html",
+      "sha256": "cc0cd51ec8bce806af1ee8d3de5907ea278645313fbf652a4ae9332264573c3e",
+      "bytes": 1580
+    },
+    {
+      "path": "docs/movimiento/historia/hitos.md",
+      "sha256": "6bc69ff7f19c04aae0f40a56f84cf7aec5830e74692bd6e99ad169425cad744b",
+      "bytes": 528
+    },
+    {
+      "path": "docs/movimiento/historia/memorias.html",
+      "sha256": "a3d7cc5246cb979964d1bb786744b28fbf680ba7f7209880ea657ddcf2236146",
+      "bytes": 1269
+    },
+    {
+      "path": "docs/movimiento/historia/memorias.md",
+      "sha256": "261fa489bcf73a8b20fcfffaa01807cf57e34be16ec60cb6408fe6760b623fe0",
+      "bytes": 326
+    },
+    {
+      "path": "docs/movimiento/historia/primeros-100.html",
+      "sha256": "a2acdc0f64adc5009f443b70ea29baad0bb2bd39c7c4debf3a26f468eba5be8f",
+      "bytes": 2460
+    },
+    {
+      "path": "docs/movimiento/historia/primeros-100.md",
+      "sha256": "45b194293db5d2502b88816d980f299bc728f5f02258f008a512b5968d8d5a8b",
+      "bytes": 1255
+    },
+    {
+      "path": "docs/movimiento/historia/primeros-1000.html",
+      "sha256": "2d6a0e85e0238a797c6b9616d7f3851b3a62c35910cc6da30727c0b2c8efcdab",
+      "bytes": 1407
+    },
+    {
+      "path": "docs/movimiento/historia/primeros-1000.md",
+      "sha256": "5fe1a2dea6ac01f703655325affe21fafda8827e590b33d65362ff8727eba5a3",
+      "bytes": 503
+    },
+    {
+      "path": "docs/movimiento/index.html",
+      "sha256": "6142657d532c9b34806615cdca80549f10de7a1db23beb9135929679259f5221",
+      "bytes": 43576
+    },
+    {
+      "path": "docs/movimiento/iniciacion.html",
+      "sha256": "e5f1179c570eb13295aed3340bb2c632002a55eceaa88935c0188dac7bfaeaee",
+      "bytes": 23513
+    },
+    {
+      "path": "docs/movimiento/juramento.html",
+      "sha256": "729909ce35cb82c6c32d825eea3c6057d99c00dd90d9c35b04a3a0e1094c2d44",
+      "bytes": 3711
+    },
+    {
+      "path": "docs/movimiento/juramento.md",
+      "sha256": "e7d86f5752fbc298d16c825f2525e7651b2130c7b0eecdd3cd246707404af8e9",
+      "bytes": 2605
+    },
+    {
+      "path": "docs/movimiento/legado/cierre-digno.html",
+      "sha256": "9a6f6d43ebeffae607e0fb3879791b1fcb199ed09e39a77adcf8e4a7651fa54b",
+      "bytes": 1747
+    },
+    {
+      "path": "docs/movimiento/legado/cierre-digno.md",
+      "sha256": "652642092e4e10940945b1e1f2894002b9ba91c9cdfc02a824849fa85852919c",
+      "bytes": 678
+    },
+    {
+      "path": "docs/movimiento/legado/continuidad.html",
+      "sha256": "c1e85df2dcd5cdabe01242dd3589102990ea968e245506a58c6f816f04c768c9",
+      "bytes": 1919
+    },
+    {
+      "path": "docs/movimiento/legado/continuidad.md",
+      "sha256": "4fde9a9b3a31e77ab679e82719c6bfafff158fe115bb09dc0e75004470b5a459",
+      "bytes": 738
+    },
+    {
+      "path": "docs/movimiento/legado/resurreccion.html",
+      "sha256": "fdce104f18ad353b4316df24f935c70404321fe31a4b93c96f948d6bb2851e23",
+      "bytes": 1631
+    },
+    {
+      "path": "docs/movimiento/legado/resurreccion.md",
+      "sha256": "8417ed10e3aced5a2d1b83db60c018fb82d69d52fe178f6a5af40947836a64cd",
+      "bytes": 622
+    },
+    {
+      "path": "docs/movimiento/legado/sucesion.html",
+      "sha256": "192e0f90346caf085265b53a30fc6f763f5dd70f26be12ccf18c3fae8a773ead",
+      "bytes": 1549
+    },
+    {
+      "path": "docs/movimiento/legado/sucesion.md",
+      "sha256": "974dbaa3dead34ee7fa352dfb3148f0c5254b157f3286b9b940009df6011cf52",
+      "bytes": 612
+    },
+    {
+      "path": "docs/movimiento/legado/testamento-visual.html",
+      "sha256": "fd0c18b6f644a2c830b4fd1ab482911e2cf727ad6ff58aaa6a074b812dc9d8b7",
+      "bytes": 4572
+    },
+    {
+      "path": "docs/movimiento/legado/testamento-visual.md",
+      "sha256": "ededd067482c60c9e78cca928d1d9ed27a5d5ea43f89ca74853c78a366294f83",
+      "bytes": 3672
+    },
+    {
+      "path": "docs/movimiento/manifiesto-corto.html",
+      "sha256": "c55f04b8b47f17d265d9631305f93a8bc99371e588771b0aba010de9130f3d50",
+      "bytes": 1850
+    },
+    {
+      "path": "docs/movimiento/manifiesto-corto.md",
+      "sha256": "7114f21d40809e3fe3fdafd053264ef748a3d87f83b17e76322c748248fb41d6",
+      "bytes": 801
+    },
+    {
+      "path": "docs/movimiento/manifiesto.html",
+      "sha256": "a6c9287877f91bb4d62441d817cd34bd0f8b2841051c7cb599d96989a7d64e94",
+      "bytes": 13116
+    },
+    {
+      "path": "docs/movimiento/manifiesto.md",
+      "sha256": "417576fe703c7e61565fc3a341d516ad3bcb06cce54b979bae199af3e75853bf",
+      "bytes": 10941
+    },
+    {
+      "path": "docs/movimiento/niveles/insignias.html",
+      "sha256": "be34c3f63d2d6fd5a9ca685941b96664a1dfd479d08da97860ae6f042c06682a",
+      "bytes": 2504
+    },
+    {
+      "path": "docs/movimiento/niveles/insignias.md",
+      "sha256": "b73777759261bbdcf414e7facab7b7e10bfdadae36651109adf51dece01e3ea3",
+      "bytes": 965
+    },
+    {
+      "path": "docs/movimiento/niveles/nivel-0-visitante.html",
+      "sha256": "0f69692bd10da73c1878b4eea9861f22abf95323a890a24a641e221a8ade1ec2",
+      "bytes": 1916
+    },
+    {
+      "path": "docs/movimiento/niveles/nivel-0-visitante.md",
+      "sha256": "664070dc1faa0daceb1a4be8c220cf57bf99f30b3ac45c867eecee2bd7a909e6",
+      "bytes": 982
+    },
+    {
+      "path": "docs/movimiento/niveles/nivel-1-iniciado.html",
+      "sha256": "c68b2e3374f8ee86f66b9bc7d29ff07913d761004180a7b48ae6bd60f66e719b",
+      "bytes": 3680
+    },
+    {
+      "path": "docs/movimiento/niveles/nivel-1-iniciado.md",
+      "sha256": "6d11368a6176ac2d9a5c61a57ad9be1ba5cf771d3b15c8f929f57e21a636da9d",
+      "bytes": 2655
+    },
+    {
+      "path": "docs/movimiento/niveles/nivel-2-guardian.html",
+      "sha256": "3c7d804c99c71d11c92f8dab8d2932d0520e1296571b7e6c511ce762db857465",
+      "bytes": 1963
+    },
+    {
+      "path": "docs/movimiento/niveles/nivel-2-guardian.md",
+      "sha256": "8b805290cbb548b43eb65fd029f7834ce1765bd50e460b7168a718a81771ca5e",
+      "bytes": 1005
+    },
+    {
+      "path": "docs/movimiento/niveles/nivel-3-maestro.html",
+      "sha256": "5d3ad61d8765b0f97e7afca70b32d1f5043554977db15af8461a4735ff05e2d7",
+      "bytes": 1961
+    },
+    {
+      "path": "docs/movimiento/niveles/nivel-3-maestro.md",
+      "sha256": "1bac8e9e01ed774b0a2660c817d359bbb1d62f81c3048ac14009a576c64255ed",
+      "bytes": 1005
+    },
+    {
+      "path": "docs/movimiento/niveles/nivel-4-embajador.html",
+      "sha256": "92a373d59817ebc99f231858c330e211d2164fd31a9b9a63948bbe311938f34a",
+      "bytes": 2002
+    },
+    {
+      "path": "docs/movimiento/niveles/nivel-4-embajador.md",
+      "sha256": "99a402a0336c7c034f2759e679098517808294ea3e37ef8ee36c100511960d7b",
+      "bytes": 1031
+    },
+    {
+      "path": "docs/movimiento/niveles/nivel-5-custodio.html",
+      "sha256": "06da2e44aba38b745d406e0d7184de1d38a30ff8029c8763b8ebfceb2aa0a2b3",
+      "bytes": 1931
+    },
+    {
+      "path": "docs/movimiento/niveles/nivel-5-custodio.md",
+      "sha256": "c0861422243f60ad3db1171e2bac91883aa936009429555ce334df25ade3f84e",
+      "bytes": 987
+    },
+    {
+      "path": "docs/movimiento/niveles/nivel-6-fundador.html",
+      "sha256": "c8e59536b40cda06cee29f85b58a0bbe042f7a7c722f6e9869bbbc18200f9f97",
+      "bytes": 1783
+    },
+    {
+      "path": "docs/movimiento/niveles/nivel-6-fundador.md",
+      "sha256": "dad15b739f628817f510101cb961bb2bbd5532320f73db36d7ccbcdf05b435a6",
+      "bytes": 945
+    },
+    {
+      "path": "docs/movimiento/niveles/privilegios.html",
+      "sha256": "045ce86c3ea04ee5f2abf325729ca65548006781ab74dfec073427ec514c88fd",
+      "bytes": 3208
+    },
+    {
+      "path": "docs/movimiento/niveles/privilegios.md",
+      "sha256": "c665b07c7fc58737ec21b21c5ff818ecb71e521226fd14e6a3893b52b1cac619",
+      "bytes": 1021
+    },
+    {
+      "path": "docs/movimiento/niveles/progresion.html",
+      "sha256": "ff4e45da428e81f2d24f82ee84031f75c00cd3e14fe30be03b225f0322d5c107",
+      "bytes": 5117
+    },
+    {
+      "path": "docs/movimiento/niveles/progresion.md",
+      "sha256": "e9b0fb3a564f92aa8dccdef5c6f89daf8e115bb45d93e8066402aac438235797",
+      "bytes": 4262
+    },
+    {
+      "path": "docs/movimiento/noticias/2026-07-14-genesis.html",
+      "sha256": "fae1ec79e658f67a40273a036483cc4a4e3149887c3e6a10c6d1eb679fe05e5d",
+      "bytes": 3312
+    },
+    {
+      "path": "docs/movimiento/noticias/2026-07-14-genesis.md",
+      "sha256": "a6e5f36183ce4d8952d55af402d3b390cec60f194062ba642b9c304eeb327aa6",
+      "bytes": 2056
+    },
+    {
+      "path": "docs/movimiento/noticias/2026-08-01-primera-obra.html",
+      "sha256": "6822a9b5a214daff6d82fdf7394c9e40789be03578484abe2876c5683cc289ea",
+      "bytes": 1558
+    },
+    {
+      "path": "docs/movimiento/noticias/2026-08-01-primera-obra.md",
+      "sha256": "27c3bccf0c131955881200f9d179621e7abab71826eb9bf6bb6cdd7bb29b848e",
+      "bytes": 492
+    },
+    {
+      "path": "docs/movimiento/noticias/2026-09-01-primeros-100.html",
+      "sha256": "48c5512302e2bdb3440b608e3f45ffdb1d4e9283ed222601710ed54b161afafb",
+      "bytes": 5281
+    },
+    {
+      "path": "docs/movimiento/noticias/2026-09-01-primeros-100.md",
+      "sha256": "acae96912579ec11cc7023f3da9d1f70ce0522f1dd1125db61e64011c873855d",
+      "bytes": 4548
+    },
+    {
+      "path": "docs/movimiento/noticias/2026-10-07-kintsugi.html",
+      "sha256": "31b0bab0a94b62ebc30ecdc203190da119f182767466deb74c4df026e2a62a52",
+      "bytes": 5139
+    },
+    {
+      "path": "docs/movimiento/noticias/2026-10-07-kintsugi.md",
+      "sha256": "40f0d2bd14aca2108f67d4c3e7c8273306c1a7303059e98ac3a9f6ec2109b625",
+      "bytes": 4399
+    },
+    {
+      "path": "docs/movimiento/noticias/2026-11-01-consorcio-global.html",
+      "sha256": "775b926a2519a50e1d72251f1430498570bef3953d30e1b1f861f9d2fe26cf10",
+      "bytes": 5864
+    },
+    {
+      "path": "docs/movimiento/noticias/2026-11-01-consorcio-global.md",
+      "sha256": "a90020ceb70c90f57d132a0d101c01be110f5a49bed9d5f59ea9e77b86579cfa",
+      "bytes": 4761
+    },
+    {
+      "path": "docs/movimiento/noticias/categorias/README.html",
+      "sha256": "0efcc5720b18981f7efeca8aa1acfc5e14a80c06e2c3b7b06a43cf9ca040c35d",
+      "bytes": 6175
+    },
+    {
+      "path": "docs/movimiento/noticias/categorias/README.md",
+      "sha256": "d0b7acceb9737f9e8ca360fae9c973bbb53c9d10c759c9a32c2363db7fc995cb",
+      "bytes": 6990
+    },
+    {
+      "path": "docs/movimiento/noticias/rss.xml",
+      "sha256": "680334d460ad485e7db1e5bab6bfbb8170ad503961cdde6e142ce6aed1faf60e",
+      "bytes": 1083
+    },
+    {
+      "path": "docs/movimiento/onboarding/emails/00-bienvenida.html",
+      "sha256": "43f619414dc3271933cee218b997e42888a2278e28bfce6bcb900a24aa8d4538",
+      "bytes": 1538
+    },
+    {
+      "path": "docs/movimiento/onboarding/emails/00-bienvenida.md",
+      "sha256": "44c232cb2e4b2b95dfddcca858bfa133ad6941d26444b8caf6f5e4d60a062b7c",
+      "bytes": 540
+    },
+    {
+      "path": "docs/movimiento/onboarding/emails/01-manifiesto.html",
+      "sha256": "2324b77b20244eaadee885d8f07a044012af3e61b712841ce1d420e88f66b1db",
+      "bytes": 1497
+    },
+    {
+      "path": "docs/movimiento/onboarding/emails/01-manifiesto.md",
+      "sha256": "3ac640913552e28bed3ec8b26d28b8be41d17b2f516fcfadc95d9e0915eaaebd",
+      "bytes": 530
+    },
+    {
+      "path": "docs/movimiento/onboarding/emails/02-primera-obra.html",
+      "sha256": "00af21d73415eadabcb1714f19b9d1e28afc8b11e8ee8a63c89cf634b8dbb175",
+      "bytes": 1321
+    },
+    {
+      "path": "docs/movimiento/onboarding/emails/02-primera-obra.md",
+      "sha256": "efc23a17838970981b4bafd326ac5a09c648b66fdbe20bd9cc815dbcf697bae8",
+      "bytes": 403
+    },
+    {
+      "path": "docs/movimiento/onboarding/emails/03-comunidad.html",
+      "sha256": "4e0e59c8207882ab29faf5d2f50fab10a80aed463e5f748e3d55f6d4a5f8ef2d",
+      "bytes": 1575
+    },
+    {
+      "path": "docs/movimiento/onboarding/emails/03-comunidad.md",
+      "sha256": "4fdbfd25cd03fbb37685cb661fd5654cedfa651d7198704ea2721d1af457516f",
+      "bytes": 520
+    },
+    {
+      "path": "docs/movimiento/onboarding/emails/04-mision.html",
+      "sha256": "2abe634c678770d31bdc7cd0843afcf0f514ec008dfdeb58f2bd1c57e390968e",
+      "bytes": 1319
+    },
+    {
+      "path": "docs/movimiento/onboarding/emails/04-mision.md",
+      "sha256": "bc39a2655fcfceb95a621f98e7dc525fed22b954dfc8cc7abb91ef3c5291f031",
+      "bytes": 383
+    },
+    {
+      "path": "docs/movimiento/onboarding/emails/05-invitacion-embajador.html",
+      "sha256": "8c35d1e733b526d9ed7b02ec04ea89bb5c3b346a0838f13f8bef52bbf304e7ec",
+      "bytes": 1644
+    },
+    {
+      "path": "docs/movimiento/onboarding/emails/05-invitacion-embajador.md",
+      "sha256": "08285f1ee00d19ed4293d2596e05dc6fc9eceefd6db476420fd27bedb9b2b96e",
+      "bytes": 576
+    },
+    {
+      "path": "docs/movimiento/onboarding/faq-onboarding.html",
+      "sha256": "faadc904a222a8b620b17e51ce6adb8961361b7fa9b2738676465ccdcf4a0d14",
+      "bytes": 5196
+    },
+    {
+      "path": "docs/movimiento/onboarding/faq-onboarding.md",
+      "sha256": "496494eec485a3cc0e3a2ab46c6f2d33dbd1138a2e8f030707b2df69aec6006f",
+      "bytes": 4323
+    },
+    {
+      "path": "docs/movimiento/onboarding/mes-1.html",
+      "sha256": "8bfdf245af379226a807e97c4e63a867e0984d6c8e350c09f5d39d14a1e2d8a7",
+      "bytes": 5158
+    },
+    {
+      "path": "docs/movimiento/onboarding/mes-1.md",
+      "sha256": "7d788f1cd21a3cfdbf4b57c69c4f6edd24da43016e1b0c8181217fbad82d05c8",
+      "bytes": 4321
+    },
+    {
+      "path": "docs/movimiento/onboarding/paso-1-registro.html",
+      "sha256": "3705839625f6ae396e0554fd6aa2049787d69c6dc72908966d0459039c25e49f",
+      "bytes": 1583
+    },
+    {
+      "path": "docs/movimiento/onboarding/paso-1-registro.md",
+      "sha256": "4929bd56e376a281a3f45065ad1a142dd7156acc5ad51926b585e76c8b08885f",
+      "bytes": 562
+    },
+    {
+      "path": "docs/movimiento/onboarding/paso-2-verificacion.html",
+      "sha256": "9a22231d1004cf36a58bd021c574b29512850a80ef0984ec826351f769a3feae",
+      "bytes": 1543
+    },
+    {
+      "path": "docs/movimiento/onboarding/paso-2-verificacion.md",
+      "sha256": "82090a6a837c154714366f081843ded4879b5670d729c8fb0f020f65457d462b",
+      "bytes": 591
+    },
+    {
+      "path": "docs/movimiento/onboarding/paso-3-juramento.html",
+      "sha256": "e41317cbbada4fe6a3a26b55a4708ba1c7d6e0770d91c856c266070f4293f94b",
+      "bytes": 2607
+    },
+    {
+      "path": "docs/movimiento/onboarding/paso-3-juramento.md",
+      "sha256": "7f3994adef5b416fa1c68cc88e799d6ec7a3bba5c1e2ed28f0f0739a585bab24",
+      "bytes": 1560
+    },
+    {
+      "path": "docs/movimiento/onboarding/paso-4-bienvenida.html",
+      "sha256": "56f39ddf68435b9fe7a62b5b8fb19316ee466f1b8201bedb86b5f8294bd2c155",
+      "bytes": 2279
+    },
+    {
+      "path": "docs/movimiento/onboarding/paso-4-bienvenida.md",
+      "sha256": "0e8b00c6c785cf55ee7e80859c95c3f0c2d9bb8203f960a1f8472fded769ab49",
+      "bytes": 1378
+    },
+    {
+      "path": "docs/movimiento/onboarding/paso-5-primera-obra.html",
+      "sha256": "e6309057a8af497abf2b9a836eeffb892651671970a34b678ad20f186187144e",
+      "bytes": 1792
+    },
+    {
+      "path": "docs/movimiento/onboarding/paso-5-primera-obra.md",
+      "sha256": "f7be1aad4f85d04c18ca3e5bdc9e3ff134a310cee46aa1892043f8ea756de64e",
+      "bytes": 664
+    },
+    {
+      "path": "docs/movimiento/onboarding/paso-6-comunidad.html",
+      "sha256": "acaa0c7841dd21cfb35ba844d0a4b4bdae0dec6702eebaea4af261b8c6fdcb28",
+      "bytes": 1655
+    },
+    {
+      "path": "docs/movimiento/onboarding/paso-6-comunidad.md",
+      "sha256": "4edd2e242db7c098bde49a2894ebf2c0ad350df49a0b373f929d7179515af6c0",
+      "bytes": 638
+    },
+    {
+      "path": "docs/movimiento/onboarding/paso-7-mision.html",
+      "sha256": "c749c69a17d87c575d9f01b55761f2540658b7a0badd341604d828536ddeb687",
+      "bytes": 1815
+    },
+    {
+      "path": "docs/movimiento/onboarding/paso-7-mision.md",
+      "sha256": "173ca1692015111fe2f7797acaba973107249a04414b501f5c748f57cfcb9ec8",
+      "bytes": 794
+    },
+    {
+      "path": "docs/movimiento/onboarding/semana-1.html",
+      "sha256": "76579dfb6b711fa325fd65fc799c3196e2b5535d6221e3f8d836ada3156ea9dc",
+      "bytes": 1823
+    },
+    {
+      "path": "docs/movimiento/onboarding/semana-1.md",
+      "sha256": "33906cd716a9239505484064a7f1029903d75d7f90c994df33a48e55c2eafb51",
+      "bytes": 667
+    },
+    {
+      "path": "docs/movimiento/porque-no-unirse.html",
+      "sha256": "8174e314320d7295c530f47b97a471cbc4ec8ace8bab85d62efb5e4ec99f4d73",
+      "bytes": 2018
+    },
+    {
+      "path": "docs/movimiento/porque-no-unirse.md",
+      "sha256": "0d8f62a313957115545ea9ddad2dcbf29fad88c2dfeb0592f37e41ab9dc31dab",
+      "bytes": 1002
+    },
+    {
+      "path": "docs/movimiento/porque-unirse.html",
+      "sha256": "98a701600927dd659d84d545fa47cb9b183b0f031504593ca969c471b593ae9d",
+      "bytes": 1795
+    },
+    {
+      "path": "docs/movimiento/porque-unirse.md",
+      "sha256": "2366156c32ee0287421e132db1632d51294f9a4c4d30362f3521508b944b201b",
+      "bytes": 846
+    },
+    {
+      "path": "docs/movimiento/recursos/README.html",
+      "sha256": "73fcbdc07a53affe8d0ecd03bf3b17f39722497d96b608bd178001811d5d45d3",
+      "bytes": 5404
+    },
+    {
+      "path": "docs/movimiento/recursos/README.md",
+      "sha256": "8b25b48a4355a8fe5caa791695057b6da3b68c2fbe909ee0eb7cf797dd3ca0e8",
+      "bytes": 6003
+    },
+    {
+      "path": "docs/movimiento/recursos/guias/README.html",
+      "sha256": "3d7513fd35a28993f6cd75c0f72ef926a083749153302150f89f5e3fa20679ca",
+      "bytes": 5547
+    },
+    {
+      "path": "docs/movimiento/recursos/guias/README.md",
+      "sha256": "53f9996b4cf9493a4f3546cf9dd67903b925fd4460b62a036bef26d6974540da",
+      "bytes": 6131
+    },
+    {
+      "path": "docs/movimiento/recursos/imagenes/README.html",
+      "sha256": "39df3c361ce78fbe65b44d81069d73b504b3f523232d49d0bef4e55df3896583",
+      "bytes": 6395
+    },
+    {
+      "path": "docs/movimiento/recursos/imagenes/README.md",
+      "sha256": "77123e20a223fcdeee23c9f8576d9e0d9a7129fb78d52632c0915de95a44219d",
+      "bytes": 6452
+    },
+    {
+      "path": "docs/movimiento/recursos/plantillas/README.html",
+      "sha256": "8fba0cb38a171ea780725fcad14d64c97a08c1ef9090426a55beda5fd74550be",
+      "bytes": 5955
+    },
+    {
+      "path": "docs/movimiento/recursos/plantillas/README.md",
+      "sha256": "f7dacd7070d1d2eff0ec904fa0b9457c4c1136a334fa6b2d9eed0d877b64bcaa",
+      "bytes": 6483
+    },
+    {
+      "path": "docs/movimiento/recursos/presentaciones/README.html",
+      "sha256": "f3824962724540d38c4465be2591a63aab0993a22006e81aeb1184d55eb54ad0",
+      "bytes": 5671
+    },
+    {
+      "path": "docs/movimiento/recursos/presentaciones/README.md",
+      "sha256": "ca9407083b20a42bd836822940b9de38d751748c49d60219142ccf42d53865af",
+      "bytes": 6139
+    },
+    {
+      "path": "docs/movimiento/recursos/videos/README.html",
+      "sha256": "21c5c61533021b04e7be6131f1a2aaebb8d7e9d1f72d5201cd53706e3decef4f",
+      "bytes": 5369
+    },
+    {
+      "path": "docs/movimiento/recursos/videos/README.md",
+      "sha256": "d477e295e96df9d9cae4021bf78bd5325f277379c2b07a10c77a5a24fa3c66e4",
+      "bytes": 5820
+    },
+    {
+      "path": "docs/movimiento/registro-fundacional/README.html",
+      "sha256": "5381e9be71e8464300404913d71cfef960aae3b32e11f1d7a8f94d6951cfef53",
+      "bytes": 5438
+    },
+    {
+      "path": "docs/movimiento/registro-fundacional/README.md",
+      "sha256": "4c669d140d1bc90e7545d2d212d46e7c1229c471d33fa3f8a42a00b19b82f6b3",
+      "bytes": 4426
+    },
+    {
+      "path": "docs/movimiento/registro-fundacional/certificado-fundacional.html",
+      "sha256": "cbf2282aebf0264dd0a7b32ed0337520a402b5196370967f734aaab783a6ec19",
+      "bytes": 25041
+    },
+    {
+      "path": "docs/movimiento/registro-fundacional/index.html",
+      "sha256": "d7ed9f71aaba4053a510530ede403444336aba3d06d53043b0dddac3110105c8",
+      "bytes": 24352
+    },
+    {
+      "path": "docs/movimiento/registro-fundacional/lista-fundadores.html",
+      "sha256": "a3ae4683fedbb0953897f3aaa644518d2d1d186d51a45ab5e68eeefcaed3dd3d",
+      "bytes": 1898
+    },
+    {
+      "path": "docs/movimiento/registro-fundacional/lista-fundadores.md",
+      "sha256": "95732511b4d6a7bac3a3744b2cab741a8d6f31efbd3418b7802cc0c466daf0b0",
+      "bytes": 621
+    },
+    {
+      "path": "docs/movimiento/registro-fundacional/manual.html",
+      "sha256": "962cffa900a745b3aede7a9ebdc83ffc45d8a9fe8a054d969338fadad30cf1a4",
+      "bytes": 12743
+    },
+    {
+      "path": "docs/movimiento/registro-fundacional/numero-001.html",
+      "sha256": "a67ab288c3e6e89b1a1a2aed9648a372c1e750e0a321e3a9d8e6b775d58967e1",
+      "bytes": 4415
+    },
+    {
+      "path": "docs/movimiento/registro-fundacional/numero-001.md",
+      "sha256": "dddc033a980243a09d54f6f295872ae0afd220abbf8b4b1f1c0a795b1b342350",
+      "bytes": 3042
+    },
+    {
+      "path": "docs/movimiento/registro-fundacional/privilegios-fundador.html",
+      "sha256": "3b9a8149a8ac63a22fdb346ee608f95921d83e5acdc863298848cc65beeb93b3",
+      "bytes": 1916
+    },
+    {
+      "path": "docs/movimiento/registro-fundacional/privilegios-fundador.md",
+      "sha256": "8d0f2fa4cee2448e159adef2ddf615cd20337f2c6a2512fb54a25d2cf262c717",
+      "bytes": 649
+    },
+    {
+      "path": "docs/movimiento/registro-fundacional/registro.js",
+      "sha256": "22f59f12d1968da1668f2d6e852ea113fe1fcde40c51cbc321fd91dc1ff27fdd",
+      "bytes": 10892
+    },
+    {
+      "path": "docs/movimiento/registro-fundacional/styles.css",
+      "sha256": "b5606bf960f0cfac6027966cc629e346aa448fa0dc1913567dc45f23a30af10b",
+      "bytes": 11468
+    },
+    {
+      "path": "docs/movimiento/rituales/bienvenida-nuevo.html",
+      "sha256": "ea0c187f70c0c4fc171a2c171652515ea439e4622aaa1c761ff65ed2c93c4dbb",
+      "bytes": 1606
+    },
+    {
+      "path": "docs/movimiento/rituales/bienvenida-nuevo.md",
+      "sha256": "105b8508e189099bd81fbb82c89bd6e51e0d008a0612bfcea06d7576163d7759",
+      "bytes": 605
+    },
+    {
+      "path": "docs/movimiento/rituales/centesima-obra.html",
+      "sha256": "9b723af0c66b3613a8bad278d5b3f04a07440d8681d0f23aa0a9d0b352352d7f",
+      "bytes": 1344
+    },
+    {
+      "path": "docs/movimiento/rituales/centesima-obra.md",
+      "sha256": "e63446aecada73b8df6904beb19d58b6a1523426b66d557d3adc9eb7a54f404f",
+      "bytes": 405
+    },
+    {
+      "path": "docs/movimiento/rituales/ceremonia-fin-digno.html",
+      "sha256": "f7e72ca72bd3a848772d46db4a74c57cbd56405bcadc2dcd5fa33e82f353145e",
+      "bytes": 1594
+    },
+    {
+      "path": "docs/movimiento/rituales/ceremonia-fin-digno.md",
+      "sha256": "779d261db554224e52b0ea253e5240ce2fbacfbffcd36b43f86bb386112ee2fa",
+      "bytes": 596
+    },
+    {
+      "path": "docs/movimiento/rituales/decima-obra.html",
+      "sha256": "de8da666fc661186401390fb7855dbe1c3e7324f9f2f527b769dbd761f9c8e5e",
+      "bytes": 1330
+    },
+    {
+      "path": "docs/movimiento/rituales/decima-obra.md",
+      "sha256": "c3a3bb353a5c388a6d7eb3b3ad370575539ecc37355167271d6dbd8692b5d7b8",
+      "bytes": 418
+    },
+    {
+      "path": "docs/movimiento/rituales/despedida-digna.html",
+      "sha256": "d539951e5e5fa17cf3d04c18d2d43721a9ebeefd19cc736c7a6c799fbae5f5de",
+      "bytes": 1403
+    },
+    {
+      "path": "docs/movimiento/rituales/despedida-digna.md",
+      "sha256": "41bbf11fa3acbd8868d4cfc258e31f0666e3c90ef962525c3bb42764270193e5",
+      "bytes": 467
+    },
+    {
+      "path": "docs/movimiento/rituales/juramento-kintsugi.html",
+      "sha256": "d5af87f82b94135c0dcead1007805dc710737c9fd5e3083e7ccd056bdca83222",
+      "bytes": 5482
+    },
+    {
+      "path": "docs/movimiento/rituales/juramento-kintsugi.md",
+      "sha256": "e30c45d52ba41e5702beefe5636fb16845ace59ffbeb85ea23c6a6506b121660",
+      "bytes": 4266
+    },
+    {
+      "path": "docs/movimiento/rituales/luna-nueva.html",
+      "sha256": "a9feb669afc8b7ab37a1652d1c0d00e8b296a007eccd9b3a215a15e8a135992b",
+      "bytes": 1229
+    },
+    {
+      "path": "docs/movimiento/rituales/luna-nueva.md",
+      "sha256": "6976d8e98bcaaa1254af87cdf46cfcdb1a5e9910a1c185688f27ab3bd1306e01",
+      "bytes": 348
+    },
+    {
+      "path": "docs/movimiento/rituales/nombramiento-embajador.html",
+      "sha256": "fc159a5fcab7dbaa3051c62d65c08a17b3954479f74614d78eed51e7792cc6ce",
+      "bytes": 1426
+    },
+    {
+      "path": "docs/movimiento/rituales/nombramiento-embajador.md",
+      "sha256": "41a74e4274c6d14f950d20e497eb49f1099c5f79e5269bbdd8a15d40bc28a145",
+      "bytes": 492
+    },
+    {
+      "path": "docs/movimiento/rituales/primer-registro.html",
+      "sha256": "fecc553b8fd7016e08fc71786734ad52917b45d1d86a1bfa912e38ed585b69f7",
+      "bytes": 1386
+    },
+    {
+      "path": "docs/movimiento/rituales/primer-registro.md",
+      "sha256": "9e29aeafa524620d4508a1a812351a0bd79476bb825c751caf8db837d8465307",
+      "bytes": 450
+    },
+    {
+      "path": "docs/movimiento/rituales/solsticio-legado.html",
+      "sha256": "e2a90b70c7c28ad20f1a0c37ec6e8119ae331de4c11402f5cfb769dc94037bf0",
+      "bytes": 1358
+    },
+    {
+      "path": "docs/movimiento/rituales/solsticio-legado.md",
+      "sha256": "4b0fb9093722faea84bad26ee2f63c53bc169e094f7d65ccc1212b0681ad07f6",
+      "bytes": 436
+    },
+    {
+      "path": "docs/movimiento/roadmap.html",
+      "sha256": "153e08946c70ad5c64e0148203f468ca3ca5450c64aff6e0b07458da460e957e",
+      "bytes": 12613
+    },
+    {
+      "path": "docs/movimiento/roadmap.md",
+      "sha256": "5e4906e5f109935da470ccd86559d60d11437e4e7a38139eca916672150ef726",
+      "bytes": 10789
+    },
+    {
+      "path": "docs/movimiento/solicitar_plaza.html",
+      "sha256": "b7f1b580aa3a28d1694ad66f6798cefdd40d67bec7fff53d1db92257a58ba980",
+      "bytes": 24829
+    },
+    {
+      "path": "docs/movimiento/testimonios/arquitectos.html",
+      "sha256": "68dacaa99b586d7d38f6e04b9f017495edb281864d8ace0b92ad778a3522d779",
+      "bytes": 6409
+    },
+    {
+      "path": "docs/movimiento/testimonios/arquitectos.md",
+      "sha256": "ac59cedbbe7cb0ff0ba19ea6e4ea16a1ca0c2231627ad8c48168d20e5deeb5de",
+      "bytes": 5436
+    },
+    {
+      "path": "docs/movimiento/testimonios/artistas.html",
+      "sha256": "e19d16090f5d7d1ff82d890b7fa11c4122444fcbfa21eb5839f1d7f129ef4067",
+      "bytes": 1492
+    },
+    {
+      "path": "docs/movimiento/testimonios/artistas.md",
+      "sha256": "a4c4684d23c09df0f101c10aa774bdda4c362e99751e6ab3bf610cc8e1fcf63f",
+      "bytes": 484
+    },
+    {
+      "path": "docs/movimiento/testimonios/cientificos.html",
+      "sha256": "71a441acc6c96d11bbf64ed901974741dd8bdcd06c46cbd5a9b749d74e51de0a",
+      "bytes": 1536
+    },
+    {
+      "path": "docs/movimiento/testimonios/cientificos.md",
+      "sha256": "6c3f5f0fdb13542ffc6fd172ea4097109d1a2010c1f6d076f1a516422fb0e2cd",
+      "bytes": 524
+    },
+    {
+      "path": "docs/movimiento/testimonios/citas/README.html",
+      "sha256": "def893b41ea74e0a887f827fa7de77c865d27e443b8cf01ca966aabed457427b",
+      "bytes": 6040
+    },
+    {
+      "path": "docs/movimiento/testimonios/citas/README.md",
+      "sha256": "69076faa7d1a79115f046b3d653070032ff344463fd09a6df96b1fc58af89868",
+      "bytes": 6380
+    },
+    {
+      "path": "docs/movimiento/testimonios/empresas.html",
+      "sha256": "23c989fc2ed4f50224137dfe48c8f4634b703517246fc49c29463234d6fa852c",
+      "bytes": 5722
+    },
+    {
+      "path": "docs/movimiento/testimonios/empresas.md",
+      "sha256": "a9f8b63bd234d69a79819bb74dfab63d4bf23d273d9ca1a289802eb5db73c145",
+      "bytes": 4837
+    },
+    {
+      "path": "docs/movimiento/testimonios/escritores.html",
+      "sha256": "6d83b90e2fff2518ac415bbc7c59109b35efc906b30547704c9a519c54c85200",
+      "bytes": 1502
+    },
+    {
+      "path": "docs/movimiento/testimonios/escritores.md",
+      "sha256": "5cd627228aa75c4eac7d3ca8def4d52afcd9f101ea0fac81899587d94b5f8e49",
+      "bytes": 488
+    },
+    {
+      "path": "docs/movimiento/testimonios/familias.html",
+      "sha256": "15532b7c85531d74e80ee57756d27a5247c60177a630b0ed674cf6659a926c2e",
+      "bytes": 5615
+    },
+    {
+      "path": "docs/movimiento/testimonios/familias.md",
+      "sha256": "2495f15aace34dd44a579f410097b248cd68648be12174318b8df4b0b75c4596",
+      "bytes": 4716
+    },
+    {
+      "path": "docs/movimiento/testimonios/indice.html",
+      "sha256": "ed3a1c229b0cd6008bce351ef03f5d72fcf1587e9ecf6339c423c81fe655353d",
+      "bytes": 1474
+    },
+    {
+      "path": "docs/movimiento/testimonios/indice.md",
+      "sha256": "b4390c2e463f34a8225dc2599b203b23a384e605acf18264e664c7cc5dd0b10d",
+      "bytes": 474
+    },
+    {
+      "path": "docs/movimiento/testimonios/universidades.html",
+      "sha256": "ad710ee50a44914193ea0c2ae1e0b4adc73d269d12bbd5c33a3217c04a9cef21",
+      "bytes": 6123
+    },
+    {
+      "path": "docs/movimiento/testimonios/universidades.md",
+      "sha256": "39f70dd181926401396d5bc91ad5b7a6facb61b492776a9921535409b081c9aa",
+      "bytes": 5223
+    },
+    {
+      "path": "docs/movimiento/testimonios/videos/README.html",
+      "sha256": "9fd04b629e9413073e00c56beb8baf499a9644dca67c24703c8c0ea8ed48e8d0",
+      "bytes": 5360
+    },
+    {
+      "path": "docs/movimiento/testimonios/videos/README.md",
+      "sha256": "b11975953b3a32fd973f057927f73e6b58cea6d07f8df852c520d126018f0276",
+      "bytes": 6044
+    },
+    {
+      "path": "docs/movimiento/villano.html",
+      "sha256": "fd33289584a92c88dc70bc11ad87917736028bbf6c0c46bec4c60d0a5b5613f3",
+      "bytes": 3002
+    },
+    {
+      "path": "docs/movimiento/villano.md",
+      "sha256": "c212f4fc72283497112dc87c01e234c8fcd8f2ef398f9076580b45919070e485",
+      "bytes": 1871
+    },
+    {
+      "path": "docs/qr/index.html",
+      "sha256": "ebbfcab5903bd2971d6fd819f5d5b76964627ebeec2f301bfa5599539538b83f",
+      "bytes": 2711
+    },
+    {
+      "path": "docs/qr/pacto-5149.png",
+      "sha256": "caeed600ab4aec800cdc64ab392e1f97f773c1505d67e5ee51e38786f8a8d6fa",
+      "bytes": 669
+    },
+    {
+      "path": "docs/reference/glosario-tecnico.html",
+      "sha256": "6f8b5f0ca9317a08c0137a4a30032d5cb8adac16a872774c40fdc78afe1cc693",
+      "bytes": 2769
+    },
+    {
+      "path": "docs/reference/glosario-tecnico.md",
+      "sha256": "1e297dd6ae8593477f9223633d7c079ccd2c508c8666da695ac55e3c79232500",
+      "bytes": 1317
+    },
+    {
+      "path": "docs/reference/index.html",
+      "sha256": "e83e71d686bf0764d628e296edbb2979a0b79c47413eadf82f13d63676f24f2e",
+      "bytes": 838
+    },
+    {
+      "path": "docs/reference/index.md",
+      "sha256": "84a7d7b5eaa64274a26495731108ee09af006509824855860e8d3c57df087eb2",
+      "bytes": 185
+    },
+    {
+      "path": "docs/reference/referencias-externas.html",
+      "sha256": "0d6b3c679dcc8355415867183c51363451f1ce395c648598b243c423819542df",
+      "bytes": 2776
+    },
+    {
+      "path": "docs/reference/referencias-externas.md",
+      "sha256": "66dd95b5e5b31c14c37791e36f968fc9dc1de5e212c753c7597051eb0fcb0cf8",
+      "bytes": 1344
+    },
+    {
+      "path": "docs/reference/siglas.html",
+      "sha256": "fc1ea0bd9ec5be2ed801c2c4e9f11ecc26ff2ece17ac2bd6804564ea7f29c43a",
+      "bytes": 4216
+    },
+    {
+      "path": "docs/reference/siglas.md",
+      "sha256": "944859159acc137b64991b28339395c51b6af03db1942489157f8bfa1693fa8e",
+      "bytes": 2887
+    },
+    {
+      "path": "docs/sw.js",
+      "sha256": "374af1568423e23b48bbc8fcd90d8a83dbb2fb2371cecd18eb1469a534db3db5",
+      "bytes": 1418
+    },
+    {
+      "path": "docs/tesis-visual.html",
+      "sha256": "61608b169020a55e377356214438b9a8bcdb749195731db6e5b42155d48c5967",
+      "bytes": 15995
+    },
+    {
+      "path": "docs/tesis-visual.html.ots",
+      "sha256": "15853f1268e51bed0453e0de3131b3232ab8ecaf4cb0cca2aa18f653e301b11a",
+      "bytes": 910
+    },
+    {
+      "path": "docs/tesiscompleta.md",
+      "sha256": "da8969bb947dab0bd812eb633bebf05018befdaf6b3d80d6d60a2d912c4f1b57",
+      "bytes": 44330
+    },
+    {
+      "path": "docs/tutorials/01-primeros-pasos.html",
+      "sha256": "3f4832becc8fb84604434c17c46b0b6b3d09793aa5a8393030690033be5be378",
+      "bytes": 1676
+    },
+    {
+      "path": "docs/tutorials/01-primeros-pasos.md",
+      "sha256": "eb472d8239d449d4ea3bcdba19d50e9593c9527b3581241f290de4a80319238f",
+      "bytes": 618
+    },
+    {
+      "path": "docs/tutorials/02-registrar-obra.html",
+      "sha256": "6170b2816dafb9052304cde6fc0dafd44cdf8c5b059cdc0326eaf8c8454a6d8a",
+      "bytes": 1948
+    },
+    {
+      "path": "docs/tutorials/02-registrar-obra.md",
+      "sha256": "4b226958c7fa6f18a49f8d4b321568ea1e91c9e671b75648a3690fd4b8ba09ff",
+      "bytes": 818
+    },
+    {
+      "path": "docs/tutorials/03-verificar-certificado.html",
+      "sha256": "3d9fba33f4025c22c6a4792a8169c8f30854c2cca8b8d3ecf2525049576ce12a",
+      "bytes": 1605
+    },
+    {
+      "path": "docs/tutorials/03-verificar-certificado.md",
+      "sha256": "42e9c513837107f30fe949e146df2ed5a73425ac786bd3b86f1e07c776c19839",
+      "bytes": 649
+    },
+    {
+      "path": "docs/tutorials/04-usar-mcp.html",
+      "sha256": "669527b66f3e3f6b5d103206ae514a37535ed05e068e72b46454439167519327",
+      "bytes": 1868
+    },
+    {
+      "path": "docs/tutorials/04-usar-mcp.md",
+      "sha256": "ee3045810f69598fbba46555be5100cef4860ac7d00e36e6a71cb5dd4689933f",
+      "bytes": 774
+    },
+    {
+      "path": "docs/tutorials/05-ser-embajador.html",
+      "sha256": "32bb97b8e6d4999fae8122218852fbc428202bf5ecb9755e1c199b8ab22369cd",
+      "bytes": 1823
+    },
+    {
+      "path": "docs/tutorials/05-ser-embajador.md",
+      "sha256": "0c85393fa5b6195ac74b60f52a32cac8007def55fe90efdbb7a85e74d0e868b7",
+      "bytes": 813
+    },
+    {
+      "path": "docs/tutorials/index.html",
+      "sha256": "fc120f71309d950f7a45f16c094f42e97c0e05b8bd0bfdfbf8f504ff74efc4cf",
+      "bytes": 1318
+    },
+    {
+      "path": "docs/tutorials/index.md",
+      "sha256": "1890d1e538d5aa77e10dbe4deffc3044b64319a6cd9d4f708accda09c12d53d7",
+      "bytes": 622
+    },
+    {
+      "path": "docs/v-indice-cero/5.1-kronos-legado-digital.html",
+      "sha256": "35f53a225b3b8dfaef8d7b7b6e8be0c30d91c134571fe8241f1cd96108c71783",
+      "bytes": 4046
+    },
+    {
+      "path": "docs/v-indice-cero/5.1-kronos-legado-digital.md",
+      "sha256": "4a4ed7170ff1b91da2d73b952ab837b2f95be3cb8f3e4ffe152f098f88195101",
+      "bytes": 3048
+    },
+    {
+      "path": "docs/v-indice-cero/5.2-registro-safe-creative.html",
+      "sha256": "78f68c8b29a2c3e18efcc04207ce0082b129abae9fcb98baabc88248f73248b0",
+      "bytes": 6763
+    },
+    {
+      "path": "docs/v-indice-cero/5.2-registro-safe-creative.md",
+      "sha256": "1e35b0b2d615060cd083eb959a274e1cef272a54a2af667dc3085213d8d5e150",
+      "bytes": 5398
+    },
+    {
+      "path": "docs/v-indice-cero/5.3-sellos-eidas.html",
+      "sha256": "94e25332eb46d10df567670716f858c9dfb3c85fc1e79ecd2c8deb65f3f2b2b1",
+      "bytes": 4442
+    },
+    {
+      "path": "docs/v-indice-cero/5.3-sellos-eidas.md",
+      "sha256": "4c75e38090d13b5dbdab420354185ed29bf58f46288a64bb6d645fce3bdfa76b",
+      "bytes": 3205
+    },
+    {
+      "path": "docs/v-indice-cero/5.4-auditoria-ethereum.html",
+      "sha256": "bf25350b78ad12db7e3da2fba4ffbf9209f8762286b0bec278a74c8d5cb4af78",
+      "bytes": 5023
+    },
+    {
+      "path": "docs/v-indice-cero/5.4-auditoria-ethereum.md",
+      "sha256": "9142f2d9aa89b2db3e0c2b4afaa86431a095b475e9635c805e8fb6216130f0e6",
+      "bytes": 3526
+    },
+    {
+      "path": "docs/v-indice-cero/5.5-declaracion-creatividad.html",
+      "sha256": "2850e84de6dc5943479ece2c3ad2e97d637de2df5854b04bece226f3b89fefdf",
+      "bytes": 5450
+    },
+    {
+      "path": "docs/v-indice-cero/5.5-declaracion-creatividad.md",
+      "sha256": "5c84d9f241af0ef2b8b2b529a37c957768284fde41cff7ef850a56da3d0cf471",
+      "bytes": 3975
+    },
+    {
+      "path": "docs/v-indice-cero/5.6-hashes-verificables.html",
+      "sha256": "383d3c7a2ad5e989126f72dca6a2dd1672ad327791b335cd03f035d018e90092",
+      "bytes": 4953
+    },
+    {
+      "path": "docs/v-indice-cero/5.6-hashes-verificables.md",
+      "sha256": "15f9830c6333971d72ae6bbdf79e7378b36dd2c928871519af3a108a23f69098",
+      "bytes": 3107
+    },
+    {
+      "path": "docs/v-indice-cero/index.html",
+      "sha256": "4953c906e2d880b33e7e3dbb2711a0e1d3b3efbe050e2877e8994b631e372250",
+      "bytes": 1839
+    },
+    {
+      "path": "docs/v-indice-cero/index.md",
+      "sha256": "81541bf8d5afa1da19067f3ffdba7ed43390213884883e4d799a51ca51867c16",
+      "bytes": 751
+    },
+    {
+      "path": "docs/verificar/autotest.html",
+      "sha256": "df0595fefe576d3f6cd66edcf6eacc283968337bc47d90f27bddee1586ad3904",
+      "bytes": 3984
+    },
+    {
+      "path": "docs/verificar/index.html",
+      "sha256": "2f6f75b4bed40c0b613d6596d3fcd06820e851f90cad9e2f96ba446472e51236",
+      "bytes": 7874
+    },
+    {
+      "path": "docs/vi-memoria-perpetua/6.1-capsulas-multiplanares.html",
+      "sha256": "c4b3d6bc198bf43aa37a09e65296701b6fc0fb2399d880fc424d4d9ffc9568fc",
+      "bytes": 3963
+    },
+    {
+      "path": "docs/vi-memoria-perpetua/6.1-capsulas-multiplanares.md",
+      "sha256": "d2c1dfd1de3970eb24883806162fbafb1a60fd735f20c87e9c0c062a697fc5e3",
+      "bytes": 2929
+    },
+    {
+      "path": "docs/vi-memoria-perpetua/6.2-reconstruccion-semantica.html",
+      "sha256": "5619614c444d2a1c933ae280fb97bc96de6584e89667a4633c5708128152340f",
+      "bytes": 3818
+    },
+    {
+      "path": "docs/vi-memoria-perpetua/6.2-reconstruccion-semantica.md",
+      "sha256": "80757bcb0d5bdf42ed93f143f9f8c9d92e7eb217f44d33bc1da72529441726fb",
+      "bytes": 2885
+    },
+    {
+      "path": "docs/vi-memoria-perpetua/6.3-sello-irrepetible.html",
+      "sha256": "5064fd7e77be265e905f947090048cd7454616f7806ab1f5dcb00c8b1a607a3f",
+      "bytes": 3844
+    },
+    {
+      "path": "docs/vi-memoria-perpetua/6.3-sello-irrepetible.md",
+      "sha256": "3d6dc7c2ca2549f7ee6bd60c6c2d0df4ccf97d1f7f7951ef32024f6dfe606be3",
+      "bytes": 2888
+    },
+    {
+      "path": "docs/vi-memoria-perpetua/6.4-continuidad-transgeneracional.html",
+      "sha256": "832fe9e348ecca5b639390cd437fc37395c2cf0a9763cc06c2ceeca1db4ea3b6",
+      "bytes": 5412
+    },
+    {
+      "path": "docs/vi-memoria-perpetua/6.4-continuidad-transgeneracional.md",
+      "sha256": "d379be09821db33761ec567a2940c885103edac28bfd24638bc95e96b4d34427",
+      "bytes": 4362
+    },
+    {
+      "path": "docs/vi-memoria-perpetua/6.5-despertar-contexto.html",
+      "sha256": "33edf06e8b07f2e2eeb08d7a8e1112d6a277412ca086785f197c65231c2afb48",
+      "bytes": 2523
+    },
+    {
+      "path": "docs/vi-memoria-perpetua/6.5-despertar-contexto.md",
+      "sha256": "aab5be7bd7d5d76f3b53e6d6ed9707edcf98462690c865134fc6bfd97106468e",
+      "bytes": 1605
+    },
+    {
+      "path": "docs/vi-memoria-perpetua/index.html",
+      "sha256": "4075daafaf326315ced8c042e366198c3f941e554943428f65a25a3b94f9d061",
+      "bytes": 1619
+    },
+    {
+      "path": "docs/vi-memoria-perpetua/index.md",
+      "sha256": "7196cf128af781584e96b7dfbd4998621031cb071760f016955dae7af61cb19f",
+      "bytes": 649
+    },
+    {
+      "path": "docs/vii-co-autoria-hibrida/7.1-proof-of-cognitive-work.html",
+      "sha256": "363d238fda9cd4b5b3ad7907e9d0bfcdccc530727e99761043388dd3429266bb",
+      "bytes": 4010
+    },
+    {
+      "path": "docs/vii-co-autoria-hibrida/7.1-proof-of-cognitive-work.md",
+      "sha256": "2448e23ad38fad8cda07492f9e8833e0e265e4c4f361b2d670ef6e4be5c977d5",
+      "bytes": 3154
+    },
+    {
+      "path": "docs/vii-co-autoria-hibrida/7.2-trayectoria-contribucion.html",
+      "sha256": "8fb43f6529e867611eb12edce309c1b5fe474bce5ca634072a69be737a55620b",
+      "bytes": 3347
+    },
+    {
+      "path": "docs/vii-co-autoria-hibrida/7.2-trayectoria-contribucion.md",
+      "sha256": "da7b9b869db26f5e598e3f32547bd3b16786616906af4af65e9286c22fe94d90",
+      "bytes": 2478
+    },
+    {
+      "path": "docs/vii-co-autoria-hibrida/7.3-fondo-regalias-automatizado.html",
+      "sha256": "7c5c08859c2f4d717fa9b2cc0297e7e6e805d8f8ceefe68e2a1a5ae24836bb18",
+      "bytes": 4826
+    },
+    {
+      "path": "docs/vii-co-autoria-hibrida/7.3-fondo-regalias-automatizado.md",
+      "sha256": "7b44c549b8be29476165c4263e0aade41893cd0c08e55cc0a0199f3e2a451443",
+      "bytes": 3871
+    },
+    {
+      "path": "docs/vii-co-autoria-hibrida/7.4-modelo-flailp.html",
+      "sha256": "9056df4d02f3793c94fb1053dbfaa8a8a9fc0fd6ab30092038da9aafa4ed5c23",
+      "bytes": 6083
+    },
+    {
+      "path": "docs/vii-co-autoria-hibrida/7.4-modelo-flailp.md",
+      "sha256": "77295cad3cf81f68390a9b281c62766111c8d37793639d9ea87a66782a8787e2",
+      "bytes": 4750
+    },
+    {
+      "path": "docs/vii-co-autoria-hibrida/7.5-nist-fips-203-204-205.html",
+      "sha256": "905acc54c7cbb43a9f6c52244fca27b34b95a676552f937b0b825aeec1fd5916",
+      "bytes": 7946
+    },
+    {
+      "path": "docs/vii-co-autoria-hibrida/7.5-nist-fips-203-204-205.md",
+      "sha256": "0a905c74d1858e0831fe035b6ac9eb1437a3c7e41b10e3a165a7e7013e33badf",
+      "bytes": 6661
+    },
+    {
+      "path": "docs/vii-co-autoria-hibrida/index.html",
+      "sha256": "e549ae178cf84ae1c36baa922fd0ceffa7f8312b82e93cabd6655ed79ca0bbbc",
+      "bytes": 1603
+    },
+    {
+      "path": "docs/vii-co-autoria-hibrida/index.md",
+      "sha256": "fb1d759d62e2097ce7a8c216ccc6b65907babd05df7671ca21a8637d1b0bba6c",
+      "bytes": 591
+    },
+    {
+      "path": "docs/viii-fiscalidad-global/8.1-carf-ocde.html",
+      "sha256": "821e7a172a941572be74d97d9d645b752310f094890f04cc42960683a8646ce2",
+      "bytes": 3448
+    },
+    {
+      "path": "docs/viii-fiscalidad-global/8.1-carf-ocde.md",
+      "sha256": "43bf43928b4cd456d566db46640aab076e83cc89ad4986440a900b2393efe4a3",
+      "bytes": 2127
+    },
+    {
+      "path": "docs/viii-fiscalidad-global/8.2-dac8-ue.html",
+      "sha256": "4d0be2751540cc71ec036389024688495da6a6f970dce6cb925eb4a2ba878a70",
+      "bytes": 4351
+    },
+    {
+      "path": "docs/viii-fiscalidad-global/8.2-dac8-ue.md",
+      "sha256": "40cc88f3b692061e9e2306e8809bec2a35c1d797d9fd7f1d9bd4dd74afb87015",
+      "bytes": 3521
+    },
+    {
+      "path": "docs/viii-fiscalidad-global/8.3-intercambio-2027.html",
+      "sha256": "208c4603e13f1fc5964bce1a1aa57b92c1e4dca7e9d901f54711a87972657ee3",
+      "bytes": 3415
+    },
+    {
+      "path": "docs/viii-fiscalidad-global/8.3-intercambio-2027.md",
+      "sha256": "b725a926c6afeeed002928dfb54e7318c3f4e8576cbf2cb39276608345271215",
+      "bytes": 2388
+    },
+    {
+      "path": "docs/viii-fiscalidad-global/8.4-modulo-reporte.html",
+      "sha256": "4180bcb099b8be062133f87756c45d5f4fca71d95a7edcc58c6a9bc3815f419f",
+      "bytes": 2314
+    },
+    {
+      "path": "docs/viii-fiscalidad-global/8.4-modulo-reporte.md",
+      "sha256": "caf727dce7aad052a0dc91875171a4d8efa160dba87f80e6c2c25816d53fdd7d",
+      "bytes": 1338
+    },
+    {
+      "path": "docs/viii-fiscalidad-global/8.5-transparencia-bancable.html",
+      "sha256": "db551bb9c7cd26161f856d871b4d774087510293f37bbebc20971bebbf7284ca",
+      "bytes": 3684
+    },
+    {
+      "path": "docs/viii-fiscalidad-global/8.5-transparencia-bancable.md",
+      "sha256": "f8ac9cdab8b6619824d805431a96b4236766fcff93fa32be68ae827f294d81fa",
+      "bytes": 2453
+    },
+    {
+      "path": "docs/viii-fiscalidad-global/index.html",
+      "sha256": "be53b4268f9d4eff8247cb0b509b7500ded08c761e59c2f99fc3b74e884a4368",
+      "bytes": 1572
+    },
+    {
+      "path": "docs/viii-fiscalidad-global/index.md",
+      "sha256": "da27e2083d70ec77ff05172eb7c580cf6426bdfe7b53e6c53a217f779a3b63e0",
+      "bytes": 565
+    },
+    {
+      "path": "docs/x-agentes-arquitectura/10.1-cartografos.html",
+      "sha256": "c09d0d77e34afd71a6a63270f00026d1cef5822630ea15d759c6615f80abc495",
+      "bytes": 2467
+    },
+    {
+      "path": "docs/x-agentes-arquitectura/10.1-cartografos.md",
+      "sha256": "ba2334f4bf9599978a47cb2127d22f06680ffac2aac43f7bf1e1127d35f27e2a",
+      "bytes": 1587
+    },
+    {
+      "path": "docs/x-agentes-arquitectura/10.10-protocolo-consenso.html",
+      "sha256": "aa263fc3b6a76805b959f2db6ba1f697639c82324daf2264f982428900e4660d",
+      "bytes": 1963
+    },
+    {
+      "path": "docs/x-agentes-arquitectura/10.10-protocolo-consenso.md",
+      "sha256": "4cef5b7f3e6aeb669a5785354b538c8838ae372a6acd704cd50d8870b0093e04",
+      "bytes": 1168
+    },
+    {
+      "path": "docs/x-agentes-arquitectura/10.11-protocolo-expansion.html",
+      "sha256": "c7bc71030d666e269a5098958430223a34c2195add3a45a19e46d88f7eefae97",
+      "bytes": 1635
+    },
+    {
+      "path": "docs/x-agentes-arquitectura/10.11-protocolo-expansion.md",
+      "sha256": "1fe99623795037583bfe600ee0d8f1d1185f943f3690f8c6b8241a2371760e8e",
+      "bytes": 828
+    },
+    {
+      "path": "docs/x-agentes-arquitectura/10.2-correctores.html",
+      "sha256": "efe718a90ab8e07456a9b49fd527836e75e5f6896c2c7a65fabb7b3b792c8a22",
+      "bytes": 2123
+    },
+    {
+      "path": "docs/x-agentes-arquitectura/10.2-correctores.md",
+      "sha256": "bf1c3a63757df36b233dc33d1a53230b753874614ac101c07cb14df0624b2487",
+      "bytes": 1374
+    },
+    {
+      "path": "docs/x-agentes-arquitectura/10.3-reclutadores.html",
+      "sha256": "08f97014d693b861f7b6e110874e2cdab2efc6d1d8e5c2f7508fb298cb16e529",
+      "bytes": 3154
+    },
+    {
+      "path": "docs/x-agentes-arquitectura/10.3-reclutadores.md",
+      "sha256": "9669f5f070da89f22218cb47a5784e732ee130857f8602cb4db236abb7d707a3",
+      "bytes": 2399
+    },
+    {
+      "path": "docs/x-agentes-arquitectura/10.4-custodios.html",
+      "sha256": "e65cee16eebb4f878c20552340a1973a76532be363dd9dbcd829c8f569caeea8",
+      "bytes": 2446
+    },
+    {
+      "path": "docs/x-agentes-arquitectura/10.4-custodios.md",
+      "sha256": "ddf99ee9a5789eef76d3cc7ac871ec73acfe868f8141c8b63b955b2a6f09742e",
+      "bytes": 1698
+    },
+    {
+      "path": "docs/x-agentes-arquitectura/10.5-orquestadores.html",
+      "sha256": "081670953d71cac327694ef3a42c61a50015b38c976c400de155a07490e57378",
+      "bytes": 2511
+    },
+    {
+      "path": "docs/x-agentes-arquitectura/10.5-orquestadores.md",
+      "sha256": "95ea8aac1061d92c1449245b9cb547b7edfc47865169694e7201ea1033584e9f",
+      "bytes": 1744
+    },
+    {
+      "path": "docs/x-agentes-arquitectura/10.6-expansores.html",
+      "sha256": "2c060550a181ba695f23af20583aacb19259723b5a9e8798d15b53e609086b40",
+      "bytes": 2451
+    },
+    {
+      "path": "docs/x-agentes-arquitectura/10.6-expansores.md",
+      "sha256": "543a26bacc78ea9c8afafebe1d598b54b7be479f7b55ab09dfc052319212b5ca",
+      "bytes": 1701
+    },
+    {
+      "path": "docs/x-agentes-arquitectura/10.7-protocolo-autonomia.html",
+      "sha256": "5b754e42c613d11eed69828abeaee8ceada7e466a9388a12007f9454c1335d11",
+      "bytes": 2457
+    },
+    {
+      "path": "docs/x-agentes-arquitectura/10.7-protocolo-autonomia.md",
+      "sha256": "26bb9fd7552e344e6b8f3ff9fee7cb3cfa6ea62618433d815b0e92d57ed59754",
+      "bytes": 1099
+    },
+    {
+      "path": "docs/x-agentes-arquitectura/10.8-protocolo-reclutamiento.html",
+      "sha256": "8b3218891b57eef2b5dc7e6cf5078f74a92085de9de6f85fac2a9a7f8c43037c",
+      "bytes": 1556
+    },
+    {
+      "path": "docs/x-agentes-arquitectura/10.8-protocolo-reclutamiento.md",
+      "sha256": "2f0664c5b1848739d5634ee7cab2504a9c1f8c08fc59c3a199c65f8e6cd627f2",
+      "bytes": 702
+    },
+    {
+      "path": "docs/x-agentes-arquitectura/10.9-protocolo-mejora.html",
+      "sha256": "59418f4f245b8e84f580e0c7ff3560e000ab2a869d04521d56f26c128e5ee31e",
+      "bytes": 1450
+    },
+    {
+      "path": "docs/x-agentes-arquitectura/10.9-protocolo-mejora.md",
+      "sha256": "dedd1dd38aec63a37302e560f8cefca2c47173407a9dd5d50456659efec8785a",
+      "bytes": 671
+    },
+    {
+      "path": "docs/x-agentes-arquitectura/index.html",
+      "sha256": "89560452aaa526f9a997348828caaf71413bfd418ec222cb4b7c0c5d05b07ac5",
+      "bytes": 2292
+    },
+    {
+      "path": "docs/x-agentes-arquitectura/index.md",
+      "sha256": "7be59b9b1f2b8ec63b88baf5e0edabc41070affd79d3f18b6e9ab9ae3774f178",
+      "bytes": 953
     },
     {
       "path": "docs-deploy/tests/index.html",
@@ -12432,6 +16244,21 @@
       "bytes": 0
     },
     {
+      "path": "marco.mcp/docs/config.md",
+      "sha256": "ff2803e4a6023ca22d26cb993b7314feec23c8573035aa45b93cac41d8ba0293",
+      "bytes": 1558
+    },
+    {
+      "path": "marco.mcp/docs/examples.md",
+      "sha256": "eed07c3a3681ebac56e2e5acb291fd1d93f4d9f72d74b3b4528556c41f51f3da",
+      "bytes": 1128
+    },
+    {
+      "path": "marco.mcp/docs/install.md",
+      "sha256": "b7ce2889aa190133f01b4ce5b4159960f211682084f25ec386745906169616e4",
+      "bytes": 1496
+    },
+    {
       "path": "marco.mcp/package.json",
       "sha256": "64f074ca709bc7ea8902eb7d1467fb640f7e6c5b7d3887c15e99dad2c66d3840",
       "bytes": 1244
@@ -14397,6 +18224,66 @@
       "bytes": 194
     },
     {
+      "path": "pva/docs/01_kybalion_translation.txt",
+      "sha256": "c3e5af3feadca34d066a18da081c5c8f047d89b46a81118b7fdb2a1767cfccd8",
+      "bytes": 1604
+    },
+    {
+      "path": "pva/docs/API_DOCS.md",
+      "sha256": "4e1cd69e2c184cf514c58626dc853a9b5c41afe7a23ba6d55622ca16a0e102bf",
+      "bytes": 4242
+    },
+    {
+      "path": "pva/docs/KRONOS_360_LAWS.md",
+      "sha256": "579cf1ec1097ed40a0d3ba20267e5afcae1dd600e1d86d9182970aed58c06fa4",
+      "bytes": 3101
+    },
+    {
+      "path": "pva/docs/LEGAL_FRAMEWORK.md",
+      "sha256": "db4f9f2681d9d46641bc066f20e56eafaed7e9a8bc73bf5db26d2e503d666a09",
+      "bytes": 5671
+    },
+    {
+      "path": "pva/docs/NOM151_ISO_DOCUMENTATION.md",
+      "sha256": "3b1e873b2f60e495389f102421dd6ec5c7ae4ceab74f98e834657f0156149e82",
+      "bytes": 6775
+    },
+    {
+      "path": "pva/docs/PRIVACY_POLICY.md",
+      "sha256": "170cfe6f5f038b10f1605f4878ecba8399d75d5c669656cff9ef558598918d4d",
+      "bytes": 4715
+    },
+    {
+      "path": "pva/docs/THREAT_MODEL.md",
+      "sha256": "e6e5dbba2b7bf25651088535e3c0861c9d169e32681e226f5befd3a26056f55e",
+      "bytes": 5502
+    },
+    {
+      "path": "pva/docs/caso-s9-plus.html",
+      "sha256": "6561fdd9822145996e060703c50a5ab8c7ae0e0df7efe20383141d90e1ead31c",
+      "bytes": 10550
+    },
+    {
+      "path": "pva/docs/caso-s9-plus.md",
+      "sha256": "19294b7521db39dc79fb8a413ed8707f52c084a84c9a24cb48ca4cfae8e7cf4c",
+      "bytes": 4114
+    },
+    {
+      "path": "pva/docs/posts.md",
+      "sha256": "06511ed41bbdd1b512868b15be577f12c516c337721f737aaa3ed085f27204db",
+      "bytes": 4191
+    },
+    {
+      "path": "pva/docs/preguntas-abiertas.md",
+      "sha256": "cbf6fd9d30b3efb65348eb1b95050fbdc477d253413f26fae029f47a8c761059",
+      "bytes": 724
+    },
+    {
+      "path": "pva/docs/ulog-anomalias.md",
+      "sha256": "ed743b022e5b912ca07ab25e191a40c061ece41c8e31f49133247f09c632efa7",
+      "bytes": 2956
+    },
+    {
       "path": "pva/ejercito/README.md",
       "sha256": "de48c4ddf5fc39eee4a3d6b863c3062af168c726a062c9c6501d3a2b6d00472b",
       "bytes": 1893
@@ -16201,10 +20088,5 @@
       "sha256": "04e6a7c33cb5b4101bef98840a66d387c99818d548b9cb3ccc4515395875ae7c",
       "bytes": 164514
     }
-  ],
-  "raiz": "174b032398f7d378926e5e62d0e1a3a4545eb01c1f1bbd911a2248ca1a4107db",
-  "root": "174b032398f7d378926e5e62d0e1a3a4545eb01c1f1bbd911a2248ca1a4107db",
-  "gobernanza": "51% Humano / 49% IA",
-  "pqc": "ML-DSA-65",
-  "autor_pseudonimo": "ARKHE-ZERO"
+  ]
 }
