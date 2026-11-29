@@ -6,11 +6,5 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          FAIL=0
-          for f in $(git diff --name-only origin/main...HEAD -- '*.py'); do
-            [ -f "$f" ] || continue
-            grep -q "ARKHE-ZERO" "$f" || { echo "SIN SELLO: $f"; FAIL=1; }
-            grep -q "51% Humano" "$f" || { echo "SIN 51/49: $f"; FAIL=1; }
-          done
-          if [ "$FAIL" = "1" ]; then exit 1; fi
+          for f in $(git diff --name-only origin/main...HEAD -- '*.py'); do grep -q "ARKHE-ZERO.*51% Humano" "$f" || { echo "Falta sello en $f"; exit 1; }; done
           echo "Guardian-03 OK"

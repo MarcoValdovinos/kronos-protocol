@@ -1,12 +1,10 @@
 import pathlib
-HEADER="""# ARKHE-ZERO - (c) Autor Humano - CC BY-NC-ND 4.0 (contenido) / PolyForm Noncommercial 1.0 (codigo)
-# Gobernanza: 51% Humano / 49% IA - IA propone, humano decide.
-# Evidencia: SHA-256 + ML-DSA-65 + OpenTimestamps. No es constancia NOM-151.
-"""
+SELLO='# ARKHE-ZERO - CC BY-NC-ND 4.0 - (c) ARKHE-ZERO - 51% Humano / 49% IA - https://github.com/MarcoValdovinos/kronos-protocol\n'
+EXCL={"node_modules","go",".git",".venv","venv","__pycache__","evidence","docs","dist","build",".agents","test-npm","valdovinos-oficial","ARKHSYMBIKROVOXAVORKRA","attestation-check"}
 for p in pathlib.Path(".").rglob("*.py"):
-    if ".git" in str(p) or ".venv" in str(p) or "evidence" in str(p): continue
-    txt=p.read_text(encoding="utf-8", errors="ignore")
-    if "ARKHE-ZERO" not in txt[:600]:
-        p.write_text(HEADER+txt, encoding="utf-8")
-        print(f"SELLADO: {p}")
-print("OK sello")
+    if any(x in p.parts for x in EXCL): continue
+    try: t=p.read_text(errors="ignore")
+    except: continue
+    if "ARKHE-ZERO" not in t[:500]:
+        try: p.write_text(SELLO+t); print(f"SELLADO: {p}")
+        except PermissionError: print(f"SKIP PERM: {p}"); continue

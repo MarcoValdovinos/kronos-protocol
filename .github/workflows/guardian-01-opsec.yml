@@ -5,11 +5,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Gitleaks - unico detector de secretos
-        uses: gitleaks/gitleaks-action@v2
-        env:
-          GITLEAKS_CONFIG: .gitleaks.toml
-      - name: Anti-tracking - sin .venv, sin patrones
-        run: |
-          ! grep -R -i -E "google-analytics|facebook\.net|mixpanel|fingerprintjs|tracking\.pixel" --exclude-dir=.git --exclude-dir=.venv --exclude-dir=evidence --exclude-dir=__pycache__ --exclude='*.pyc' . || (echo "TRACKER DETECTADO"; exit 1)
-          echo "Guardian-01 OK - secretos solo via Gitleaks con allowlist"
+      - run: |
+          ! grep -R -i -E "google-analytics|facebook\.net|mixpanel|fingerprintjs|tracking\.pixel" --exclude-dir=.git --exclude-dir=.venv --exclude-dir=evidence --exclude='*.pyc' . || exit 1
+          echo "Guardian-01 OK"

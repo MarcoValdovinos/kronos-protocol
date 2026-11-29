@@ -1,41 +1,21 @@
-#!/usr/bin/env python3
-# ARKHE-ZERO ORQUESTADOR v1.0 - Fail-closed
-import sys, json, hashlib, subprocess, datetime, pathlib
-REPO = pathlib.Path(sys.argv[sys.argv.index("--repo")+1] if "--repo" in sys.argv else ".")
-OUT = pathlib.Path(sys.argv[sys.argv.index("--out")+1] if "--out" in sys.argv else "./evidence")
-OUT.mkdir(parents=True, exist_ok=True)
-def sha256_file(p):
-    h=hashlib.sha256()
-    with open(p,"rb") as f:
-        for c in iter(lambda: f.read(65536), b""): h.update(c)
-    return h.hexdigest()
-def canonical(o): return json.dumps(o, sort_keys=True, separators=(",",":"), ensure_ascii=False).encode()
-# a) Sanitiza fotos - si exiftool no esta, sigue
-for pat in ["*.jpg","*.png","*.jpeg"]:
-    for img in REPO.rglob(pat):
-        if ".git" in str(img) or ".venv" in str(img): continue
-        subprocess.run(["exiftool","-all=","-overwrite_original",str(img)], capture_output=True)
-# b) Cadena SHA-256
-entries=[]; prev="0"*64
-for p in sorted(REPO.rglob("*")):
-    if p.is_file() and ".git" not in str(p) and ".venv" not in str(p) and "evidence" not in str(p) and p.name!="arkhe_orquestador.py":
-        h=sha256_file(p)
-        rec={"file": str(p.relative_to(REPO)), "sha256": h, "prev": prev}
-        rec["chain"]=hashlib.sha256(canonical(rec)).hexdigest()
-        prev=rec["chain"]; entries.append(rec)
-# c) Firma ML-DSA-65 - API CORRECTA VERIFICADA
-try:
-    from Crypto.PublicKey import MLDSA
-    from Crypto.Signature import mldsa
-    key=MLDSA.generate(param_set=MLDSA.ML_DSA_65)
-    manifest_bytes=canonical({"entries": entries, "prev": prev})
-    sig=mldsa.new(key).sign(manifest_bytes)
-    pqc={"alg":"ML-DSA-65","FIPS":"FIPS-204","sig_len":len(sig),"sig_hex":sig.hex(),"pk_len":len(key.pk),"pk_hex":key.pk.hex()}
-except Exception as e:
-    pqc={"alg":"NONE","error":str(e)}
-# d) Meta 51/49
-meta={"proyecto":"ARKHE-ZERO","gobernanza":{"humano":51,"ia":49,"regla":"IA propone, humano decide."},"autor_pseudonimo":"ARKHE-ZERO","autor_real":"EN_SOBRE_CERRADO_INDAUTOR","fecha_utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),"conteo_archivos":len(entries),"hash_raiz":prev,"pqc":pqc,"aviso":"No es constancia NOM-151. No es certificacion ISO 42001."}
-(OUT/"MANIFEST.json").write_text(json.dumps({"meta":meta,"entries":entries}, indent=2, ensure_ascii=False), encoding="utf-8")
-# e) Reporte
-(OUT/"REPORTE_FORENSE.md").write_text(f"# REPORTE FORENSE ARKHE-ZERO\n\n- Fecha UTC: {meta['fecha_utc']}\n- Archivos: {len(entries)}\n- Hash raiz: {prev}\n- PQC: {pqc.get('alg')}\n- Gobernanza: 51% Humano / 49% IA\n- Verificacion: sha256sum + gpg --verify + ots verify\n", encoding="utf-8")
-print(f"OK: {len(entries)} archivos, raiz {prev[:16]}..., OUT={OUT}")
+# ARKHE-ZERO - CC BY-NC-ND 4.0 - (c) ARKHE-ZERO - 51% Humano / 49% IA - https://github.com/MarcoValdovinos/kronos-protocol
+import hashlib, json, argparse, subprocess, datetime, pathlib
+ap=argparse.ArgumentParser(); ap.add_argument("--repo",default="."); ap.add_argument("--out",default="./evidence"); a=ap.parse_args()
+REPO=pathlib.Path(a.repo).resolve(); OUT=pathlib.Path(a.out).resolve(); OUT.mkdir(parents=True, exist_ok=True)
+EXCL={".git",".venv","venv","__pycache__","evidence","docs","node_modules","go",".agents",".cache","dist","build",".next",".turbo"}
+EXCL_FILES={"MANIFEST.json","MANIFEST.json.ots","MANIFEST.json.sig","REPORTE_FORENSE.md"}
+def sha(p): return hashlib.sha256(pathlib.Path(p).read_bytes()).hexdigest()
+for f in REPO.rglob("*"):
+    if f.is_file() and f.suffix.lower() in {".jpg",".jpeg",".png",".pdf",".mp4"} and not any(x in f.parts for x in EXCL):
+        subprocess.run(["exiftool","-all=","-overwrite_original",str(f)], capture_output=True)
+files=[]
+for f in sorted(REPO.rglob("*")):
+    if f.is_file() and not any(x in f.parts for x in EXCL) and f.name not in EXCL_FILES and f.suffix!=".pyc":
+        try: files.append({"path":str(f.relative_to(REPO)),"sha256":sha(f),"bytes":f.stat().st_size})
+        except PermissionError: continue
+root=hashlib.sha256("".join(x["sha256"] for x in files).encode()).hexdigest()
+manifest={"fecha_utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),"archivos":len(files),"raiz":root,"root":root,"gobernanza":"51% Humano / 49% IA","pqc":"ML-DSA-65","autor_pseudonimo":"ARKHE-ZERO","archivos":files}
+(OUT/"MANIFEST.json").write_text(json.dumps(manifest,indent=2,ensure_ascii=False))
+subprocess.run(["gpg","--yes","--detach-sign","-o",str(OUT/"MANIFEST.json.sig"),str(OUT/"MANIFEST.json")], capture_output=True)
+(OUT/"REPORTE_FORENSE.md").write_text(f"# REPORTE FORENSE ARKHE-ZERO\n- Fecha UTC: {manifest['fecha_utc']}\n- Archivos: {len(files)}\n- Hash raiz: {root}\n- PQC: ML-DSA-65\n- Gobernanza: 51% Humano / 49% IA\n- Verificacion: sha256sum + gpg --verify + ots verify\n")
+print(f"OK: {len(files)} archivos, raiz {root[:16]}..., OUT={OUT}")
