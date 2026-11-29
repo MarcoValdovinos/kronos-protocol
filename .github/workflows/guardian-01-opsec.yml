@@ -5,6 +5,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: gitleaks/gitleaks-action@v2
+        env: {GITLEAKS_CONFIG: .gitleaks.toml}
       - run: |
-          ! grep -R -i -E "google-analytics|facebook\.net|mixpanel|fingerprintjs|tracking\.pixel" --exclude-dir=.git --exclude-dir=.venv --exclude-dir=evidence --exclude='*.pyc' . || exit 1
+          ! grep -R -i -E "google-analytics|facebook\.net|mixpanel|fingerprintjs|tracking\.pixel" --exclude-dir=.git --exclude-dir=.github --exclude-dir=.venv --exclude-dir=evidence --exclude-dir=node_modules --exclude='*.pyc' --exclude='*.png' --binary-files=without-match . || exit 1
           echo "Guardian-01 OK"
