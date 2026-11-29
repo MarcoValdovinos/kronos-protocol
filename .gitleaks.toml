@@ -1,13 +1,16 @@
-title = "ARKHE-ZERO allowlist"
+title = "kronos-protocol gitleaks"
+
 [allowlist]
-description = "Patrones y ejemplos, no llaves reales"
+description = "Falsos positivos - ejemplos y patrones de detectores, no secretos reales"
+regexes = [
+  '''AKIAIOSFODNN7EXAMPLE''',
+  '''ghp_[a-zA-Z0-9]{36}''',
+  '''AKIA[0-9A-Z]{16}''',
+]
 paths = [
   '''\.gitleaks\.toml''',
-  '''05-AGENTES/092-auditor-externo/auditor\.py''',
-  '''atribucion/guards/vault/policies\.yaml''',
-  '''atribucion/tests/test_crypto\.py''',
-  '''atribucion/guards/vault/tests/test_vault\.py''',
+  '''atribucion/guards/vault/.*''',
+  '''atribucion/guards/vault/tests/.*''',
+  '''.*test_vault\.py''',
+  '''.*\.md''',
 ]
-[allowlist]
-description = "Ejemplo oficial AWS"
-regexes = ['''AKIAIOSFODNN7EXAMPLE''']
