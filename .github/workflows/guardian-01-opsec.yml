@@ -1,0 +1,14 @@
+name: Guardian-01-OpSec
+on: [pull_request, push]
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Gitleaks tokens
+        uses: gitleaks/gitleaks-action@v2
+      - name: Anti-tracking
+        run: |
+          ! grep -R -i -E "google-analytics|facebook\.net|mixpanel|fingerprintjs|tracking\.pixel" --exclude-dir=.git --exclude-dir=.venv . || (echo "TRACKER DETECTADO"; exit 1)
+          ! grep -R -E "PRIVATE KEY|ghp_[A-Za-z0-9]{20,}" --exclude-dir=.git . || (echo "SECRETO EXPUESTO"; exit 1)
+          echo "Guardian-01 OK"

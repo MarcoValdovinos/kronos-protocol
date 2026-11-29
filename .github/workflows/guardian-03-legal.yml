@@ -1,0 +1,16 @@
+name: Guardian-03-Legal
+on: [pull_request]
+jobs:
+  header:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          FAIL=0
+          for f in $(git diff --name-only origin/main...HEAD -- '*.py'); do
+            [ -f "$f" ] || continue
+            grep -q "ARKHE-ZERO" "$f" || { echo "SIN SELLO: $f"; FAIL=1; }
+            grep -q "51% Humano" "$f" || { echo "SIN 51/49: $f"; FAIL=1; }
+          done
+          if [ "$FAIL" = "1" ]; then exit 1; fi
+          echo "Guardian-03 OK"
