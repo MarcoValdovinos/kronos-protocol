@@ -1,3 +1,6 @@
+# ARKHE-ZERO - (c) Autor Humano - CC BY-NC-ND 4.0 (contenido) / PolyForm Noncommercial 1.0 (codigo)
+# Gobernanza: 51% Humano / 49% IA - IA propone, humano decide.
+# Evidencia: SHA-256 + ML-DSA-65 + OpenTimestamps. No es constancia NOM-151.
 #!/usr/bin/env python3
 """
 ◯_● ARKHÉ DESCUBRE · Análisis recursivo del propio sistema
