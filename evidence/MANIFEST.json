@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T23:41:35.949058+00:00",
+  "generated": "2026-11-30T01:46:03.351537+00:00",
   "pseudonimo": "ARKHE-ZERO",
   "gobernanza": "51% Humano / 49% IA",
   "files": [
@@ -140,8 +140,8 @@
     },
     {
       "path": ".github/workflows/guardian-03-legal.yml",
-      "sha256": "43fba6f1f1b1f00f201b097e099b900ce8b6f86063a82dc5c5b432640d4e1709",
-      "bytes": 339
+      "sha256": "3fa56aa5618dbb4836f30d9bfd7f427d398854c8c73c6d89406a53bb6a2b2998",
+      "bytes": 408
     },
     {
       "path": ".github/workflows-desactivados/090-arquitecto.yml",
@@ -797,6 +797,11 @@
       "path": "GOVERNANCE.md",
       "sha256": "e12a4846250c8842f13d53d4d89b03f8e6955897efbc74a004b72144451f39db",
       "bytes": 7561
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
     },
     {
       "path": "LICENSE-APACHE",
@@ -5207,6 +5212,11 @@
       "path": "docs/MANIFEST.json.ots",
       "sha256": "9a27492f0049f7cd5ee8bbfb1a82becd3405f254ca1e5b0c8c0970cb98d5c7a1",
       "bytes": 770
+    },
+    {
+      "path": "docs/MANIFEST_PUBLIC.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
     },
     {
       "path": "docs/MANIFIESTO-CIERRE.md",
@@ -15569,6 +15579,21 @@
       "bytes": 5832
     },
     {
+      "path": "guardians/guardian_01_opsec.py",
+      "sha256": "d593b881fa45d0cf68849a500ec053e6640210bc8ff4a3027d0834e32b604f12",
+      "bytes": 72
+    },
+    {
+      "path": "guardians/guardian_02_pqc.py",
+      "sha256": "d593b881fa45d0cf68849a500ec053e6640210bc8ff4a3027d0834e32b604f12",
+      "bytes": 72
+    },
+    {
+      "path": "guardians/guardian_03_legal.py",
+      "sha256": "d593b881fa45d0cf68849a500ec053e6640210bc8ff4a3027d0834e32b604f12",
+      "bytes": 72
+    },
+    {
       "path": "guards/README.md",
       "sha256": "a5ecf1bad75bd2adc10af6f45e96ac352f37cd12c0a300eff7c9e461dce64217",
       "bytes": 2297
@@ -16172,6 +16197,16 @@
       "path": "legado/manifiesto/styles.css",
       "sha256": "cab6abca48af1258ce399f54ce146feb1b92d130420346a44c8189842c419f9c",
       "bytes": 10781
+    },
+    {
+      "path": "legal/INDAUTOR_Guide.md",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "legal/NDA_Template.md",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
     },
     {
       "path": "legal/README.md",
@@ -19619,6 +19654,11 @@
       "bytes": 1848
     },
     {
+      "path": "src/core/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
       "path": "src/core/arkhe.js",
       "sha256": "f6a7e7276059266576b1aa9112caa1a3e0cc5f19698ae453ee20d8ad513625be",
       "bytes": 2007
@@ -19642,6 +19682,11 @@
       "path": "src/core/sello.js",
       "sha256": "4be3c78d017dbdd4fcec6094d884bd374f08b9b81176b7fcbc84ba52ab47c500",
       "bytes": 2279
+    },
+    {
+      "path": "src/crypto/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
     },
     {
       "path": "src/kronos/__init__.py",
@@ -20034,6 +20079,11 @@
       "bytes": 4524
     },
     {
+      "path": "tests/test_crypto.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
       "path": "tests/test_guard.py",
       "sha256": "5a4474549262b97e11212ced715a879ad33baa730a93e7ce29ce82beb4f8d921",
       "bytes": 4498
@@ -20047,6 +20097,11 @@
       "path": "tests/test_keyfile.py",
       "sha256": "75ea325e4afa9ac05115eb46e767fe0bd43407f10f9da52dc9382e6266a05aa4",
       "bytes": 3597
+    },
+    {
+      "path": "tests/test_orchestrator.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
     },
     {
       "path": "tests/test_signatures.py",
