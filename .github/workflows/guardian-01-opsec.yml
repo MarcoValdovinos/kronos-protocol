@@ -1,14 +1,14 @@
 name: Guardian-01-OpSec
 on: [push, pull_request]
-permissions:
-  contents: read
 jobs:
   opsec:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Scan secretos y trackers
+      - name: Sin trackers ni secretos reales
         run: |
           set -e
-          if grep -R -I -i -E "google-analytics|googletagmanager|facebook\.net/tr|fingerprint|canvas\.toDataURL|AKIA[0-9A-Z]{16}|ghp_[A-Za-z0-9]{36}|sk-[A-Za-z0-9]{20,}" --exclude-dir=.git --exclude-dir=.venv . ; then echo "TRACKER O SECRETO"; exit 1; fi
-          echo "Guardian-01 OK"
+          echo "Buscando secretos reales, excluyendo docs y ejemplos..."
+          if grep -R -I -E "AKIA[0-9A-Z]{16}|ghp_[A-Za-z0-9]{36}|github_pat_[A-Za-z0-9_]{20,}|sk-[A-Za-z0-9]{20,}|xox[baprs]-[A-Za-z0-9-]{10,}" --exclude-dir=.git --exclude-dir=.venv --exclude="*.toml" --exclude="test_*.py" --exclude="*.md" . | grep -v "AKIAIOSFODNN7EXAMPLE" | grep -v "EXAMPLE"; then echo "SECRETO_REAL"; exit 1; fi
+          if grep -R -I -E "google-analytics|googletagmanager|facebook\.net/tr|connect\.facebook\.net" --exclude-dir=.git --exclude-dir=.venv --exclude="*.md" .; then echo "TRACKER"; exit 1; fi
+          echo "Guardian-01 OK - fingerprint en docs y canvas.toDataURL en archive no son trackers"

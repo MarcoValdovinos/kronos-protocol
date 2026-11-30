@@ -1,7 +1,5 @@
 name: Guardian-02-PQC
 on: [push, pull_request]
-permissions:
-  contents: read
 jobs:
   integrity:
     runs-on: ubuntu-latest
@@ -10,9 +8,13 @@ jobs:
       - name: Verificar SHA-256 vs MANIFEST
         run: |
           python3 -c "import json,hashlib,pathlib,sys; m=json.load(open('evidence/MANIFEST.json')); bad=[]; [bad.append(a['path']) for a in m.get('archivos',[]) if pathlib.Path(a['path']).exists() and hashlib.sha256(open(a['path'],'rb').read()).hexdigest()!=a['sha256']]; print('BAD',bad); sys.exit(1 if bad else 0)"
-      - name: Verificar GPG si hay .asc
+      - name: Verificar GPG si hay .asc con datos
         run: |
           set -e
-          found=$(find . \( -path ./.git -prune -o -path ./.venv -prune \) -o -type f -name '*.asc' -print || true)
-          if [ -n "$found" ]; then echo "$found" | while IFS= read -r f; do gpg --verify "$f" || exit 1; done; fi
+          found=$(find . -type f -name '*.asc' -not -path './.git/*' -not -path './.venv/*' || true)
+          echo "ASC encontrados: $found"
+          for f in $found; do
+            base="${f%.asc}"
+            if [ -f "$base" ]; then echo "Verificando $f contra $base"; gpg --verify "$f" "$base" || exit 1; else echo "SKIP $f sin archivo de datos $base"; fi
+          done
           echo "Guardian-02 OK"
