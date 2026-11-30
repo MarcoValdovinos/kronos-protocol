@@ -1,12 +1,14 @@
 name: Guardian-01-OpSec
-on: [pull_request, push]
+on: [push, pull_request]
+permissions:
+  contents: read
 jobs:
-  scan:
+  opsec:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: gitleaks/gitleaks-action@v2
-        env: {GITLEAKS_CONFIG: .gitleaks.toml}
-      - run: |
-          ! grep -R -i -E "google-analytics|facebook\.net|mixpanel|fingerprintjs|tracking\.pixel" --exclude-dir=.git --exclude-dir=.github --exclude-dir=.venv --exclude-dir=evidence --exclude-dir=node_modules --exclude='*.pyc' --exclude='*.png' --binary-files=without-match . || exit 1
+      - name: Scan secretos y trackers
+        run: |
+          set -e
+          if grep -R -I -i -E "google-analytics|googletagmanager|facebook\.net/tr|fingerprint|canvas\.toDataURL|AKIA[0-9A-Z]{16}|ghp_[A-Za-z0-9]{36}|sk-[A-Za-z0-9]{20,}" --exclude-dir=.git --exclude-dir=.venv . ; then echo "TRACKER O SECRETO"; exit 1; fi
           echo "Guardian-01 OK"

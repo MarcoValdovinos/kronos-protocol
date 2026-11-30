@@ -1,13 +1,81 @@
-import pathlib, json, hashlib, subprocess, datetime
-ROOT = pathlib.Path(".").resolve()
-OUT = ROOT / "evidence"; OUT.mkdir(exist_ok=True)
-SKIP = {".git", ".venv", "node_modules", "__pycache__", "evidence"}
-def sh(cmd):
-    return subprocess.run(cmd, shell=True, capture_output=True, text=True, timeout=30)
-manifest = {"generated": datetime.datetime.now(datetime.timezone.utc).isoformat(), "pseudonimo": "ARKHE-ZERO", "gobernanza": "51% Humano / 49% IA", "files": []}
-for p in sorted(ROOT.rglob("*")):
-    if not p.is_file(): continue
-    if any(s in p.parts for s in SKIP): continue
-    manifest["files"].append({"path": str(p.relative_to(ROOT)), "sha256": hashlib.sha256(p.read_bytes()).hexdigest(), "bytes": p.stat().st_size})
-(OUT / "MANIFEST.json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False))
-print(f"OK {len(manifest['files'])} archivos -> evidence/MANIFEST.json")
+#!/usr/bin/env python3
+# ARKHE-ZERO - PolyForm Noncommercial 1.0.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal
+import hashlib, json, os, pathlib, shutil, subprocess, sys, datetime
+from pathlib import Path
+ROOT = Path(".")
+OUT = ROOT / "evidence"
+OUT.mkdir(exist_ok=True)
+WORK = ROOT / ".tmp" / "ork"
+WORK.mkdir(parents=True, exist_ok=True)
+def run_list(cmd):
+    r = subprocess.run(cmd, capture_output=True, text=True)
+    return r.returncode, r.stdout + r.stderr
+def sha256(p: Path):
+    h = hashlib.sha256()
+    with open(p, "rb") as f:
+        for c in iter(lambda: f.read(8192), b""):
+            h.update(c)
+    return h.hexdigest()
+def check(t): return shutil.which(t) is not None
+def gpg_sign_verify(p: Path, key_id: str):
+    code, out = run_list(["gpg", "--batch", "--yes", "--pinentry-mode", "loopback", "--local-user", key_id, "--detach-sign", "-a", "-o", str(p) + ".asc", str(p)])
+    if code != 0: return f"FAIL_FIRMA: {out[:300]}"
+    code2, out2 = run_list(["gpg", "--batch", "--verify", str(p) + ".asc", str(p)])
+    if code2 != 0: return f"FAIL_VERIFICA: {out2[:300]}"
+    return "OK_VERIFICADA"
+def encrypt_hybrid(data: bytes, out_path: Path):
+    try:
+        import oqs
+        kem = oqs.KeyEncapsulation("ML-KEM-768")
+        pk = kem.generate_keypair()
+        ct, ss = kem.encap_secret(pk)
+        salt = os.urandom(16)
+        key = hashlib.sha256(ss + salt + b"ARKHE-ZERO").digest()
+        nonce = os.urandom(12)
+        from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+        ctext = AESGCM(key).encrypt(nonce, data, None)
+        payload = {"modo": "ML-KEM-768 + AES-256-GCM", "ct_hex": ct.hex(), "pk_hex": pk.hex(), "salt_hex": salt.hex(), "nonce_hex": nonce.hex(), "cifrado_hex": ctext.hex()}
+        out_path.write_text(json.dumps(payload, indent=2))
+        kem.free()
+        return {"modo": "ML-KEM-768 + AES-256-GCM", "archivo": str(out_path)}
+    except Exception as e:
+        pw = os.environ.get("ARKHE_PASSPHRASE", "")
+        if not pw: return {"modo": "[NO POST-CUANTICO]", "error": "Sin liboqs y sin ARKHE_PASSPHRASE. Instalar: pkg install python liboqs ; pip install liboqs-python cryptography"}
+        salt = os.urandom(16)
+        key = hashlib.pbkdf2_hmac("sha256", pw.encode(), salt, 200000, dklen=32)
+        nonce = os.urandom(12)
+        try:
+            from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+            ctext = AESGCM(key).encrypt(nonce, data, None)
+        except ImportError as e2: return {"modo": "[NO POST-CUANTICO]", "error": str(e2)}
+        payload = {"modo": "[NO POST-CUANTICO] PBKDF2 + AES-256-GCM - TEMPORAL", "salt_hex": salt.hex(), "nonce_hex": nonce.hex(), "cifrado_hex": ctext.hex()}
+        out_path.write_text(json.dumps(payload, indent=2))
+        return {"modo": "[NO POST-CUANTICO] PBKDF2 + AES-256-GCM", "archivo": str(out_path)}
+def main():
+    if len(sys.argv) < 2:
+        print("Uso: python3 arkhe_orquestador.py <archivo> [GPG_KEY_ID]"); sys.exit(2)
+    target = Path(sys.argv[1])
+    key_id = sys.argv[2] if len(sys.argv) > 2 else os.environ.get("ARKHE_GPG_KEY", "")
+    if not target.exists(): print(f"NO_EXISTE {target}"); sys.exit(2)
+    tools = {"exiftool": check("exiftool"), "gpg": check("gpg"), "ots": check("ots"), "openssl": check("openssl")}
+    print(f"TOOLS: {tools}")
+    copia = WORK / (target.name + ".limpio")
+    shutil.copy2(target, copia)
+    if tools["exiftool"]:
+        code, out = run_list(["exiftool", "-all=", "-overwrite_original", str(copia)])
+        if code != 0 or not copia.exists(): print(f"FAIL_EXIFTOOL {out[:300]}")
+        else: print(f"EXIFTOOL_OK copia={copia}")
+    else: print(f"[SIN EXIFTOOL] Copia sin limpiar: {copia}")
+    h_orig = sha256(target); h_limpio = sha256(copia)
+    gpg_orig = gpg_sign_verify(target, key_id) if (tools["gpg"] and key_id) else "SIN_GPG_O_SIN_KEY_ID"
+    gpg_limpio = gpg_sign_verify(copia, key_id) if (tools["gpg"] and key_id) else "SIN_GPG_O_SIN_KEY_ID"
+    enc = encrypt_hybrid(copia.read_bytes(), OUT / (target.name + ".pqc.json"))
+    salt = os.urandom(16).hex()
+    identidad_hash = hashlib.sha256(("ARKHE-ZERO" + salt).encode()).hexdigest()
+    manifest = {"seudonimo": "ARKHE-ZERO", "gobernanza": "[PROPUESTA] 51% Humano / 49% IA - gobernanza algoritmica, no coautoria legal", "licencia_codigo": "PolyForm Noncommercial 1.0.0 [BORRADOR]", "licencia_docs": "CC BY-NC-ND 4.0", "fecha_utc": datetime.datetime.now(datetime.timezone.utc).isoformat(), "tools": tools, "archivo_original": str(target), "sha256_original": h_orig, "sha256_limpio": h_limpio, "gpg_original": gpg_orig, "gpg_limpio": gpg_limpio, "pqc": enc, "trazabilidad": {"prompts": ["[LLENAR]"], "iteraciones": 0, "decisiones_humanas": ["[LLENAR] que se acepto / rechazo / por que"]}, "identidad_publica": {"tipo": "hash_con_salt", "hash": identidad_hash, "salt": salt, "nota": "Version completa cifrada solo para tramite legal, no en GitHub"}}
+    (OUT / "MANIFEST.json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False))
+    md = f"# Reporte Forense ARKHE-ZERO\n\n- Fecha UTC: {manifest['fecha_utc']}\n- Archivo: {target}\n- SHA256 original: {h_orig}\n- SHA256 limpio: {h_limpio}\n- GPG original: {gpg_orig}\n- GPG limpio: {gpg_limpio}\n- PQC: {enc.get('modo')}\n- Gobernanza: [PROPUESTA] 51% Humano / 49% IA\n- Limite: OpenTimestamps es indicio, NO constancia NOM-151\n"
+    (OUT / "REPORTE_FORENSE.md").write_text(md)
+    print(f"OK -> evidence/MANIFEST.json evidence/REPORTE_FORENSE.md")
+if __name__ == "__main__":
+    main()
