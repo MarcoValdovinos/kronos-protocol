@@ -8,7 +8,7 @@ OUT.mkdir(exist_ok=True)
 WORK = ROOT / ".tmp" / "ork"
 WORK.mkdir(parents=True, exist_ok=True)
 def run_list(cmd):
-    r = subprocess.run(cmd, capture_output=True, text=True)
+    r = subprocess.run(cmd, capture_output=True, text=True, timeout=30)
     return r.returncode, r.stdout + r.stderr
 def sha256(p: Path):
     h = hashlib.sha256()
@@ -18,7 +18,13 @@ def sha256(p: Path):
     return h.hexdigest()
 def check(t): return shutil.which(t) is not None
 def gpg_sign_verify(p: Path, key_id: str):
-    code, out = run_list(["gpg", "--batch", "--yes", "--pinentry-mode", "loopback", "--local-user", key_id, "--detach-sign", "-a", "-o", str(p) + ".asc", str(p)])
+    import os as _os
+    _env = dict(_os.environ)
+    _pw = _os.environ.get("ARKHE_GPG_PASSPHRASE", "")
+    _cmd = ["gpg", "--batch", "--yes", "--pinentry-mode", "loopback"]
+    _cmd += ["--passphrase", _pw] if _pw else []
+    _cmd += ["--local-user", key_id, "--detach-sign", "-a", "-o", str(p) + ".asc", str(p)]
+    code, out = run_list(_cmd)
     if code != 0: return f"FAIL_FIRMA: {out[:300]}"
     code2, out2 = run_list(["gpg", "--batch", "--verify", str(p) + ".asc", str(p)])
     if code2 != 0: return f"FAIL_VERIFICA: {out2[:300]}"
@@ -61,10 +67,12 @@ def main():
     print(f"TOOLS: {tools}")
     copia = WORK / (target.name + ".limpio")
     shutil.copy2(target, copia)
-    if tools["exiftool"]:
+    if tools["exiftool"] and target.suffix.lower() in {".jpg", ".jpeg", ".png", ".webp", ".tif", ".tiff"}:
         code, out = run_list(["exiftool", "-all=", "-overwrite_original", str(copia)])
         if code != 0 or not copia.exists(): print(f"FAIL_EXIFTOOL {out[:300]}")
         else: print(f"EXIFTOOL_OK copia={copia}")
+    elif target.suffix.lower() not in {".jpg", ".jpeg", ".png", ".webp", ".tif", ".tiff"}:
+        print(f"[SKIP_EXIFTOOL] No es imagen: {target}")
     else: print(f"[SIN EXIFTOOL] Copia sin limpiar: {copia}")
     h_orig = sha256(target); h_limpio = sha256(copia)
     gpg_orig = gpg_sign_verify(target, key_id) if (tools["gpg"] and key_id) else "SIN_GPG_O_SIN_KEY_ID"
