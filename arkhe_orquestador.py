@@ -33,6 +33,7 @@ def gpg_sign_verify(p: Path, key_id: str):
     if code2 != 0: return f"FAIL_VERIFICA: {out2[:300]}"
     return "OK_VERIFICADA"
 def encrypt_hybrid(data: bytes, out_path: Path):
+    # Intento 1: liboqs-python si existe
     try:
         import oqs
         kem = oqs.KeyEncapsulation("ML-KEM-768")
@@ -41,26 +42,41 @@ def encrypt_hybrid(data: bytes, out_path: Path):
         salt = os.urandom(16)
         key = hashlib.sha256(ss + salt + b"ARKHE-ZERO").digest()
         nonce = os.urandom(12)
-        from cryptography.hazmat.primitives.ciphers.aead import AESGCM
-        ctext = AESGCM(key).encrypt(nonce, data, None)
-        payload = {"modo": "ML-KEM-768 + AES-256-GCM", "ct_hex": ct.hex(), "pk_hex": pk.hex(), "salt_hex": salt.hex(), "nonce_hex": nonce.hex(), "cifrado_hex": ctext.hex()}
-        out_path.write_text(json.dumps(payload, indent=2))
-        kem.free()
-        return {"modo": "ML-KEM-768 + AES-256-GCM", "archivo": str(out_path)}
-    except Exception as e:
-        pw = os.environ.get("ARKHE_PASSPHRASE", "")
-        if not pw: return {"modo": "[NO POST-CUANTICO]", "error": "Sin liboqs y sin ARKHE_PASSPHRASE. Instalar: pkg install python liboqs ; pip install liboqs-python cryptography"}
-        salt = os.urandom(16)
-        key = hashlib.pbkdf2_hmac("sha256", pw.encode(), salt, 200000, dklen=32)
-        nonce = os.urandom(12)
+        ctext = None
         try:
             from cryptography.hazmat.primitives.ciphers.aead import AESGCM
             ctext = AESGCM(key).encrypt(nonce, data, None)
-        except ImportError as e2: return {"modo": "[NO POST-CUANTICO]", "error": str(e2)}
-        payload = {"modo": "[NO POST-CUANTICO] PBKDF2 + AES-256-GCM - TEMPORAL", "salt_hex": salt.hex(), "nonce_hex": nonce.hex(), "cifrado_hex": ctext.hex()}
-        out_path.write_text(json.dumps(payload, indent=2))
-        return {"modo": "[NO POST-CUANTICO] PBKDF2 + AES-256-GCM", "archivo": str(out_path)}
+        except ImportError:
+            from Cryptodome.Cipher import AES as _AES
+            _c = _AES.new(key, _AES.MODE_GCM, nonce=nonce)
+            _ct, _tag = _c.encrypt_and_digest(data)
+            ctext = _ct + _tag
+        payload = {"modo": "ML-KEM-768 + AES-256-GCM", "ct_hex": ct.hex(), "pk_hex": pk.hex(), "salt_hex": salt.hex(), "nonce_hex": nonce.hex(), "cifrado_hex": ctext.hex()}
+        out_path.write_text(__import__("json").dumps(payload, indent=2))
+        kem.free()
+        return {"modo": "ML-KEM-768 + AES-256-GCM", "archivo": str(out_path)}
+    except Exception as e:
+        pass
+    # Fallback: PBKDF2 + AES-GCM, marcado [NO POST-CUANTICO]
+    pw = os.environ.get("ARKHE_PASSPHRASE", "")
+    if not pw:
+        return {"modo": "[NO POST-CUANTICO]", "error": "Sin liboqs y sin ARKHE_PASSPHRASE en env. Poner ARKHE_PASSPHRASE en misma linea que el comando."}
+    salt = os.urandom(16)
+    key = hashlib.pbkdf2_hmac("sha256", pw.encode(), salt, 200000, dklen=32)
+    nonce = os.urandom(12)
+    try:
+        from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+        ctext = AESGCM(key).encrypt(nonce, data, None)
+    except ImportError:
+        from Cryptodome.Cipher import AES as _AES2
+        _c2 = _AES2.new(key, _AES2.MODE_GCM, nonce=nonce)
+        _ct2, _tag2 = _c2.encrypt_and_digest(data)
+        ctext = _ct2 + _tag2
+    payload = {"modo": "[NO POST-CUANTICO] PBKDF2 + AES-256-GCM - TEMPORAL", "salt_hex": salt.hex(), "nonce_hex": nonce.hex(), "cifrado_hex": ctext.hex()}
+    out_path.write_text(__import__("json").dumps(payload, indent=2))
+    return {"modo": "[NO POST-CUANTICO] PBKDF2 + AES-256-GCM", "archivo": str(out_path)}
 def main():
+
     if len(sys.argv) < 2:
         print("Uso: python3 arkhe_orquestador.py <archivo> [GPG_KEY_ID]"); sys.exit(2)
     target = Path(sys.argv[1])

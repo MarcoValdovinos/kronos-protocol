@@ -3,7 +3,7 @@
   "gobernanza": "[PROPUESTA] 51% Humano / 49% IA - gobernanza algoritmica, no coautoria legal",
   "licencia_codigo": "PolyForm Noncommercial 1.0.0 [BORRADOR]",
   "licencia_docs": "CC BY-NC-ND 4.0",
-  "fecha_utc": "2026-11-30T05:25:23.626799+00:00",
+  "fecha_utc": "2026-11-30T05:31:01.290244+00:00",
   "tools": {
     "exiftool": true,
     "gpg": true,
@@ -30,8 +30,8 @@
   },
   "identidad_publica": {
     "tipo": "hash_con_salt",
-    "hash": "f79db31ca0066e15dedf6dde8fec288bae38002f1f18226a699fcfb507459af2",
-    "salt": "78f0507ddd4aab5f8a8476f3f4d1a53f",
+    "hash": "6a52322dbd4caf9f380afa655999dee2531e9a20260a9fd5b08802ccd4d52e19",
+    "salt": "7cb8fa0512e371524ae5217d2fa80506",
     "nota": "Version completa cifrada solo para tramite legal, no en GitHub"
   }
 }
