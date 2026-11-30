@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 # SISTEMA KRONOS 360 — KÓDICE — FDV
 
 **Protocolo de Certificación Forense con TimeLock ISO 8601**

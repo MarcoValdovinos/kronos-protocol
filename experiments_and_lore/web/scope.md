@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 # Bug Bounty Scope
 
 **Última actualización:** 2026-10-06

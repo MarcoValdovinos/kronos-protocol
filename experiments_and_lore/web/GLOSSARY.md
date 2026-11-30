@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 # 📖 GLOSARIO · Terminología ARKHÉ
 
 > Cada término tiene una raíz verificable: náhuatl clásico,

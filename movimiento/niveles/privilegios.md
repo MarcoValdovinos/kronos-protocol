@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 # 📊 Privilegios por Nivel
 
 | Privilegio              | N0  | N1  | N2  | N3  | N4  | N5  | N6  |

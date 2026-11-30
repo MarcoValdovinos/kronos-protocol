@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 # LÍNEA DE TIEMPO FORENSE - KRONOS V18
 
 05-09-2026 06:22 - Creación web/basic|pro|premium

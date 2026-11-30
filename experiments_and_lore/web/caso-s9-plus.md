@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 # Caso: ECC y TMO crónicos en Samsung S9+ (SM-G9650)
 
 **Dispositivo:** SM-G9650 (Galaxy S9+, Snapdragon 845, almacenamiento UFS)

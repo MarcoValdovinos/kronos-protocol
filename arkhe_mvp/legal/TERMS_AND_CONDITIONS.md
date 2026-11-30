@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 # TÉRMINOS Y CONDICIONES DE USO DE LA PLATAFORMA Y API KRONOS PROTOCOL
 
 **PROPIEDAD DE MARCO ANTONIO ROJAS VALDOVINOS** (Registro Safe Creative No. 2608096674952)

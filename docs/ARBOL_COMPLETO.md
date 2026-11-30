@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 # 🌳 ÁRBOL COMPLETO DEL REPOSITORIO - ARKHÉ ZERO
 
 > **Instrucciones:** Haz clic en cualquier carpeta o archivo para abrirlo directamente en GitHub.

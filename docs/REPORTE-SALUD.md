@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 # 💚 REPORTE DE SALUD · ARKHÉ ZERO
 
 > Este reporte se actualiza SOLO con métricas medidas.

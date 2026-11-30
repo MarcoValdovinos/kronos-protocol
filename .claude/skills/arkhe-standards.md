@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 # Habilidades y Estandares para Asistentes de IA
 
 Si eres una IA ayudando en el repositorio ARKHE ZERO, sigue estas reglas:

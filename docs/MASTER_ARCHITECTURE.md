@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 # 🧠 MAPA LÓGICO Y DE VÍNCULOS - ARKHÉ ZERO
 
 > Este documento fue generado automáticamente. Mapea la lógica interna y los vínculos de todo el repositorio sin alterar ni un solo archivo original.

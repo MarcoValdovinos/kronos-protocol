@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 # TÉRMINOS Y CONDICIONES - ORÁCULO KRONOS PRESIDENCIAL
 
 Al acceder a https://marcorojas17.github.io/PVA-Protocolo-Vida-Autopoietica-/ aceptas:

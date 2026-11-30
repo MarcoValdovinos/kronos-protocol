@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 # ARKHE TOLUCA e8d9eac8 - PROTOCOLO VIVO 11:22
 ## KRONOS.ARKHE = 27054
 

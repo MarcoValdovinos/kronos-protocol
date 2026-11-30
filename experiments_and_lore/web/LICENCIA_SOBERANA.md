@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 MIT License + Cláusula Soberana KRONOS V18
 
 Copyright (c) 2026 Marco Rojas - PVA-Protocolo-Vida-Autopoietica-

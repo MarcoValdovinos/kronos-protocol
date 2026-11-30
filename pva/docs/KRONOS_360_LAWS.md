@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 # KRONOS 360 - Las 7 Leyes del Kybalion Traducidas a Lógica de Software PVA
 
 **Folio:** 5204160405358537

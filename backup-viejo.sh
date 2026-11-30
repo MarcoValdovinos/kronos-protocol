@@ -1,3 +1,4 @@
+# ARKHE-ZERO - PolyForm Noncommercial 1.0.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal
 #!/bin/bash
 G='\033[0;32m'; Y='\033[0;33m'; N='\033[0m'
 D=/root/kronos-protocol/backups

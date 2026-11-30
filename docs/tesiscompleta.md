@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 # KRONOS PROTOCOL · TESIS FUNDACIONAL COMPLETA
 
 ## Infraestructura Criptográfica Local-First para la Verificación de Existencia Humano-IA

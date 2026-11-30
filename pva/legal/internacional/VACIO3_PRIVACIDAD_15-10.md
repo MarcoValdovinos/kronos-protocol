@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 # VACÍO 3 - PRIVACIDAD GDPR + CCPA + LFPDPPP
 
 - 0 cookies, 0 fingerprint, 0 analytics

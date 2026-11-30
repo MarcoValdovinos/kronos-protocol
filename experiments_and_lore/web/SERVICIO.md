@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 # 🔐 ARKHE ZERO - Certificación Anti-IA + Sello Bitcoin
 **Toluca | Protocolo e8d9eac8 | PVA 800b02b6**
 

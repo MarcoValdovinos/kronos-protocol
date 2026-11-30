@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 # KRONOS · CONTEXTO EXTENDIDO
 
 Documento complementario al prompt v3.7. Solo pegar cuando se

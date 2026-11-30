@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 <!-- ═══════════════════════════════════════════════════════════════════════════ -->
 <!--   ▓▒░ PARTNERSHIPS · GESTORÍAS · ARKHÉ ZERO · ◯_● · 51/49/100 ░▒▓      -->
 <!--   NODO: YHDRYH-92CE · GENESIS: K28-M05-MN01-YHDRYH-92CE                  -->

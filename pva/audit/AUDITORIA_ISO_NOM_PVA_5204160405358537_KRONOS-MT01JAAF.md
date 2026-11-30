@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 # AUDITORIA ISO NOM PVA MT01JAAF 100/10
 
 Folio Maestro: 5204160405358537

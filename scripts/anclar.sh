@@ -1,3 +1,4 @@
+# ARKHE-ZERO - PolyForm Noncommercial 1.0.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal
 #!/data/data/com.termux/files/usr/bin/bash
 # anclar.sh — Ancla hashes SHA-256 de todos los .md de docs/ a crypto/anclajes.log
 

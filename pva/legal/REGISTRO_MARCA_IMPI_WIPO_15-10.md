@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 # VACÍO 9 - REGISTRO MARCA KRONOS V18 - PLAN PRESIDENCIAL
 
 - Marca: PVA KRONOS V18 + Logo Águila Presidencial estilizado (no oficial)

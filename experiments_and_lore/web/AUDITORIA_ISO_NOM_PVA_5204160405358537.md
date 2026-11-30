@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 # AUDITORÍA DE CUMPLIMIENTO - PVA PROTOCOLO DE VIDA AUTOPOIÉTICA
 
 _Normas:_ ISO/IEC 27001:2022 / ISO 9001:2015 / NOM-151-SCFI-2016 / NOM-024-SCFI-2013

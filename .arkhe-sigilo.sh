@@ -1,3 +1,4 @@
+# ARKHE-ZERO - PolyForm Noncommercial 1.0.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal
 #!/bin/bash
 FILE=$1
 HASH=$(sha256sum $FILE 2>/dev/null | cut -d' ' -f1)

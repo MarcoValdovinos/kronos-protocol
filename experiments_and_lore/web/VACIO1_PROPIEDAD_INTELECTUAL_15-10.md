@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 # VACÍO 1 - SOLUCIÓN 15/10 INTERNACIONAL
 
 - Licencia: MIT + Apache 2.0 + Cláusula KRONOS de soberanía

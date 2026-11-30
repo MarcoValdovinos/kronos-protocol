@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 ---
 name: documentation-standards
 description: Standards and guidelines for organizing, structuring, and maintaining documentation in the ARKHE ZERO repository

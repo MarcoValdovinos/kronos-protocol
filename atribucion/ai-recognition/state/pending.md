@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 # Deuda pendiente
 
 **Lista viva de lo que falta. Marcar 🔴 cuando se cierre.**

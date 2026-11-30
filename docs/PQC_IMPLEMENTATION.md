@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 # Especificación de Criptografía Post-Cuántica (PQC) - KRONOS
 
 Este documento detalla la implementación de criptografía resistente a ataques de computación cuántica en el ecosistema ARKHE ZERO.

@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 # KRONOS PROTOCOL · Los 6 Principios Ejecutables
 
 > Los 6 principios del manifiesto Kronos, traducidos a reglas

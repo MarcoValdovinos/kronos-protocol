@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 # AVISO LEGAL - PVA PROTOCOLO VIDA AUTOPOIÉTICA KRONOS V18
 
 **Titular:** Marco Rojas (corojas17)

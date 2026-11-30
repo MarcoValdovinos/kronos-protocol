@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 # ◯_● INVENTARIO ARKHÉ ZERO
 
 **Tamaño Total:** 35.87 MB

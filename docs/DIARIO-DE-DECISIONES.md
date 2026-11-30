@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 # 📖 DIARIO DE DECISIONES · ARKHÉ ZERO
 
 > Este archivo NO lo puede escribir ninguna IA.

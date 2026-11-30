@@ -1,3 +1,4 @@
+# ARKHE-ZERO - PolyForm Noncommercial 1.0.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal
 #!/data/data/com.termux/files/usr/bin/bash
 # audit_php.sh · AUDITORÍA DE SEGURIDAD PHP · Nodo YHDRYH-92CE
 # Verifica el blindaje de PHP y genera un manifiesto firmado.

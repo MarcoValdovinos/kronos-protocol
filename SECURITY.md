@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 ```
 ╔══════════════════════════════════════════════════════════════════════╗
 ║  ○_●  P O L Í T I C A   D E   S E G U R I D A D                     ║

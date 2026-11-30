@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 # PVA API Docs - Protocolo Vida Autopoietica
 
 **Base URL:** `https://api.kronos-legado.digital/v1`

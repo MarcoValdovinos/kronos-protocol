@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 # 🌐 ARKHÉ ZERO: The Global Trust Layer
 
 **ARKHÉ ZERO** no es solo un protocolo aislado; está diseñado arquitectónicamente para ser la **Capa de Confianza (Trust Layer)** de la economía de agentes autónomos. 

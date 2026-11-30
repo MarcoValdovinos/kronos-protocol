@@ -1,3 +1,4 @@
+# ARKHE-ZERO - PolyForm Noncommercial 1.0.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal
 #!/bin/bash
 # ◯_● ARKHÉ ZERO · start-services v2 · NODO YHDRYH-92CE
 # Arranca: web (8080) · api_ia (5001) · api_scan · agentes clave

@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 ````markdown
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
 <!-- KRONOS PROTOCOL · CODE_OF_CONDUCT.md · v1.0 · 18 sept 2026            -->

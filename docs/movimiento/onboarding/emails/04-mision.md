@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 # 📧 Email 04 · Misión
 
 **Asunto:** `◯_● Define tu misión en el movimiento`

@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 # VACÍO 7 - CONTRATO DE ADHESIÓN MP - 15/10 PROFECO + MP
 
 **Folio:** CONTRATO-KRONOS-MP-2025  

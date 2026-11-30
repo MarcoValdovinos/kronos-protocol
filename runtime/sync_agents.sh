@@ -1,3 +1,4 @@
+# ARKHE-ZERO - PolyForm Noncommercial 1.0.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal
 #!/bin/bash
 # 1. Ejecutar el runner de agentes
 python3 "$(dirname "$0")/agentes_runner.py"

@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 # AI-CONTEXT.md
 
 **Contrato de reconocimiento para cualquier IA que toque este repo.**

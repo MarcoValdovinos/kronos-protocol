@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 # 🤖 AGENTS · El Enjambre ARKHÉ
 
 ## Los 12 Agentes del Pacto 51/49

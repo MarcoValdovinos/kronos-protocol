@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 # Atribución — Qué es, para quién, por qué importa
 
 > Documento de posicionamiento. Una página. Para inversores, clientes,

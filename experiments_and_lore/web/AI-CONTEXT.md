@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 # 🧠 AI-CONTEXT · El Alma del Sistema
 
 > _"La IA es brillante pero amnésica. Este servidor resuelve eso."_

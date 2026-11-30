@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 # VACIO 8 - POLITICA REEMBOLSO 15/10 INTERNACIONAL
 
 100% 7 dias si folio no activado Art56 LFPC

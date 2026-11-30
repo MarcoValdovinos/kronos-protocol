@@ -1,3 +1,4 @@
+# ARKHE-ZERO - PolyForm Noncommercial 1.0.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal
 #!/data/data/com.termux/files/usr/bin/bash
 # vigilancia.sh · AGENTE OBSERVER-49 · Nodo YHDRYH-92CE
 cd ~/kronos-protocol/arkhe_gps

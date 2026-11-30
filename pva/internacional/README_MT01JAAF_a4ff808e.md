@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 # EXPANSION INTERNACIONAL MT01JAAF SHA a4ff808e 100/10
 
 Folio Maestro: 5204160405358537

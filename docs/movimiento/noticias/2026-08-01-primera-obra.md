@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 # 📰 Primera Obra Firmada · 1 de agosto de 2026
 
 **Toluca, México** — Hoy se firmó la primera obra oficial del sistema

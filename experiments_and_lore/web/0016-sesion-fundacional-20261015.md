@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 # ADR-0016 · Sesión Fundacional 2026-10-15
 
 - **Estado**: Aceptado

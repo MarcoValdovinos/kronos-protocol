@@ -1,3 +1,4 @@
+# ARKHE-ZERO - PolyForm Noncommercial 1.0.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal
 #!/data/data/com.termux/files/usr/bin/bash
 # check_php_swarm.sh · Verifica PHP y lo integra al Enjambre (Blindado para Cron)
 PHP_INI="/data/data/com.termux/files/usr/etc/php.ini"

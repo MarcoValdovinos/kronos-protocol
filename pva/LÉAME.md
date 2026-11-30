@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 # PVA - Protocolo Vida Autopoietica - KRONOS 360 100/10 MT01JAAF
 
 Folio Maestro: 5204160405358537

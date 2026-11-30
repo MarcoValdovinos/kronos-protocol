@@ -1,3 +1,4 @@
+<!-- ARKHE-ZERO - CC BY-NC-ND 4.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal -->
 # VACÍO 2 - FOLIOS NO SON VALOR FINANCIERO - 15/10
 
 Normativa aplicada: FinCEN USA + MiCA EU + CONDUSEF + Banxico Fintech Law

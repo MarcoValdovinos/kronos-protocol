@@ -1,3 +1,4 @@
+# ARKHE-ZERO - PolyForm Noncommercial 1.0.0 - 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal
 #!/bin/bash
 # ARKHÉ ZERO · AUTO-BACKUP · NODO YHDRYH-92CE · SCDR-001
 MODE="${1:-daily}"
