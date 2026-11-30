@@ -3,7 +3,7 @@
   "gobernanza": "[PROPUESTA] 51% Humano / 49% IA - gobernanza algoritmica, no coautoria legal",
   "licencia_codigo": "PolyForm Noncommercial 1.0.0 [BORRADOR]",
   "licencia_docs": "CC BY-NC-ND 4.0",
-  "fecha_utc": "2026-11-30T05:31:01.290244+00:00",
+  "fecha_utc": "2026-11-30T05:35:41.979479+00:00",
   "tools": {
     "exiftool": true,
     "gpg": true,
@@ -16,8 +16,8 @@
   "gpg_original": "SKIP_GPG_POR_ENV",
   "gpg_limpio": "SKIP_GPG_POR_ENV",
   "pqc": {
-    "modo": "[NO POST-CUANTICO]",
-    "error": "Sin liboqs y sin ARKHE_PASSPHRASE. Instalar: pkg install python liboqs ; pip install liboqs-python cryptography"
+    "modo": "ML-KEM-768 + AES-256-GCM",
+    "archivo": "evidence/README.md.pqc.json"
   },
   "trazabilidad": {
     "prompts": [
@@ -30,8 +30,8 @@
   },
   "identidad_publica": {
     "tipo": "hash_con_salt",
-    "hash": "6a52322dbd4caf9f380afa655999dee2531e9a20260a9fd5b08802ccd4d52e19",
-    "salt": "7cb8fa0512e371524ae5217d2fa80506",
+    "hash": "b36c9eb34264f78b3be158a324240acba908eac32cc9486897257a262b3f89c6",
+    "salt": "f45d3de48ada191a0b2e3ba1c38aa74a",
     "nota": "Version completa cifrada solo para tramite legal, no en GitHub"
   }
 }

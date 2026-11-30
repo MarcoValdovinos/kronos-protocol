@@ -16,3 +16,9 @@
 ## Verificar
 - evidence/MANIFEST.json
 - ots verify evidence/MANIFEST.json.ots
+
+## Regla Termux 2026-11-30
+- Orquestador SIEMPRE con Python del sistema: /data/data/com.termux/files/usr/bin/python3
+- Nunca con .venv, .venv no ve liboqs-python ni cryptography
+- Passphrase en misma linea: ARKHE_PASSPHRASE='...' ARKHE_SKIP_GPG=1 python3 arkhe_orquestador.py README.md
+- OTS VERIFY:1 = Pending, no error. Hacer ots upgrade en horas.
