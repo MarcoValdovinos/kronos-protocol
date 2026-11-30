@@ -22,3 +22,8 @@
 - Nunca con .venv, .venv no ve liboqs-python ni cryptography
 - Passphrase en misma linea: ARKHE_PASSPHRASE='...' ARKHE_SKIP_GPG=1 python3 arkhe_orquestador.py README.md
 - OTS VERIFY:1 = Pending, no error. Hacer ots upgrade en horas.
+
+## Regla Git 2026-11-30
+- git config commit.gpgsign false en este repo
+- Siempre: git commit --no-gpg-sign -m "..."
+- GPG de commits esta roto por Bad passphrase, no usar hasta arreglar llave.
