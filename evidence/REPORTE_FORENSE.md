@@ -1,7 +1,11 @@
-# REPORTE FORENSE ARKHE-ZERO
-- Fecha UTC: 2026-11-29T23:00:43.025410+00:00
-- Archivos: 3240
-- Hash raiz: 174b032398f7d378926e5e62d0e1a3a4545eb01c1f1bbd911a2248ca1a4107db
-- PQC: ML-DSA-65
-- Gobernanza: 51% Humano / 49% IA
-- Verificacion: sha256sum + gpg --verify + ots verify
+# Reporte Forense ARKHE-ZERO
+
+- Fecha UTC: 2026-11-30T05:25:23.626799+00:00
+- Archivo: README.md
+- SHA256 original: 5a35afce6afdb75b200ce9874a670b67564ee8e6058dadfab7588600a94413fa
+- SHA256 limpio: 5a35afce6afdb75b200ce9874a670b67564ee8e6058dadfab7588600a94413fa
+- GPG original: SKIP_GPG_POR_ENV
+- GPG limpio: SKIP_GPG_POR_ENV
+- PQC: [NO POST-CUANTICO]
+- Gobernanza: [PROPUESTA] 51% Humano / 49% IA
+- Limite: OpenTimestamps es indicio, NO constancia NOM-151

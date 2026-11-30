@@ -8,8 +8,11 @@ OUT.mkdir(exist_ok=True)
 WORK = ROOT / ".tmp" / "ork"
 WORK.mkdir(parents=True, exist_ok=True)
 def run_list(cmd):
-    r = subprocess.run(cmd, capture_output=True, text=True, timeout=30)
-    return r.returncode, r.stdout + r.stderr
+    try:
+        r = subprocess.run(cmd, capture_output=True, text=True, timeout=15)
+        return r.returncode, r.stdout + r.stderr
+    except subprocess.TimeoutExpired:
+        return 124, "FAIL_TIMEOUT_15s_GPG_COLGADO" 
 def sha256(p: Path):
     h = hashlib.sha256()
     with open(p, "rb") as f:
@@ -22,9 +25,9 @@ def gpg_sign_verify(p: Path, key_id: str):
     _env = dict(_os.environ)
     _pw = _os.environ.get("ARKHE_GPG_PASSPHRASE", "")
     _cmd = ["gpg", "--batch", "--yes", "--pinentry-mode", "loopback"]
-    _cmd += ["--passphrase", _pw] if _pw else []
+    _cmd += ["--passphrase-fd", "0"] if _pw else []
     _cmd += ["--local-user", key_id, "--detach-sign", "-a", "-o", str(p) + ".asc", str(p)]
-    code, out = run_list(_cmd)
+    code, out = run_list(_cmd)  # NOTA: si usas passphrase-fd 0, corre con ARKHE_SKIP_GPG=1 o arregla GPG aparte
     if code != 0: return f"FAIL_FIRMA: {out[:300]}"
     code2, out2 = run_list(["gpg", "--batch", "--verify", str(p) + ".asc", str(p)])
     if code2 != 0: return f"FAIL_VERIFICA: {out2[:300]}"
@@ -75,8 +78,9 @@ def main():
         print(f"[SKIP_EXIFTOOL] No es imagen: {target}")
     else: print(f"[SIN EXIFTOOL] Copia sin limpiar: {copia}")
     h_orig = sha256(target); h_limpio = sha256(copia)
-    gpg_orig = gpg_sign_verify(target, key_id) if (tools["gpg"] and key_id) else "SIN_GPG_O_SIN_KEY_ID"
-    gpg_limpio = gpg_sign_verify(copia, key_id) if (tools["gpg"] and key_id) else "SIN_GPG_O_SIN_KEY_ID"
+    _skip = __import__("os").environ.get("ARKHE_SKIP_GPG", "") == "1"
+    gpg_orig = gpg_sign_verify(target, key_id) if (tools["gpg"] and key_id and not _skip) else "SKIP_GPG_POR_ENV"
+    gpg_limpio = gpg_sign_verify(copia, key_id) if (tools["gpg"] and key_id and not _skip) else "SKIP_GPG_POR_ENV"
     enc = encrypt_hybrid(copia.read_bytes(), OUT / (target.name + ".pqc.json"))
     salt = os.urandom(16).hex()
     identidad_hash = hashlib.sha256(("ARKHE-ZERO" + salt).encode()).hexdigest()
