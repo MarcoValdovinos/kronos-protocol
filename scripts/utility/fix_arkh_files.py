@@ -1,3 +1,4 @@
+# ARKHE-ZERO - CC BY-NC-ND 4.0 - (c) ARKHE-ZERO - 51% Humano / 49% IA - https://github.com/MarcoValdovinos/kronos-protocol
 import os
 
 # Nos aseguramos de estar en la carpeta correcta

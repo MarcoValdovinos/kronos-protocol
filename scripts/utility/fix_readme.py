@@ -1,3 +1,4 @@
+# ARKHE-ZERO - CC BY-NC-ND 4.0 - (c) ARKHE-ZERO - 51% Humano / 49% IA - https://github.com/MarcoValdovinos/kronos-protocol
 import os
 
 readme_content = r"""<div align="center">

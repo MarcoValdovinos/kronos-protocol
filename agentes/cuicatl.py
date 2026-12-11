@@ -1,3 +1,4 @@
+# ARKHE-ZERO - CC BY-NC-ND 4.0 - (c) ARKHE-ZERO - 51% Humano / 49% IA - https://github.com/MarcoValdovinos/kronos-protocol
 #!/usr/bin/env python3
 """CUICATL · Canto · Publicista · genera contenido para redes"""
 import sys, random
